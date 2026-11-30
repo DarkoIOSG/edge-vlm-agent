@@ -32,6 +32,7 @@ All CPU numbers come from one machine with the same thread count (Day 1: Intel X
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
 src/smoke_test.py       Load VLM, answer one question, time it
+src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
 scripts/llamacpp_baseline.sh  Build llama.cpp (CPU), run GGUF baseline, record latency + peak RSS
 notebooks/day1_setup.ipynb    Colab: setup → data → smoke test
