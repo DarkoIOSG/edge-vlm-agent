@@ -21,12 +21,12 @@ DriveLM-nuScenes v1.1 (gated on HF: `OpenDriveLab/DriveLM`, accept terms first).
 | Metric | Base (F16) | Base + Q8 GGUF | Fine-tuned (F16) | FT + Q8 GGUF |
 |---|---|---|---|---|
 | Accuracy (LLM-judge / exact) | | | | |
-| Latency per answer (CPU) | | | | |
-| Tokens/s (CPU) | | | | |
-| Peak RAM (CPU) | | | | |
-| Model size on disk | | | | |
+| Latency per answer (CPU) | | 53.2 s (n=1) | | |
+| Tokens/s, answer only (CPU) | | 6.4 (n=1) | | |
+| Peak RAM (CPU) | | 0.93 GiB | | |
+| Model size on disk | | 521 MiB (417 + 104 mmproj) | | |
 
-All CPU numbers come from one machine with the same thread count (record both here: ___). They are relative, not i.MX 95 figures. Fine-tuning targets accuracy; quantization targets latency, RAM and size.
+All CPU numbers come from one machine with the same thread count (Day 1: Intel Xeon @ 2.00GHz, 2 threads, Colab, one photo; rerun every column in one session before comparing). They are relative, not i.MX 95 figures. Fine-tuning targets accuracy; quantization targets latency, RAM and size.
 
 ## Layout
 ```
@@ -39,7 +39,7 @@ docs/nxp_notes.md       NXP edge AI talking points
 ```
 
 ## Plan
-- [ ] Day 1 — scope, env, data, baseline
+- [x] Day 1 — scope, env, data, baseline
 - [ ] Day 2 — LoRA / QLoRA fine-tune
 - [ ] Day 3 — evaluation (accuracy, latency, memory)
 - [ ] Day 4 — quantize + edge benchmark
