@@ -3,3 +3,4 @@ results/
 llama.cpp/
 __pycache__/
 *.gguf
+outputs/

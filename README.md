@@ -15,6 +15,7 @@ This project measures the full concept-to-hardware loop: fine-tune → evaluate 
 ## Data
 DriveLM-nuScenes v1.1 (gated on HF: `OpenDriveLab/DriveLM`, accept terms first).
 - Front camera only (`CAM_FRONT`), QA categories: perception, planning, behavior. QA about other cameras or off-view directions (e.g. "back right") is dropped.
+- Bounding-box and open "comment" questions are dropped. Object positions are percent of image width and height.
 - **Split by scene**, not by frame → no leakage between adjacent frames.
 
 ## Success metrics (fill in as you go)
@@ -31,11 +32,13 @@ All CPU numbers come from one machine with the same thread count (Day 1: Intel X
 ## Layout
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
+src/train_lora.py       LoRA fine-tuning (language-model attention only) with validation loss
 src/smoke_test.py       Load VLM, answer one question, time it
 src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
 scripts/llamacpp_baseline.sh  Build llama.cpp (CPU), run GGUF baseline, record latency + peak RSS
 notebooks/day1_setup.ipynb    Colab: setup → data → smoke test
+notebooks/day2_lora.ipynb     Colab: overfit check → LoRA run → before/after answers
 docs/nxp_notes.md       NXP edge AI talking points
 ```
 

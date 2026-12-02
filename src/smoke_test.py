@@ -23,12 +23,20 @@ def main():
     ap.add_argument("--data", default="data/processed/val.jsonl")
     ap.add_argument("--n", type=int, default=5)
     ap.add_argument("--max-new-tokens", type=int, default=96)
+    ap.add_argument("--adapter", help="LoRA folder from train_lora.py")
+    ap.add_argument("--longest-edge", type=int, default=1536,
+                    help="1536 = 7 tiles for a 1600x900 photo, like the llama.cpp baseline; 2048 (model default) = 13")
     args = ap.parse_args()
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     dtype = torch.bfloat16 if device == "cuda" else torch.float32
     processor = AutoProcessor.from_pretrained(args.model)
-    model = AutoVLM.from_pretrained(args.model, torch_dtype=dtype).to(device).eval()
+    processor.image_processor.size = {"longest_edge": args.longest_edge}
+    model = AutoVLM.from_pretrained(args.model, torch_dtype=dtype)
+    if args.adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, args.adapter)
+    model = model.to(device, dtype).eval()
     print(f"{args.model} on {device} | params={sum(p.numel() for p in model.parameters())/1e6:.0f}M")
 
     rows = [json.loads(l) for l, _ in zip(open(args.data), range(args.n))]
