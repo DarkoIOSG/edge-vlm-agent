@@ -2,6 +2,7 @@ data/
 results/*
 !results/day3/
 !results/day4/
+!results/day5/
 results/day4/*.server.log
 llama.cpp/
 __pycache__/

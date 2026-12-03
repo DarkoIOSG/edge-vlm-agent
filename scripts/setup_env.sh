@@ -5,7 +5,7 @@ set -euo pipefail
 pip install -q -U \
   "transformers>=4.56" "accelerate>=1.2" "peft>=0.14" "trl>=0.15" \
   "datasets>=3.0" "huggingface_hub>=0.27" bitsandbytes \
-  pillow num2words onnxruntime "mcp>=1.2"
+  pillow num2words sentencepiece onnxruntime "mcp>=2.3"
 
 python - <<'PY'
 import torch, transformers, peft, trl

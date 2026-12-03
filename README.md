@@ -158,6 +158,58 @@ Caveats:
 - Absolute times on this laptop varied up to 2× between sessions (heat and power state). That is why the versions take turns. Compare within a table, not across days or machines.
 - The i.MX 95 has six Cortex-A55 cores, far slower than M4 Pro cores, so expect several times longer there. Its NPU path (eIQ) is not tested here.
 
+## MCP server and offline agent (Day 5)
+Two local models and no cloud:
+
+| Part | File | What it does |
+|---|---|---|
+| MCP server | `src/mcp_server.py` | Exposes the fine-tuned Q8 VLM (in llama-server) as 8 tools, one per question type it was trained on, plus `example_frames`. Every result carries that question type's Day 3 test score and the no-image baseline. Photos can only be read from under `data/`, and bad paths or points off the image return a clear tool error. |
+| Agent | `src/agent.py` | Qwen3-1.7B Q8 (tool calling, llama-server `--jinja`) chooses tools over MCP and writes the Ahead / Do / Avoid lines. The photo path is bound to the session and filled in by code. Code also adds the Uncertain line and runs a safety check. |
+
+**Photo cache.** The photo is the first thing in every prompt, so llama-server reuses the cached photo for later questions about it. On the CPU (M4 Pro, 6 threads), the first question about a photo takes 3.4 s and each later one 0.05 to 0.10 s. Six questions cost about 3.8 s instead of about 20.
+
+**Agent on 10 test scenes, everything on the CPU:** median 6.0 s per frame (VLM tools 3.8 s, agent LLM 2.2 s). `results/day5/` has one trace per frame with every tool call, answer, timing and safety check, plus DriveLM's reference answers for that photo (the agent never sees them).
+
+```
+-> traffic_elements() 3.44s: No, there are no traffic elements in the front view.
+-> traffic_signal() 0.05s: None.
+-> objects_in_front() 0.10s: There is one pedestrian, one truck, and one sign in front of the ego car.
+-> ego_behavior() 0.08s: The ego vehicle is going straight. The ego vehicle is driving fast.
+-> safe_actions() 0.09s: Keep going at the same speed, decelerate gradually without braking.
+-> dangerous_actions() 0.07s: Accelerate and go ahead, and turn right.
+Ahead: There is one pedestrian, one truck, and one sign in front of the ego car. The ego vehicle is going straight
+Do: Keep going at the same speed, decelerate gradually without braking
+Avoid: Accelerate and go ahead, and turn right
+Uncertain (no better than guessing on the test set): objects_in_front, safe_actions
+Safety check: no conflicts found
+```
+
+What the runs show:
+- **Code, not the small LLM, should do the bookkeeping.** In the first version, the LLM did three things wrong:
+  - it labelled unreliable answers as certain
+  - it wrote an "Avoid" line that came from no tool
+  - it dropped "two pedestrians" from the report
+
+  The fixes:
+  - code computes each tool's reliability label and the Uncertain line
+  - each report line is tied to one tool
+  - the fields are parsed wherever the model writes them
+  - a safety check runs on every report
+- **The safety check flagged 3 of 10 frames.**
+  - Two had a red light but "keep going". That advice comes from the VLM's own `safe_actions` answer, which is no better than guessing.
+  - In one, the LLM put the dangerous actions under Do and wrote "Avoid: None". Four rules caught it.
+
+  The same first frame run on the Mac GPU instead of the CPU produced the swap too: small numeric differences between backends are enough to change a 1.7B model's output. That is one reason the check is code.
+
+  It does not catch everything: in an earlier run, the LLM wrote "straight signal" when the signal tool said "None."
+- **The LLM called the same 6 tools in the same order on every frame.** For this fixed report, a scripted pipeline would do the same work without the LLM's 2.2 s or its mistakes. An LLM agent pays off for open questions, where the tools to call are not known in advance.
+- The advice comes from a 500M model trained on DriveLM text, with known weak spots: speed from one frame, and safe actions that match the most common answer. This is a demo of the edge agent pattern, not a driving function.
+
+The server works with any MCP client. For example, with Claude Code, add a `.mcp.json` in the project root:
+```json
+{"mcpServers": {"drive-vlm": {"command": ".venv/bin/python", "args": ["src/mcp_server.py", "--cpu"]}}}
+```
+
 ## Layout
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
@@ -167,6 +219,8 @@ src/score.py            Score per question group, with a no-image baseline and p
 src/merge_lora.py       Fold the LoRA adapter into the weights for GGUF conversion
 src/predict_gguf.py     Same as predict.py, but GGUF files through llama-server
 src/bench_gguf.py       CPU latency split, peak RAM and size per GGUF config (llama-mtmd-cli)
+src/mcp_server.py       MCP server: the fine-tuned VLM as tools (llama-server, photo cache, test scores per tool)
+src/agent.py            Offline agent: Qwen3-1.7B picks tools over MCP, writes a report; code adds a safety check
 src/smoke_test.py       Answer N questions with the base model or base + LoRA adapter, time it
 src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
@@ -181,5 +235,5 @@ docs/nxp_notes.md       NXP edge AI talking points
 - [x] Day 2 — LoRA fine-tune (val loss 2.60 → 0.56)
 - [x] Day 3 — evaluation: 0.20 → 0.59 (no-image baseline 0.54; gray picture 0.44)
 - [x] Day 4 — quantize + edge benchmark: Q8 keeps F16 accuracy at 520 MB; 2 tiles = 1.8 s per answer on CPU
-- [ ] Day 5 — MCP server + agent
+- [x] Day 5 — MCP server + offline agent: 6.0 s per frame on CPU; the photo cache makes follow-up questions 0.1 s
 - [ ] Day 6 — polish, demo GIF, apply

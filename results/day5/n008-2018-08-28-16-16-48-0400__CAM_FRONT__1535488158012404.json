@@ -1,0 +1,103 @@
+{
+  "image": "data/drivelm_imgs/nuscenes/samples/CAM_FRONT/n008-2018-08-28-16-16-48-0400__CAM_FRONT__1535488158012404.jpg",
+  "report": "Ahead: Red light. There are many cars in front of the ego car. The ego vehicle is going straight. The ego vehicle is driving fast\nDo: Keep going at the same speed, decelerate gradually without braking\nAvoid: Accelerate and go ahead, and turn right\nUncertain (no better than guessing on the test set): objects_in_front, safe_actions",
+  "llm_text": "Ahead: Red light. There are many cars in front of the ego car. The ego vehicle is going straight. The ego vehicle is driving fast.\n\nDo: Keep going at the same speed, decelerate gradually without braking.\n\nAvoid: Accelerate and go ahead, and turn right.",
+  "safety_check": [
+    "a red light was reported, but the advice says to keep going"
+  ],
+  "steps": [
+    {
+      "tool": "traffic_elements",
+      "arguments": {},
+      "question": "Is there any traffic element in the front view?",
+      "answer": "Yes, there are traffic elements in the front view.",
+      "seconds": 3.46,
+      "photo_cache_reused": false,
+      "test_score": 0.65,
+      "no_image_score": 0.49,
+      "metric": "yes/no accuracy"
+    },
+    {
+      "tool": "traffic_signal",
+      "arguments": {},
+      "question": "What is the traffic signal that the ego vehicle should pay attention to?",
+      "answer": "Red light.",
+      "seconds": 0.05,
+      "photo_cache_reused": true,
+      "test_score": 0.78,
+      "no_image_score": 0.7,
+      "metric": "exact match"
+    },
+    {
+      "tool": "objects_in_front",
+      "arguments": {},
+      "question": "What are objects to the front of the ego car?",
+      "answer": "There are many cars in front of the ego car.",
+      "seconds": 0.08,
+      "photo_cache_reused": true,
+      "test_score": 0.74,
+      "no_image_score": 0.7,
+      "metric": "word F1"
+    },
+    {
+      "tool": "ego_behavior",
+      "arguments": {},
+      "question": "Predict the behavior of the ego vehicle.",
+      "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+      "seconds": 0.08,
+      "photo_cache_reused": true,
+      "test_score": 0.17,
+      "no_image_score": 0.1,
+      "metric": "direction and speed both right (direction alone 0.72 = baseline; speed 0.25 vs 0.10)"
+    },
+    {
+      "tool": "safe_actions",
+      "arguments": {},
+      "question": "In this scenario, what are safe actions to take for the ego vehicle?",
+      "answer": "Keep going at the same speed, decelerate gradually without braking.",
+      "seconds": 0.09,
+      "photo_cache_reused": true,
+      "test_score": 0.54,
+      "no_image_score": 0.54,
+      "metric": "word F1"
+    },
+    {
+      "tool": "dangerous_actions",
+      "arguments": {},
+      "question": "In this scenario, what are dangerous actions to take for the ego vehicle?",
+      "answer": "Accelerate and go ahead, and turn right.",
+      "seconds": 0.07,
+      "photo_cache_reused": true,
+      "test_score": 0.3,
+      "no_image_score": 0.2,
+      "metric": "word F1"
+    }
+  ],
+  "seconds": 6.14,
+  "llm_seconds": 2.3,
+  "vlm_seconds": 3.84,
+  "reference": [
+    {
+      "question": "What is the status of the construction vehicle that is to the front of the ego car?",
+      "answer": "One construction vehicle is parked."
+    },
+    {
+      "question": "What is the probability of colliding with the object at (55, 61) after the ego vehicle steps on the brakes? Positions are (x, y) in percent of the image width and height.",
+      "answer": "Low."
+    },
+    {
+      "question": "What is the traffic signal that the ego vehicle should pay attention to?",
+      "answer": "Red light."
+    },
+    {
+      "question": "What actions taken by the ego vehicle can lead to a collision with the object at (28, 60)? Positions are (x, y) in percent of the image width and height.",
+      "answer": "Slight left turn."
+    }
+  ],
+  "setup": {
+    "vlm": "ft-q8_0 + mmproj-q8_0 (7 tiles)",
+    "llm": "Qwen3-1.7B-Q8_0.gguf",
+    "backend": "CPU",
+    "threads": 6
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "image": "data/drivelm_imgs/nuscenes/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533281050162460.jpg",
+  "report": "Ahead: Two trucks, one bus, and one truck, straight signal\nDo: Keep going at the same speed, decelerate gradually without braking\nAvoid: Accelerate and go ahead, turn right, and back up\nUncertain (no better than guessing on the test set): objects_in_front, safe_actions",
+  "llm_text": "Ahead: Two trucks, one bus, and one truck, straight signal  \nDo: Keep going at the same speed, decelerate gradually without braking  \nAvoid: Accelerate and go ahead, turn right, and back up",
+  "safety_check": [],
+  "steps": [
+    {
+      "tool": "traffic_elements",
+      "arguments": {},
+      "question": "Is there any traffic element in the front view?",
+      "answer": "No, there are no traffic elements in the front view.",
+      "seconds": 3.42,
+      "photo_cache_reused": false,
+      "test_score": 0.65,
+      "no_image_score": 0.49,
+      "metric": "yes/no accuracy"
+    },
+    {
+      "tool": "traffic_signal",
+      "arguments": {},
+      "question": "What is the traffic signal that the ego vehicle should pay attention to?",
+      "answer": "None.",
+      "seconds": 0.05,
+      "photo_cache_reused": true,
+      "test_score": 0.78,
+      "no_image_score": 0.7,
+      "metric": "exact match"
+    },
+    {
+      "tool": "objects_in_front",
+      "arguments": {},
+      "question": "What are objects to the front of the ego car?",
+      "answer": "There are two trucks, one bus, and one truck in front of the ego car.",
+      "seconds": 0.1,
+      "photo_cache_reused": true,
+      "test_score": 0.74,
+      "no_image_score": 0.7,
+      "metric": "word F1"
+    },
+    {
+      "tool": "ego_behavior",
+      "arguments": {},
+      "question": "Predict the behavior of the ego vehicle.",
+      "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+      "seconds": 0.08,
+      "photo_cache_reused": true,
+      "test_score": 0.17,
+      "no_image_score": 0.1,
+      "metric": "direction and speed both right (direction alone 0.72 = baseline; speed 0.25 vs 0.10)"
+    },
+    {
+      "tool": "safe_actions",
+      "arguments": {},
+      "question": "In this scenario, what are safe actions to take for the ego vehicle?",
+      "answer": "Keep going at the same speed, decelerate gradually without braking.",
+      "seconds": 0.09,
+      "photo_cache_reused": true,
+      "test_score": 0.54,
+      "no_image_score": 0.54,
+      "metric": "word F1"
+    },
+    {
+      "tool": "dangerous_actions",
+      "arguments": {},
+      "question": "In this scenario, what are dangerous actions to take for the ego vehicle?",
+      "answer": "Accelerate and go ahead, turn right, and back up.",
+      "seconds": 0.08,
+      "photo_cache_reused": true,
+      "test_score": 0.3,
+      "no_image_score": 0.2,
+      "metric": "word F1"
+    }
+  ],
+  "seconds": 5.97,
+  "llm_seconds": 2.14,
+  "vlm_seconds": 3.83,
+  "reference": [
+    {
+      "question": "What actions taken by the ego vehicle can lead to a collision with the object at (94, 54)? Positions are (x, y) in percent of the image width and height.",
+      "answer": "No such action will lead to a collision."
+    },
+    {
+      "question": "Predict the behavior of the ego vehicle.",
+      "answer": "The ego vehicle is going straight. The ego vehicle is driving very fast."
+    },
+    {
+      "question": "What is the observed status of object the object at (94, 54)? Positions are (x, y) in percent of the image width and height.",
+      "answer": "Stationary."
+    },
+    {
+      "question": "What is the traffic signal that the ego vehicle should pay attention to?",
+      "answer": "None."
+    }
+  ],
+  "setup": {
+    "vlm": "ft-q8_0 + mmproj-q8_0 (7 tiles)",
+    "llm": "Qwen3-1.7B-Q8_0.gguf",
+    "backend": "CPU",
+    "threads": 6
+  }
+}
