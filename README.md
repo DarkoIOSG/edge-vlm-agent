@@ -18,16 +18,17 @@ DriveLM-nuScenes v1.1 (gated on HF: `OpenDriveLab/DriveLM`, accept terms first).
 - Bounding-box and open "comment" questions are dropped. Object positions are percent of image width and height.
 - **Split by scene**, not by frame → no leakage between adjacent frames.
 
-## Success metrics (fill in as you go)
-| Metric | Base (unquantized) | Base + Q8 GGUF | Fine-tuned (unquantized) | FT + Q8 GGUF |
+## Results
+| | Base, Q8 | Fine-tuned, F16 | Fine-tuned, Q8 | Fine-tuned, Q8, 2 tiles |
 |---|---|---|---|---|
-| Mean score, 1,600 test rows (Day 3 rules) | 0.20 | | 0.59 | |
-| Latency per answer (CPU) | | 53.2 s (n=1) | | |
-| Tokens/s, answer only (CPU) | | 6.4 (n=1) | | |
-| Peak RAM (CPU) | | 0.93 GiB | | |
-| Model size on disk | | 521 MiB (417 + 104 mmproj) | | |
+| Test score (1,600 rows, Day 3 rules) | 0.19 | 0.59 | **0.59** | 0.57 |
+| CPU seconds per answer | 6.94 | 15.43 | 6.91 | **1.79** |
+| Peak RAM | 1.24 GiB | 1.37 GiB | 1.24 GiB | 1.21 GiB |
+| Size on disk (language model + vision) | 520 MB | 973 MB | 520 MB | 520 MB |
 
-All CPU numbers come from one machine with the same thread count (Day 1: Intel Xeon @ 2.00GHz, 2 threads, Colab, one photo; rerun every column in one session before comparing). They are relative, not i.MX 95 figures. Fine-tuning targets accuracy; quantization targets latency, RAM and size.
+For reference: the no-image baseline scores 0.54, and the unquantized base model scores 0.20 in PyTorch.
+
+CPU numbers are medians over 20 test photos. They come from llama.cpp built for the CPU only (no Metal, no Accelerate), with 6 threads on an Apple M4 Pro. They are relative numbers, not i.MX 95 figures (see Day 4). Day 1's 53.2 s came from a different machine (2 Colab Xeon threads).
 
 ## Fine-tuning (Day 2)
 LoRA on the language model's attention (q/k/v/o in all 32 layers). The vision encoder, connector and original weights stay frozen.
@@ -105,12 +106,67 @@ What the numbers show:
 
 Not tried yet: training on all 13,032 rows, LoRA on the MLP or connector, and several frames as input.
 
+## Quantization and edge benchmark (Day 4)
+How the files are made:
+1. `merge_lora.py` folds the adapter into the weights: W + (α/r)·B·A.
+2. llama.cpp's `convert_hf_to_gguf.py` writes the language model and the vision encoder + connector (the "mmproj" file) as separate GGUF files.
+3. `llama-quantize` makes the Q8_0 and Q4_K_M versions.
+
+Base and fine-tuned share one vision file, because LoRA only changed the language model. The vision file stores the image size (1536, so 7 tiles, as in training).
+
+Checks before trusting the numbers:
+- The merged model gives the same answers as base + adapter: 32 of 32.
+- GGUF F16 gives the same answers as PyTorch on 1,592 of 1,600 rows, with the same score. `predict_gguf.py` sends llama-server exactly the Hugging Face prompt, because llama.cpp's own chat template adds a space after "User:".
+
+Accuracy on the 1,600 test rows: `predict_gguf.py` through llama-server, scored with `score.py`. The paired column is each version's score minus the F16 score, row by row.
+
+| Version | Language model | Vision | Tiles | Score | vs F16 (paired) | Same answers as F16 |
+|---|---|---|---|---|---|---|
+| Fine-tuned F16 | F16 | F16 | 7 | 0.59 | | |
+| Fine-tuned Q8, F16 vision | Q8_0 | F16 | 7 | 0.59 | +0.001 ± 0.005 | 96% |
+| Fine-tuned Q8 | Q8_0 | Q8_0 | 7 | 0.59 | +0.003 ± 0.005 | 96% |
+| Fine-tuned Q4_K_M | Q4_K_M | Q8_0 | 7 | 0.57 | −0.012 ± 0.012 | 76% |
+| Fine-tuned Q8, 5 tiles | Q8_0 | Q8_0 | 5 | 0.58 | −0.005 ± 0.008 | 90% |
+| Fine-tuned Q8, 2 tiles | Q8_0 | Q8_0 | 2 | 0.57 | −0.013 ± 0.012 | 81% |
+| Base Q8 | Q8_0 | Q8_0 | 7 | 0.19 | | |
+
+Speed and memory: `bench_gguf.py` runs `llama-mtmd-cli` (CPU-only build, 6 threads) on 20 test photos, one process per photo. The versions take turns photo by photo.
+- **Encode:** the vision encoder.
+- **Prefill:** the language model reading the image tokens and the question.
+- **Answer:** encode + prefill + writing.
+
+| Version | Size MB | Tiles | Encode s | Prefill s | Write tok/s | Answer s | Peak RAM GiB |
+|---|---|---|---|---|---|---|---|
+| Fine-tuned F16 + F16 vision | 973 | 7 | 12.38 | 3.10 | 71 | 15.43 | 1.37 |
+| Fine-tuned Q8 + F16 vision | 607 | 7 | 12.26 | 0.82 | 111 | 13.13 | 1.32 |
+| Fine-tuned Q8 + Q8 vision | 520 | 7 | 6.19 | 0.70 | 129 | 6.91 | 1.24 |
+| Fine-tuned Q4_K_M + Q8 vision | 393 | 7 | 6.51 | 1.78 | 101 | 8.34 | 0.86 |
+| Fine-tuned Q8 + Q8 vision | 520 | 5 | 4.33 | 0.48 | 134 | 4.83 | 1.22 |
+| Fine-tuned Q8 + Q8 vision | 520 | 2 | 1.59 | 0.18 | 160 | 1.79 | 1.21 |
+| Fine-tuned Q4_K_M + Q8 vision | 393 | 2 | 1.75 | 0.53 | 118 | 2.30 | 0.83 |
+| Base Q8 + Q8 vision | 520 | 7 | 6.15 | 0.70 | 151 | 6.94 | 1.24 |
+
+What the numbers show:
+- **The vision encoder is 76–94% of every answer on the CPU,** so it is the part to optimize. Writing the answer takes almost no time.
+- **Fewer tiles is the biggest lever.** Going from 7 to 2 tiles is 3.9× faster (6.91 → 1.79 s) for −0.013 ± 0.012 score.
+- **Quantizing the vision encoder to Q8 halves its time** (12.3 → 6.2 s) with no measurable accuracy cost.
+- **Q8_0 is the right choice for the language model.** It matches F16 accuracy and its prefill is 4× faster on this CPU.
+- **Q4_K_M saves memory, not time.** It is smaller (393 vs 520 MB on disk, 0.86 vs 1.24 GiB peak RAM) but slower (8.34 vs 6.91 s) and slightly less accurate. On ARM, llama.cpp repacks Q8_0 weights for the CPU's int8 matrix instructions (366 MiB repacked, against 104 MiB for Q4_K_M). Repacking is faster but costs RAM. So Q4 is for when RAM is the limit.
+
+Caveats:
+- llama.cpp always adds the shrunken whole photo as an extra tile, so size 512 gives 2 tiles there but 1 in Hugging Face. 5 and 7 tiles match.
+- Absolute times on this laptop varied up to 2× between sessions (heat and power state). That is why the versions take turns. Compare within a table, not across days or machines.
+- The i.MX 95 has six Cortex-A55 cores, far slower than M4 Pro cores, so expect several times longer there. Its NPU path (eIQ) is not tested here.
+
 ## Layout
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
 src/train_lora.py       LoRA fine-tuning (language-model attention only) with validation loss
 src/predict.py          Answer a split with base or base + LoRA (batched, resumable, optional gray picture)
 src/score.py            Score per question group, with a no-image baseline and paired differences
+src/merge_lora.py       Fold the LoRA adapter into the weights for GGUF conversion
+src/predict_gguf.py     Same as predict.py, but GGUF files through llama-server
+src/bench_gguf.py       CPU latency split, peak RAM and size per GGUF config (llama-mtmd-cli)
 src/smoke_test.py       Answer N questions with the base model or base + LoRA adapter, time it
 src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
@@ -124,6 +180,6 @@ docs/nxp_notes.md       NXP edge AI talking points
 - [x] Day 1 — scope, env, data, baseline
 - [x] Day 2 — LoRA fine-tune (val loss 2.60 → 0.56)
 - [x] Day 3 — evaluation: 0.20 → 0.59 (no-image baseline 0.54; gray picture 0.44)
-- [ ] Day 4 — quantize + edge benchmark
+- [x] Day 4 — quantize + edge benchmark: Q8 keeps F16 accuracy at 520 MB; 2 tiles = 1.8 s per answer on CPU
 - [ ] Day 5 — MCP server + agent
 - [ ] Day 6 — polish, demo GIF, apply

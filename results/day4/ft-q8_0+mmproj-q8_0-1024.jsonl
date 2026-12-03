@@ -1,0 +1,1600 @@
+{"id": "eff4ca737a73408d80274afda5b9019b_3", "pred": "Going ahead.", "sec": 1.401}
+{"id": "eff4ca737a73408d80274afda5b9019b_2", "pred": "Yes.", "sec": 1.401}
+{"id": "eff4ca737a73408d80274afda5b9019b_1", "pred": "Low.", "sec": 1.402}
+{"id": "eff4ca737a73408d80274afda5b9019b_0", "pred": "Going ahead.", "sec": 1.408}
+{"id": "c1c99af601984bd9a08ea9c65e0bc1f4_1", "pred": "Low.", "sec": 1.333}
+{"id": "c1c99af601984bd9a08ea9c65e0bc1f4_0", "pred": "Black SUV.", "sec": 1.342}
+{"id": "c1c99af601984bd9a08ea9c65e0bc1f4_3", "pred": "Two cars are moving.", "sec": 1.343}
+{"id": "c1c99af601984bd9a08ea9c65e0bc1f4_2", "pred": "Accelerating and going straight.", "sec": 1.35}
+{"id": "1662ec71669e497db3b0e7c2fa48356f_0", "pred": "Black sedan.", "sec": 1.358}
+{"id": "1662ec71669e497db3b0e7c2fa48356f_1", "pred": "Go straight.", "sec": 1.355}
+{"id": "1662ec71669e497db3b0e7c2fa48356f_2", "pred": "Many pedestrians are moving.", "sec": 1.359}
+{"id": "828b240f290744099afff1fc94a4167f_1", "pred": "Moving.", "sec": 1.084}
+{"id": "828b240f290744099afff1fc94a4167f_2", "pred": "Low.", "sec": 1.081}
+{"id": "828b240f290744099afff1fc94a4167f_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.836}
+{"id": "828b240f290744099afff1fc94a4167f_3", "pred": "No.", "sec": 0.753}
+{"id": "ce63dd8c7f6a45f9bdee5b7305388314_0", "pred": "Many cars are moving.", "sec": 0.763}
+{"id": "ce63dd8c7f6a45f9bdee5b7305388314_2", "pred": "Moving.", "sec": 1.077}
+{"id": "ce63dd8c7f6a45f9bdee5b7305388314_3", "pred": "Moving.", "sec": 1.07}
+{"id": "ce63dd8c7f6a45f9bdee5b7305388314_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.469}
+{"id": "755b761322a0441b85eee9e4fe49385d_0", "pred": "Yes.", "sec": 0.892}
+{"id": "755b761322a0441b85eee9e4fe49385d_1", "pred": "Yes.", "sec": 0.963}
+{"id": "755b761322a0441b85eee9e4fe49385d_3", "pred": "Low.", "sec": 0.955}
+{"id": "1662ec71669e497db3b0e7c2fa48356f_3", "pred": "The image depicts a traffic intersection with several moving vehicles. The traffic is relatively clear, with no significant congestion. The background shows a variety of urban elements, including several large buildings, some of which are under construction. One of the buildings has a large, white, geometric design on its facade. There are several light posts", "sec": 6.115}
+{"id": "90db859e924945e0a147a5403878e526_0", "pred": "One truck is moving.", "sec": 0.91}
+{"id": "755b761322a0441b85eee9e4fe49385d_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.914}
+{"id": "90db859e924945e0a147a5403878e526_1", "pred": "Yes.", "sec": 1.224}
+{"id": "90db859e924945e0a147a5403878e526_2", "pred": "Yes.", "sec": 1.294}
+{"id": "90db859e924945e0a147a5403878e526_3", "pred": "Yes.", "sec": 1.345}
+{"id": "a238e225dfdb492bad1b5253d7fb1a20_0", "pred": "Yes.", "sec": 1.409}
+{"id": "a238e225dfdb492bad1b5253d7fb1a20_2", "pred": "Low.", "sec": 1.418}
+{"id": "a238e225dfdb492bad1b5253d7fb1a20_1", "pred": "Many pedestrians are moving.", "sec": 1.665}
+{"id": "e99a5658e236426abc7534ad3e2a3c4d_0", "pred": "Low.", "sec": 1.177}
+{"id": "e99a5658e236426abc7534ad3e2a3c4d_1", "pred": "Yes.", "sec": 1.085}
+{"id": "e99a5658e236426abc7534ad3e2a3c4d_2", "pred": "Go straight.", "sec": 1.159}
+{"id": "7bd4f2b4e9e447d091e2b677c382b9ce_1", "pred": "Moving.", "sec": 0.683}
+{"id": "7bd4f2b4e9e447d091e2b677c382b9ce_0", "pred": "Many cars are moving.", "sec": 0.928}
+{"id": "a238e225dfdb492bad1b5253d7fb1a20_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.372}
+{"id": "7bd4f2b4e9e447d091e2b677c382b9ce_3", "pred": "Low.", "sec": 1.094}
+{"id": "e99a5658e236426abc7534ad3e2a3c4d_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.799}
+{"id": "986e2e3396e34e5b84032a8a3fdbe156_1", "pred": "Low.", "sec": 0.785}
+{"id": "986e2e3396e34e5b84032a8a3fdbe156_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.864}
+{"id": "986e2e3396e34e5b84032a8a3fdbe156_2", "pred": "Two pedestrians are moving.", "sec": 0.789}
+{"id": "7bd4f2b4e9e447d091e2b677c382b9ce_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.598}
+{"id": "f545f67f3a454144b11fffa4ab7cf46b_0", "pred": "Accelerating and going straight.", "sec": 1.469}
+{"id": "f545f67f3a454144b11fffa4ab7cf46b_2", "pred": "Moving.", "sec": 0.762}
+{"id": "986e2e3396e34e5b84032a8a3fdbe156_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.488}
+{"id": "f545f67f3a454144b11fffa4ab7cf46b_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.704}
+{"id": "f545f67f3a454144b11fffa4ab7cf46b_3", "pred": "None.", "sec": 1.263}
+{"id": "14952ce11e384a2abaf872d6c2d6f986_0", "pred": "Accelerating and going straight.", "sec": 1.653}
+{"id": "14952ce11e384a2abaf872d6c2d6f986_3", "pred": "Low.", "sec": 0.708}
+{"id": "14952ce11e384a2abaf872d6c2d6f986_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.258}
+{"id": "4b58733a2b77482f8f51eab9a92c2178_1", "pred": "Yes.", "sec": 0.895}
+{"id": "4b58733a2b77482f8f51eab9a92c2178_0", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.524}
+{"id": "4b58733a2b77482f8f51eab9a92c2178_3", "pred": "Yes.", "sec": 0.628}
+{"id": "14952ce11e384a2abaf872d6c2d6f986_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.401}
+{"id": "67947eae929a4b15a8e6bd1ac79f2009_0", "pred": "Two buses are moving.", "sec": 1.208}
+{"id": "4b58733a2b77482f8f51eab9a92c2178_2", "pred": "the object in the lane with the high value is in the important object lane.", "sec": 2.121}
+{"id": "67947eae929a4b15a8e6bd1ac79f2009_1", "pred": "Moving.", "sec": 0.977}
+{"id": "67947eae929a4b15a8e6bd1ac79f2009_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.893}
+{"id": "009cd1fd3c2048ebb6697832305b04eb_1", "pred": "Many pedestrians are moving.", "sec": 1.07}
+{"id": "009cd1fd3c2048ebb6697832305b04eb_0", "pred": "The construction vehicle in front of the ego car is moving.", "sec": 1.169}
+{"id": "67947eae929a4b15a8e6bd1ac79f2009_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.171}
+{"id": "009cd1fd3c2048ebb6697832305b04eb_2", "pred": "Stationary.", "sec": 1.382}
+{"id": "255d5c5c0c3e4d7387ce4a7e9812cb82_1", "pred": "Low.", "sec": 1.368}
+{"id": "255d5c5c0c3e4d7387ce4a7e9812cb82_2", "pred": "Yes.", "sec": 0.79}
+{"id": "009cd1fd3c2048ebb6697832305b04eb_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.172}
+{"id": "255d5c5c0c3e4d7387ce4a7e9812cb82_3", "pred": "Moving.", "sec": 0.787}
+{"id": "255d5c5c0c3e4d7387ce4a7e9812cb82_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.159}
+{"id": "538b4336b7084e6c8e77cfab20139e72_2", "pred": "Yes.", "sec": 1.343}
+{"id": "538b4336b7084e6c8e77cfab20139e72_0", "pred": "Go straight.", "sec": 1.353}
+{"id": "538b4336b7084e6c8e77cfab20139e72_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.888}
+{"id": "538b4336b7084e6c8e77cfab20139e72_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.191}
+{"id": "7277a4ef35534808a3dc5681920b70c9_1", "pred": "Moving.", "sec": 0.918}
+{"id": "7277a4ef35534808a3dc5681920b70c9_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.878}
+{"id": "7277a4ef35534808a3dc5681920b70c9_2", "pred": "Accelerating and going straight.", "sec": 1.351}
+{"id": "0b7e715ec73e4e6992ac058a6847e05e_1", "pred": "Many cars are parked.", "sec": 0.787}
+{"id": "0b7e715ec73e4e6992ac058a6847e05e_0", "pred": "There are many cars, one truck, and one van in front of the ego car.", "sec": 1.774}
+{"id": "0b7e715ec73e4e6992ac058a6847e05e_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.094}
+{"id": "0b7e715ec73e4e6992ac058a6847e05e_3", "pred": "Low.", "sec": 0.896}
+{"id": "7277a4ef35534808a3dc5681920b70c9_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue. The probability of this action is high.", "sec": 3.016}
+{"id": "5107383b55a44d6c93ddaca7f81ae565_2", "pred": "No.", "sec": 0.911}
+{"id": "5107383b55a44d6c93ddaca7f81ae565_3", "pred": "Low.", "sec": 0.785}
+{"id": "5107383b55a44d6c93ddaca7f81ae565_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.029}
+{"id": "5107383b55a44d6c93ddaca7f81ae565_1", "pred": "There are many cars in front of the ego car.", "sec": 1.823}
+{"id": "ee06737eaacb4c1db2042e0a9601382b_0", "pred": "Two trucks are moving.", "sec": 1.526}
+{"id": "ee06737eaacb4c1db2042e0a9601382b_2", "pred": "Moving.", "sec": 1.277}
+{"id": "ee06737eaacb4c1db2042e0a9601382b_3", "pred": "Low.", "sec": 1.2}
+{"id": "ee06737eaacb4c1db2042e0a9601382b_1", "pred": "The pedestrian in front of the ego car is standing.", "sec": 2.062}
+{"id": "d8cf9c7ff31f4d0d86cc0977de22653b_1", "pred": "Moving.", "sec": 1.235}
+{"id": "d8cf9c7ff31f4d0d86cc0977de22653b_0", "pred": "Many cars are parked.", "sec": 1.403}
+{"id": "d8cf9c7ff31f4d0d86cc0977de22653b_2", "pred": "One construction vehicle is moving.", "sec": 1.619}
+{"id": "d8cf9c7ff31f4d0d86cc0977de22653b_3", "pred": "White sedan.", "sec": 1.398}
+{"id": "a49262c15fd440b49a239dc7f8c2e0c9_0", "pred": "None.", "sec": 1.162}
+{"id": "a49262c15fd440b49a239dc7f8c2e0c9_2", "pred": "Moving.", "sec": 1.356}
+{"id": "a49262c15fd440b49a239dc7f8c2e0c9_1", "pred": "Accelerating and going straight.", "sec": 1.811}
+{"id": "a49262c15fd440b49a239dc7f8c2e0c9_3", "pred": "Going ahead.", "sec": 1.331}
+{"id": "1c68f7c0ffc0484f8754069454440d00_0", "pred": "Yes.", "sec": 1.175}
+{"id": "1c68f7c0ffc0484f8754069454440d00_2", "pred": "Low.", "sec": 1.412}
+{"id": "1c68f7c0ffc0484f8754069454440d00_3", "pred": "Yes.", "sec": 1.284}
+{"id": "cb358f68fce7424fb521b6c5c020cfad_0", "pred": "Low.", "sec": 1.219}
+{"id": "cb358f68fce7424fb521b6c5c020cfad_1", "pred": "Yes.", "sec": 1.097}
+{"id": "cb358f68fce7424fb521b6c5c020cfad_2", "pred": "Low.", "sec": 1.094}
+{"id": "1c68f7c0ffc0484f8754069454440d00_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 3.134}
+{"id": "cb358f68fce7424fb521b6c5c020cfad_3", "pred": "Accelerating and going straight.", "sec": 1.599}
+{"id": "2868f91f245f480d9504299f6b94a6f9_3", "pred": "Black SUV.", "sec": 0.885}
+{"id": "2868f91f245f480d9504299f6b94a6f9_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.562}
+{"id": "2868f91f245f480d9504299f6b94a6f9_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.48}
+{"id": "2868f91f245f480d9504299f6b94a6f9_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.338}
+{"id": "d5a1fc03ea4d4876a0bc7a04e426fff8_2", "pred": "Yes.", "sec": 1.371}
+{"id": "d5a1fc03ea4d4876a0bc7a04e426fff8_1", "pred": "Black SUV.", "sec": 1.391}
+{"id": "d5a1fc03ea4d4876a0bc7a04e426fff8_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.926}
+{"id": "3b4819c740c142d585cbce2e19658c60_0", "pred": "Yes.", "sec": 0.848}
+{"id": "d5a1fc03ea4d4876a0bc7a04e426fff8_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.366}
+{"id": "3b4819c740c142d585cbce2e19658c60_2", "pred": "One truck is parked.", "sec": 1.268}
+{"id": "3b4819c740c142d585cbce2e19658c60_3", "pred": "Many pedestrians are moving.", "sec": 1.122}
+{"id": "3b4819c740c142d585cbce2e19658c60_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.488}
+{"id": "15ab3872150347678f4efca8c640ce75_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.741}
+{"id": "15ab3872150347678f4efca8c640ce75_3", "pred": "None.", "sec": 0.716}
+{"id": "15ab3872150347678f4efca8c640ce75_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.545}
+{"id": "15ab3872150347678f4efca8c640ce75_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.783}
+{"id": "fbd7c6f480404ebc83f7138418d79408_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.675}
+{"id": "fbd7c6f480404ebc83f7138418d79408_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.359}
+{"id": "fbd7c6f480404ebc83f7138418d79408_3", "pred": "Accelerate and go ahead, turn right.", "sec": 0.983}
+{"id": "fbd7c6f480404ebc83f7138418d79408_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.071}
+{"id": "1e8b732e51b849a484f642c387b75c1b_2", "pred": "Going ahead.", "sec": 1.396}
+{"id": "1e8b732e51b849a484f642c387b75c1b_1", "pred": "White sedan.", "sec": 1.402}
+{"id": "1e8b732e51b849a484f642c387b75c1b_3", "pred": "Yes.", "sec": 1.386}
+{"id": "1e8b732e51b849a484f642c387b75c1b_0", "pred": "Accelerating and going straight.", "sec": 1.41}
+{"id": "17a00680440148a495caf18f86077781_2", "pred": "Yes.", "sec": 1.347}
+{"id": "17a00680440148a495caf18f86077781_1", "pred": "White car.", "sec": 1.355}
+{"id": "17a00680440148a495caf18f86077781_0", "pred": "Going ahead.", "sec": 1.356}
+{"id": "17a00680440148a495caf18f86077781_3", "pred": "There is one pedestrian and one car in front of the ego car.", "sec": 2.412}
+{"id": "fa55911bfd0042999f97ee2741197378_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.175}
+{"id": "fa55911bfd0042999f97ee2741197378_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.459}
+{"id": "fa55911bfd0042999f97ee2741197378_2", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 1.6}
+{"id": "fa55911bfd0042999f97ee2741197378_3", "pred": "Go straight.", "sec": 0.963}
+{"id": "5a1f37aea5be4500a3f36e3764f273ad_0", "pred": "Go straight.", "sec": 1.341}
+{"id": "b954b1f2ddba46a794ef054b99064403_0", "pred": "None.", "sec": 0.758}
+{"id": "5a1f37aea5be4500a3f36e3764f273ad_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.703}
+{"id": "5a1f37aea5be4500a3f36e3764f273ad_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.145}
+{"id": "5a1f37aea5be4500a3f36e3764f273ad_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.719}
+{"id": "b954b1f2ddba46a794ef054b99064403_1", "pred": "No.", "sec": 0.969}
+{"id": "e91879b1ab1a4a7a80d2be6e89f2f5d8_0", "pred": "No.", "sec": 1.282}
+{"id": "b954b1f2ddba46a794ef054b99064403_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.893}
+{"id": "b954b1f2ddba46a794ef054b99064403_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.194}
+{"id": "e91879b1ab1a4a7a80d2be6e89f2f5d8_2", "pred": "No.", "sec": 0.479}
+{"id": "e91879b1ab1a4a7a80d2be6e89f2f5d8_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.434}
+{"id": "4a1ec83d5b87456cb68460eb6be01f6e_0", "pred": "Stationary.", "sec": 1.412}
+{"id": "4a1ec83d5b87456cb68460eb6be01f6e_1", "pred": "Yes.", "sec": 1.405}
+{"id": "e91879b1ab1a4a7a80d2be6e89f2f5d8_3", "pred": "Go straight.", "sec": 1.414}
+{"id": "4a1ec83d5b87456cb68460eb6be01f6e_2", "pred": "Low.", "sec": 1.247}
+{"id": "cc4fe0cb5e094d798902dc19ea800510_1", "pred": "Low.", "sec": 1.361}
+{"id": "cc4fe0cb5e094d798902dc19ea800510_0", "pred": "Yes.", "sec": 1.362}
+{"id": "4a1ec83d5b87456cb68460eb6be01f6e_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.131}
+{"id": "b1a40419ce4d49bc9106aa97e07d9e42_0", "pred": "White truck.", "sec": 0.779}
+{"id": "cc4fe0cb5e094d798902dc19ea800510_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.141}
+{"id": "cc4fe0cb5e094d798902dc19ea800510_3", "pred": "Many pedestrians are moving.", "sec": 0.789}
+{"id": "b1a40419ce4d49bc9106aa97e07d9e42_2", "pred": "None.", "sec": 1.344}
+{"id": "b1a40419ce4d49bc9106aa97e07d9e42_3", "pred": "Yes.", "sec": 1.339}
+{"id": "b1a40419ce4d49bc9106aa97e07d9e42_1", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.129}
+{"id": "35ff9260e5a24d6a85a0512e32ef9e14_1", "pred": "Yes.", "sec": 0.776}
+{"id": "35ff9260e5a24d6a85a0512e32ef9e14_2", "pred": "Black sedan.", "sec": 0.784}
+{"id": "35ff9260e5a24d6a85a0512e32ef9e14_3", "pred": "No.", "sec": 1.09}
+{"id": "b7dca9f28e4d4d7190ae37ffb32bde20_0", "pred": "Yes.", "sec": 1.093}
+{"id": "35ff9260e5a24d6a85a0512e32ef9e14_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.209}
+{"id": "b7dca9f28e4d4d7190ae37ffb32bde20_1", "pred": "White truck.", "sec": 1.094}
+{"id": "b7dca9f28e4d4d7190ae37ffb32bde20_2", "pred": "Low.", "sec": 1.359}
+{"id": "5906bd1823c84237aa5dd341b8127f5c_0", "pred": "Red light.", "sec": 1.357}
+{"id": "b7dca9f28e4d4d7190ae37ffb32bde20_3", "pred": "Going ahead.", "sec": 1.363}
+{"id": "5906bd1823c84237aa5dd341b8127f5c_1", "pred": "Accelerating and going straight.", "sec": 1.373}
+{"id": "5906bd1823c84237aa5dd341b8127f5c_2", "pred": "Low.", "sec": 1.364}
+{"id": "d07cdad3cb0e47229791ac93e7fbc5d6_1", "pred": "Yes.", "sec": 1.348}
+{"id": "5906bd1823c84237aa5dd341b8127f5c_3", "pred": "Going ahead.", "sec": 1.371}
+{"id": "d07cdad3cb0e47229791ac93e7fbc5d6_0", "pred": "White truck.", "sec": 1.371}
+{"id": "7a7c11a7956a4a77a2d538f5e83958af_0", "pred": "Yes.", "sec": 1.339}
+{"id": "7a7c11a7956a4a77a2d538f5e83958af_1", "pred": "Black truck.", "sec": 1.346}
+{"id": "d07cdad3cb0e47229791ac93e7fbc5d6_3", "pred": "Many pedestrians are moving.", "sec": 1.368}
+{"id": "7a7c11a7956a4a77a2d538f5e83958af_3", "pred": "Go straight.", "sec": 1.093}
+{"id": "d07cdad3cb0e47229791ac93e7fbc5d6_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.902}
+{"id": "bf0bb329b6db4de395d61f138c9e0eaf_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.523}
+{"id": "bf0bb329b6db4de395d61f138c9e0eaf_1", "pred": "Yes.", "sec": 0.445}
+{"id": "7a7c11a7956a4a77a2d538f5e83958af_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.629}
+{"id": "bf0bb329b6db4de395d61f138c9e0eaf_2", "pred": "Yes.", "sec": 1.095}
+{"id": "bf0bb329b6db4de395d61f138c9e0eaf_3", "pred": "Yes.", "sec": 1.098}
+{"id": "6701ecd1c9ca4e8c910aa4de6c0bd1e7_0", "pred": "Low.", "sec": 1.097}
+{"id": "6701ecd1c9ca4e8c910aa4de6c0bd1e7_1", "pred": "Moving.", "sec": 1.363}
+{"id": "6701ecd1c9ca4e8c910aa4de6c0bd1e7_2", "pred": "Moving.", "sec": 1.364}
+{"id": "6701ecd1c9ca4e8c910aa4de6c0bd1e7_3", "pred": "Two buses are moving.", "sec": 1.368}
+{"id": "73fe910f3ef647739a9a42ff3c31291c_1", "pred": "Yes.", "sec": 1.1}
+{"id": "73fe910f3ef647739a9a42ff3c31291c_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.456}
+{"id": "73fe910f3ef647739a9a42ff3c31291c_3", "pred": "Black sedan.", "sec": 1.096}
+{"id": "e080aab620344f29a60c0761dacf3780_1", "pred": "Yes.", "sec": 1.098}
+{"id": "e080aab620344f29a60c0761dacf3780_2", "pred": "Two cars are moving.", "sec": 1.106}
+{"id": "e080aab620344f29a60c0761dacf3780_0", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.425}
+{"id": "73fe910f3ef647739a9a42ff3c31291c_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.653}
+{"id": "e080aab620344f29a60c0761dacf3780_3", "pred": "Low.", "sec": 0.955}
+{"id": "7c7637690d8247a3b1f079420a33655d_0", "pred": "Many cars are moving.", "sec": 1.662}
+{"id": "7c7637690d8247a3b1f079420a33655d_1", "pred": "Low.", "sec": 1.36}
+{"id": "7c7637690d8247a3b1f079420a33655d_3", "pred": "Yes.", "sec": 1.16}
+{"id": "7c7637690d8247a3b1f079420a33655d_2", "pred": "Accelerating and going straight.", "sec": 1.799}
+{"id": "95238fce541b43818206225842924d4a_1", "pred": "Yes.", "sec": 1.211}
+{"id": "95238fce541b43818206225842924d4a_0", "pred": "Accelerating and going straight.", "sec": 1.733}
+{"id": "95238fce541b43818206225842924d4a_2", "pred": "Yes.", "sec": 1.298}
+{"id": "95238fce541b43818206225842924d4a_3", "pred": "Low.", "sec": 1.234}
+{"id": "2e5cace47d9f4b998a6b088c356ed486_0", "pred": "Black sedan.", "sec": 1.698}
+{"id": "2e5cace47d9f4b998a6b088c356ed486_3", "pred": "Moving.", "sec": 1.275}
+{"id": "2e5cace47d9f4b998a6b088c356ed486_2", "pred": "Two cars are moving.", "sec": 1.509}
+{"id": "2e5cace47d9f4b998a6b088c356ed486_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.299}
+{"id": "7c36879f3ba04809976c39fd03a8a01c_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.43}
+{"id": "7c36879f3ba04809976c39fd03a8a01c_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.609}
+{"id": "7c36879f3ba04809976c39fd03a8a01c_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.306}
+{"id": "7c36879f3ba04809976c39fd03a8a01c_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.584}
+{"id": "71aa010c521d4eeb9845d8d587ed68dc_0", "pred": "White truck.", "sec": 1.108}
+{"id": "71aa010c521d4eeb9845d8d587ed68dc_1", "pred": "Moving.", "sec": 1.101}
+{"id": "71aa010c521d4eeb9845d8d587ed68dc_2", "pred": "Keep going at the same speed.", "sec": 1.178}
+{"id": "71aa010c521d4eeb9845d8d587ed68dc_3", "pred": "None.", "sec": 1.326}
+{"id": "d7f0feb3df8d47dd80f05f0434423d78_1", "pred": "Yes.", "sec": 1.409}
+{"id": "d7f0feb3df8d47dd80f05f0434423d78_2", "pred": "Low.", "sec": 1.387}
+{"id": "d7f0feb3df8d47dd80f05f0434423d78_3", "pred": "No.", "sec": 1.084}
+{"id": "d7f0feb3df8d47dd80f05f0434423d78_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.649}
+{"id": "cfd47376746245e899d2223da787fc3d_2", "pred": "No.", "sec": 0.693}
+{"id": "cfd47376746245e899d2223da787fc3d_3", "pred": "None.", "sec": 0.76}
+{"id": "cfd47376746245e899d2223da787fc3d_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.99}
+{"id": "cfd47376746245e899d2223da787fc3d_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.073}
+{"id": "119c2c97aa5547cf9b5762a9791cf96d_0", "pred": "Keep going at the same speed.", "sec": 1.578}
+{"id": "119c2c97aa5547cf9b5762a9791cf96d_2", "pred": "Pedestrian.", "sec": 1.199}
+{"id": "119c2c97aa5547cf9b5762a9791cf96d_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.028}
+{"id": "119c2c97aa5547cf9b5762a9791cf96d_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.962}
+{"id": "1fe1d4ffcb2446fb9e6a626143faaa2f_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.517}
+{"id": "1fe1d4ffcb2446fb9e6a626143faaa2f_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.528}
+{"id": "1fe1d4ffcb2446fb9e6a626143faaa2f_2", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.543}
+{"id": "01f7ae23f477485f981b23f508ffd0c8_0", "pred": "Yes.", "sec": 0.784}
+{"id": "01f7ae23f477485f981b23f508ffd0c8_1", "pred": "Going ahead.", "sec": 0.787}
+{"id": "1fe1d4ffcb2446fb9e6a626143faaa2f_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.548}
+{"id": "459d40f4e71940eb930847582b16fd2a_1", "pred": "Low.", "sec": 1.343}
+{"id": "01f7ae23f477485f981b23f508ffd0c8_2", "pred": "Accelerating and going straight.", "sec": 1.366}
+{"id": "459d40f4e71940eb930847582b16fd2a_0", "pred": "One construction vehicle is moving.", "sec": 1.36}
+{"id": "01f7ae23f477485f981b23f508ffd0c8_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.603}
+{"id": "459d40f4e71940eb930847582b16fd2a_2", "pred": "Red light.", "sec": 1.351}
+{"id": "c5706fdc52ec4879a148e2cdd4c9b180_0", "pred": "Yes.", "sec": 1.419}
+{"id": "c5706fdc52ec4879a148e2cdd4c9b180_1", "pred": "Yes.", "sec": 1.269}
+{"id": "459d40f4e71940eb930847582b16fd2a_3", "pred": "Accelerating and going straight.", "sec": 1.589}
+{"id": "c5706fdc52ec4879a148e2cdd4c9b180_2", "pred": "Green light.", "sec": 1.401}
+{"id": "c5706fdc52ec4879a148e2cdd4c9b180_3", "pred": "One bus is moving.", "sec": 1.555}
+{"id": "37938fd79ce148c19b56c77d3a50b994_1", "pred": "Two cars are moving.", "sec": 1.556}
+{"id": "37938fd79ce148c19b56c77d3a50b994_2", "pred": "Yes.", "sec": 0.76}
+{"id": "37938fd79ce148c19b56c77d3a50b994_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.128}
+{"id": "b8d4a7e2b08c4d6880271ab60c3e2221_0", "pred": "Yes.", "sec": 1.264}
+{"id": "b8d4a7e2b08c4d6880271ab60c3e2221_1", "pred": "Low.", "sec": 1.221}
+{"id": "b8d4a7e2b08c4d6880271ab60c3e2221_2", "pred": "Moving.", "sec": 1.16}
+{"id": "37938fd79ce148c19b56c77d3a50b994_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.668}
+{"id": "b8d4a7e2b08c4d6880271ab60c3e2221_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.737}
+{"id": "abbab673b0c247f0a7fd11a59813c7b2_1", "pred": "Keep going at the same speed.", "sec": 1.351}
+{"id": "abbab673b0c247f0a7fd11a59813c7b2_0", "pred": "The bus in front of the ego car is moving.", "sec": 1.452}
+{"id": "abbab673b0c247f0a7fd11a59813c7b2_3", "pred": "Low.", "sec": 1.092}
+{"id": "abbab673b0c247f0a7fd11a59813c7b2_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.587}
+{"id": "e25cdf4e25464a919fb722baf1984982_1", "pred": "Moving.", "sec": 1.074}
+{"id": "e25cdf4e25464a919fb722baf1984982_0", "pred": "Go straight.", "sec": 1.102}
+{"id": "e25cdf4e25464a919fb722baf1984982_3", "pred": "Yes.", "sec": 1.361}
+{"id": "e25cdf4e25464a919fb722baf1984982_2", "pred": "Yes.", "sec": 1.361}
+{"id": "1e3d806f12b1473b8367bb78016e28af_1", "pred": "Many cars are parked.", "sec": 1.365}
+{"id": "1e3d806f12b1473b8367bb78016e28af_0", "pred": "Accelerating and going straight.", "sec": 1.379}
+{"id": "1e3d806f12b1473b8367bb78016e28af_3", "pred": "Low.", "sec": 1.385}
+{"id": "3bd38b7c268f40629b6d4aef1a6c7b8d_1", "pred": "Yes.", "sec": 1.367}
+{"id": "3bd38b7c268f40629b6d4aef1a6c7b8d_0", "pred": "White sedan.", "sec": 1.4}
+{"id": "1e3d806f12b1473b8367bb78016e28af_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.039}
+{"id": "3bd38b7c268f40629b6d4aef1a6c7b8d_3", "pred": "Stationary.", "sec": 1.295}
+{"id": "3bd38b7c268f40629b6d4aef1a6c7b8d_2", "pred": "Many cars are parked.", "sec": 1.385}
+{"id": "9b8cb11e23524dcea151d5e31ceb7241_3", "pred": "None.", "sec": 0.822}
+{"id": "9b8cb11e23524dcea151d5e31ceb7241_0", "pred": "No, there are no traffic elements in the front view.", "sec": 2.17}
+{"id": "9b8cb11e23524dcea151d5e31ceb7241_2", "pred": "Go straight.", "sec": 0.896}
+{"id": "9b8cb11e23524dcea151d5e31ceb7241_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.56}
+{"id": "ec9aef8cfe6b433ebc69a7724fef2f75_1", "pred": "Yes.", "sec": 1.335}
+{"id": "ec9aef8cfe6b433ebc69a7724fef2f75_2", "pred": "Yes.", "sec": 1.335}
+{"id": "ec9aef8cfe6b433ebc69a7724fef2f75_0", "pred": "None.", "sec": 1.334}
+{"id": "cd9ae4ce75334ff7a85806467b9a166f_2", "pred": "Low.", "sec": 1.034}
+{"id": "cd9ae4ce75334ff7a85806467b9a166f_0", "pred": "None.", "sec": 1.035}
+{"id": "cd9ae4ce75334ff7a85806467b9a166f_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.464}
+{"id": "ec9aef8cfe6b433ebc69a7724fef2f75_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.167}
+{"id": "cd9ae4ce75334ff7a85806467b9a166f_3", "pred": "Yes.", "sec": 0.875}
+{"id": "3c018214aed0490ebee671429176139c_2", "pred": "Yes.", "sec": 1.014}
+{"id": "3c018214aed0490ebee671429176139c_3", "pred": "Stationary.", "sec": 0.949}
+{"id": "3c018214aed0490ebee671429176139c_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.924}
+{"id": "021fe3dfd6554cffb439538942767ac7_1", "pred": "Stationary.", "sec": 0.989}
+{"id": "3c018214aed0490ebee671429176139c_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.048}
+{"id": "021fe3dfd6554cffb439538942767ac7_2", "pred": "No.", "sec": 0.769}
+{"id": "021fe3dfd6554cffb439538942767ac7_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.863}
+{"id": "a385bb47325647bd804731c389a96097_1", "pred": "Stationary.", "sec": 1.212}
+{"id": "a385bb47325647bd804731c389a96097_2", "pred": "Yes.", "sec": 0.822}
+{"id": "021fe3dfd6554cffb439538942767ac7_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.114}
+{"id": "02561ad1299d45f0981906daa0cffc51_1", "pred": "Yes.", "sec": 0.625}
+{"id": "a385bb47325647bd804731c389a96097_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.234}
+{"id": "02561ad1299d45f0981906daa0cffc51_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.165}
+{"id": "a385bb47325647bd804731c389a96097_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.893}
+{"id": "02561ad1299d45f0981906daa0cffc51_2", "pred": "Low.", "sec": 1.131}
+{"id": "02561ad1299d45f0981906daa0cffc51_3", "pred": "None.", "sec": 1.254}
+{"id": "710d81bfcd554fbdb49ceff986f9d6a0_1", "pred": "One construction vehicle is moving.", "sec": 1.757}
+{"id": "710d81bfcd554fbdb49ceff986f9d6a0_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.044}
+{"id": "710d81bfcd554fbdb49ceff986f9d6a0_3", "pred": "One bicycle is parked.", "sec": 0.893}
+{"id": "710d81bfcd554fbdb49ceff986f9d6a0_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.261}
+{"id": "6a38e09fa2ba49828d0d15aa558dbb55_0", "pred": "Yes.", "sec": 1.246}
+{"id": "6a38e09fa2ba49828d0d15aa558dbb55_2", "pred": "Black SUV.", "sec": 1.531}
+{"id": "6a38e09fa2ba49828d0d15aa558dbb55_3", "pred": "Yes.", "sec": 1.302}
+{"id": "da393de18de749a98d3130ee8d4c4924_2", "pred": "Accelerating and going straight.", "sec": 0.94}
+{"id": "da393de18de749a98d3130ee8d4c4924_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.249}
+{"id": "da393de18de749a98d3130ee8d4c4924_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 0.96}
+{"id": "6a38e09fa2ba49828d0d15aa558dbb55_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.112}
+{"id": "da393de18de749a98d3130ee8d4c4924_3", "pred": "Stationary.", "sec": 1.21}
+{"id": "3bef4724849847ce938f6658eb56ce20_0", "pred": "Moving.", "sec": 1.203}
+{"id": "3bef4724849847ce938f6658eb56ce20_1", "pred": "Going ahead.", "sec": 1.343}
+{"id": "3bef4724849847ce938f6658eb56ce20_2", "pred": "Low.", "sec": 1.258}
+{"id": "7b4ac539f491478fba47e53ebaec3c0f_0", "pred": "Yes.", "sec": 1.369}
+{"id": "7b4ac539f491478fba47e53ebaec3c0f_1", "pred": "Yes.", "sec": 1.374}
+{"id": "3bef4724849847ce938f6658eb56ce20_3", "pred": "Accelerating and going straight.", "sec": 1.749}
+{"id": "7b4ac539f491478fba47e53ebaec3c0f_2", "pred": "None.", "sec": 1.199}
+{"id": "9897195554d64f90856681a17d008b94_0", "pred": "Bus.", "sec": 1.373}
+{"id": "7b4ac539f491478fba47e53ebaec3c0f_3", "pred": "Many cars are moving.", "sec": 1.613}
+{"id": "9897195554d64f90856681a17d008b94_1", "pred": "Yes.", "sec": 1.246}
+{"id": "9897195554d64f90856681a17d008b94_2", "pred": "Going ahead.", "sec": 1.265}
+{"id": "7df06871e2ea4f9a8166f1b98ab76a7c_1", "pred": "Low.", "sec": 1.356}
+{"id": "9897195554d64f90856681a17d008b94_3", "pred": "Accelerating and going straight.", "sec": 1.46}
+{"id": "7df06871e2ea4f9a8166f1b98ab76a7c_0", "pred": "Accelerating and going straight.", "sec": 1.392}
+{"id": "7df06871e2ea4f9a8166f1b98ab76a7c_2", "pred": "There are many pedestrians and one traffic light in front of the ego car.", "sec": 2.296}
+{"id": "7df06871e2ea4f9a8166f1b98ab76a7c_3", "pred": "Accelerating and going straight.", "sec": 1.094}
+{"id": "714575d2ef8e45e098203c62f931815b_1", "pred": "Keep going at the same speed.", "sec": 1.1}
+{"id": "714575d2ef8e45e098203c62f931815b_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.081}
+{"id": "714575d2ef8e45e098203c62f931815b_2", "pred": "Low.", "sec": 1.075}
+{"id": "714575d2ef8e45e098203c62f931815b_3", "pred": "Red light.", "sec": 1.154}
+{"id": "0e950d121d5a463ea0bbbc553e466d67_1", "pred": "Go straight.", "sec": 1.143}
+{"id": "0e950d121d5a463ea0bbbc553e466d67_2", "pred": "Yes.", "sec": 1.072}
+{"id": "0e950d121d5a463ea0bbbc553e466d67_3", "pred": "Moving.", "sec": 0.993}
+{"id": "0e950d121d5a463ea0bbbc553e466d67_0", "pred": "No, there are no traffic elements in the front view.", "sec": 2.122}
+{"id": "40be36789a1c45cb9562b0d515ad7d23_0", "pred": "Go straight.", "sec": 1.365}
+{"id": "40be36789a1c45cb9562b0d515ad7d23_2", "pred": "Green light.", "sec": 1.361}
+{"id": "40be36789a1c45cb9562b0d515ad7d23_3", "pred": "Going ahead.", "sec": 1.365}
+{"id": "40be36789a1c45cb9562b0d515ad7d23_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.732}
+{"id": "8f7b1983f2b44b32beeaaf2461a8bbb3_1", "pred": "Moving.", "sec": 1.252}
+{"id": "8f7b1983f2b44b32beeaaf2461a8bbb3_3", "pred": "Go straight.", "sec": 1.269}
+{"id": "8f7b1983f2b44b32beeaaf2461a8bbb3_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.937}
+{"id": "d08cca0f18ee4ba0b05b63133fd40f37_0", "pred": "Yes.", "sec": 0.693}
+{"id": "8f7b1983f2b44b32beeaaf2461a8bbb3_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.101}
+{"id": "d08cca0f18ee4ba0b05b63133fd40f37_3", "pred": "Yes.", "sec": 1.242}
+{"id": "d08cca0f18ee4ba0b05b63133fd40f37_2", "pred": "Keep going at the same speed.", "sec": 1.354}
+{"id": "f5351042aeb84af48969bbe7219e08c9_0", "pred": "Accelerating and going straight.", "sec": 1.278}
+{"id": "d08cca0f18ee4ba0b05b63133fd40f37_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.957}
+{"id": "f5351042aeb84af48969bbe7219e08c9_1", "pred": "Low.", "sec": 0.946}
+{"id": "f5351042aeb84af48969bbe7219e08c9_2", "pred": "Yes.", "sec": 1.316}
+{"id": "24d2204086e147b3b8f3033e0cc09c6e_0", "pred": "Two cars are moving.", "sec": 1.673}
+{"id": "24d2204086e147b3b8f3033e0cc09c6e_1", "pred": "Going ahead.", "sec": 1.214}
+{"id": "24d2204086e147b3b8f3033e0cc09c6e_2", "pred": "Yes.", "sec": 0.821}
+{"id": "f5351042aeb84af48969bbe7219e08c9_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.139}
+{"id": "e8feb80fc4214f91bfb744f4fec87969_1", "pred": "Moving.", "sec": 1.3}
+{"id": "e8feb80fc4214f91bfb744f4fec87969_0", "pred": "pedestrians, traffic, and pedestrians should be very careful.", "sec": 1.564}
+{"id": "24d2204086e147b3b8f3033e0cc09c6e_3", "pred": "There are many pedestrians and one traffic light in front of the ego car.", "sec": 1.798}
+{"id": "e8feb80fc4214f91bfb744f4fec87969_2", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.918}
+{"id": "f5cf6738a94f43ccb1ceb431cd6c1203_0", "pred": "Many cars are parked.", "sec": 1.324}
+{"id": "f5cf6738a94f43ccb1ceb431cd6c1203_2", "pred": "Black sedan.", "sec": 0.841}
+{"id": "f5cf6738a94f43ccb1ceb431cd6c1203_1", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.954}
+{"id": "f5cf6738a94f43ccb1ceb431cd6c1203_3", "pred": "Yes.", "sec": 0.781}
+{"id": "e8feb80fc4214f91bfb744f4fec87969_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.742}
+{"id": "f95390db354847229dc1f22820f86821_2", "pred": "Yes.", "sec": 0.906}
+{"id": "f95390db354847229dc1f22820f86821_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.803}
+{"id": "f95390db354847229dc1f22820f86821_1", "pred": "Accelerating and going straight.", "sec": 1.28}
+{"id": "6c47b051ce174f0880dbccf9b275864a_1", "pred": "Go straight.", "sec": 1.129}
+{"id": "6c47b051ce174f0880dbccf9b275864a_0", "pred": "Keep going at the same speed.", "sec": 1.295}
+{"id": "f95390db354847229dc1f22820f86821_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.845}
+{"id": "6c47b051ce174f0880dbccf9b275864a_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.848}
+{"id": "6c47b051ce174f0880dbccf9b275864a_3", "pred": "None.", "sec": 1.013}
+{"id": "49d2a344c3ab44c79669f9b41b740c60_0", "pred": "Yes.", "sec": 1.084}
+{"id": "49d2a344c3ab44c79669f9b41b740c60_1", "pred": "One truck is moving.", "sec": 1.795}
+{"id": "49d2a344c3ab44c79669f9b41b740c60_2", "pred": "Yes.", "sec": 1.201}
+{"id": "49d2a344c3ab44c79669f9b41b740c60_3", "pred": "Yes.", "sec": 1.2}
+{"id": "e5890009080f4072a10f6b4b8250cbd7_0", "pred": "None.", "sec": 1.192}
+{"id": "e5890009080f4072a10f6b4b8250cbd7_3", "pred": "Black SUV.", "sec": 1.323}
+{"id": "e5890009080f4072a10f6b4b8250cbd7_2", "pred": "Accelerating and going straight.", "sec": 1.403}
+{"id": "8c9bfbf367084054bb1f0115e6f8a20e_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.622}
+{"id": "e5890009080f4072a10f6b4b8250cbd7_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.433}
+{"id": "8c9bfbf367084054bb1f0115e6f8a20e_3", "pred": "Yes.", "sec": 1.004}
+{"id": "8c9bfbf367084054bb1f0115e6f8a20e_2", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.704}
+{"id": "8c9bfbf367084054bb1f0115e6f8a20e_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.789}
+{"id": "c8f6ccc2962b4ea98fa14e12d4c330ef_0", "pred": "Accelerating and going straight.", "sec": 1.071}
+{"id": "c8f6ccc2962b4ea98fa14e12d4c330ef_1", "pred": "Black sedan.", "sec": 1.104}
+{"id": "25e3b4543fa8495cbfbb3ccad476957d_0", "pred": "Light truck.", "sec": 1.344}
+{"id": "c8f6ccc2962b4ea98fa14e12d4c330ef_3", "pred": "One truck is parked.", "sec": 1.515}
+{"id": "c8f6ccc2962b4ea98fa14e12d4c330ef_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.264}
+{"id": "25e3b4543fa8495cbfbb3ccad476957d_2", "pred": "Yes.", "sec": 0.832}
+{"id": "25e3b4543fa8495cbfbb3ccad476957d_3", "pred": "Two trucks are moving.", "sec": 1.179}
+{"id": "25e3b4543fa8495cbfbb3ccad476957d_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.135}
+{"id": "13b1c7b127494822990819c066d19d21_0", "pred": "Go straight.", "sec": 1.012}
+{"id": "13b1c7b127494822990819c066d19d21_3", "pred": "Two trucks are moving.", "sec": 1.233}
+{"id": "13b1c7b127494822990819c066d19d21_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.718}
+{"id": "07dc3de5af97483687c849c964b72e3f_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.371}
+{"id": "13b1c7b127494822990819c066d19d21_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.882}
+{"id": "07dc3de5af97483687c849c964b72e3f_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.234}
+{"id": "07dc3de5af97483687c849c964b72e3f_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 1.588}
+{"id": "9cf4e06585fc4e258581d2381c7e7402_0", "pred": "Two buses are moving.", "sec": 0.512}
+{"id": "9cf4e06585fc4e258581d2381c7e7402_1", "pred": "Yes.", "sec": 1.077}
+{"id": "07dc3de5af97483687c849c964b72e3f_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.419}
+{"id": "9cf4e06585fc4e258581d2381c7e7402_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.648}
+{"id": "7ff950c3dabe429f84aad5a161535ef4_0", "pred": "Moving.", "sec": 0.578}
+{"id": "7ff950c3dabe429f84aad5a161535ef4_1", "pred": "One car is moving.", "sec": 1.255}
+{"id": "7ff950c3dabe429f84aad5a161535ef4_3", "pred": "White truck.", "sec": 0.952}
+{"id": "9cf4e06585fc4e258581d2381c7e7402_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.828}
+{"id": "7ff950c3dabe429f84aad5a161535ef4_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.323}
+{"id": "2b72aec6266143bc910226405fd836fe_1", "pred": "Low.", "sec": 1.193}
+{"id": "2b72aec6266143bc910226405fd836fe_2", "pred": "No.", "sec": 1.268}
+{"id": "2b72aec6266143bc910226405fd836fe_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.205}
+{"id": "821d9fe116384ad694de1cc6aeaada92_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.18}
+{"id": "821d9fe116384ad694de1cc6aeaada92_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.022}
+{"id": "2b72aec6266143bc910226405fd836fe_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.874}
+{"id": "1215ff38637849ab9a5282b5eeb662ab_0", "pred": "Go straight.", "sec": 0.952}
+{"id": "821d9fe116384ad694de1cc6aeaada92_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.572}
+{"id": "821d9fe116384ad694de1cc6aeaada92_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.554}
+{"id": "1215ff38637849ab9a5282b5eeb662ab_3", "pred": "None.", "sec": 1.01}
+{"id": "1215ff38637849ab9a5282b5eeb662ab_1", "pred": "There is one pedestrian and two cars in front of the ego car.", "sec": 1.555}
+{"id": "1215ff38637849ab9a5282b5eeb662ab_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.482}
+{"id": "87ab2fabf08e4b7bbd359fe8a9b97117_1", "pred": "None.", "sec": 0.933}
+{"id": "87ab2fabf08e4b7bbd359fe8a9b97117_0", "pred": "The object in the lane with the arrow is the important object.", "sec": 1.783}
+{"id": "41fefd13f9c84db5b4674453ed07f1ed_0", "pred": "None.", "sec": 0.846}
+{"id": "87ab2fabf08e4b7bbd359fe8a9b97117_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.781}
+{"id": "87ab2fabf08e4b7bbd359fe8a9b97117_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.629}
+{"id": "41fefd13f9c84db5b4674453ed07f1ed_1", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.222}
+{"id": "41fefd13f9c84db5b4674453ed07f1ed_2", "pred": "White sedan.", "sec": 1.344}
+{"id": "2bc7f9f7883b4a998dcb85f30b3ee0cc_1", "pred": "Low.", "sec": 1.135}
+{"id": "2bc7f9f7883b4a998dcb85f30b3ee0cc_3", "pred": "Yes.", "sec": 0.683}
+{"id": "2bc7f9f7883b4a998dcb85f30b3ee0cc_2", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.042}
+{"id": "2bc7f9f7883b4a998dcb85f30b3ee0cc_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.952}
+{"id": "41fefd13f9c84db5b4674453ed07f1ed_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.962}
+{"id": "fa7cb3d3393d45dabd25c7a925e29d3d_1", "pred": "Moving.", "sec": 0.604}
+{"id": "fa7cb3d3393d45dabd25c7a925e29d3d_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.557}
+{"id": "fa7cb3d3393d45dabd25c7a925e29d3d_3", "pred": "Yes.", "sec": 1.155}
+{"id": "caa8be4d272d49719693a75c0eb68737_0", "pred": "Moving.", "sec": 1.22}
+{"id": "caa8be4d272d49719693a75c0eb68737_1", "pred": "Pedestrian.", "sec": 1.306}
+{"id": "caa8be4d272d49719693a75c0eb68737_2", "pred": "Low.", "sec": 1.012}
+{"id": "caa8be4d272d49719693a75c0eb68737_3", "pred": "Go straight.", "sec": 1.098}
+{"id": "a4fbe6b37bef4dba861bbfe93b82da59_0", "pred": "Low.", "sec": 1.014}
+{"id": "fa7cb3d3393d45dabd25c7a925e29d3d_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.651}
+{"id": "a4fbe6b37bef4dba861bbfe93b82da59_2", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.362}
+{"id": "a4fbe6b37bef4dba861bbfe93b82da59_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.521}
+{"id": "a4fbe6b37bef4dba861bbfe93b82da59_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.49}
+{"id": "cb7762a9cf1d42c7b63c234abc8b342c_0", "pred": "Stationary.", "sec": 1.102}
+{"id": "cb7762a9cf1d42c7b63c234abc8b342c_1", "pred": "White truck.", "sec": 1.224}
+{"id": "cb7762a9cf1d42c7b63c234abc8b342c_2", "pred": "Accelerating and going straight.", "sec": 1.702}
+{"id": "cb7762a9cf1d42c7b63c234abc8b342c_3", "pred": "Low.", "sec": 1.09}
+{"id": "090f91fbe1c14e5babaf6d951dfa9ef2_3", "pred": "Yes.", "sec": 0.881}
+{"id": "090f91fbe1c14e5babaf6d951dfa9ef2_2", "pred": "One truck is moving.", "sec": 1.17}
+{"id": "090f91fbe1c14e5babaf6d951dfa9ef2_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.807}
+{"id": "090f91fbe1c14e5babaf6d951dfa9ef2_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.676}
+{"id": "a250ff59a7f6454caacf61c4b9e48e17_0", "pred": "Yes.", "sec": 1.37}
+{"id": "a250ff59a7f6454caacf61c4b9e48e17_1", "pred": "Yes.", "sec": 1.372}
+{"id": "a250ff59a7f6454caacf61c4b9e48e17_2", "pred": "Low.", "sec": 1.372}
+{"id": "0b0758daa8c94fbfabf45d0e24e1e37e_0", "pred": "Moving.", "sec": 1.06}
+{"id": "0b0758daa8c94fbfabf45d0e24e1e37e_2", "pred": "Low.", "sec": 1.06}
+{"id": "f7da7dd25696465baadbd241c7c04b0b_0", "pred": "Yes.", "sec": 0.763}
+{"id": "0b0758daa8c94fbfabf45d0e24e1e37e_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.832}
+{"id": "a250ff59a7f6454caacf61c4b9e48e17_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.186}
+{"id": "0b0758daa8c94fbfabf45d0e24e1e37e_3", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.763}
+{"id": "f7da7dd25696465baadbd241c7c04b0b_1", "pred": "Two trucks are moving.", "sec": 1.243}
+{"id": "b6e06344dbc74719a9a793cb71cdb6d0_0", "pred": "Accelerating and going straight.", "sec": 0.886}
+{"id": "b6e06344dbc74719a9a793cb71cdb6d0_1", "pred": "Yes.", "sec": 0.636}
+{"id": "f7da7dd25696465baadbd241c7c04b0b_2", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.043}
+{"id": "b6e06344dbc74719a9a793cb71cdb6d0_2", "pred": "Going ahead.", "sec": 1.09}
+{"id": "f7da7dd25696465baadbd241c7c04b0b_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.976}
+{"id": "40896e93312649f6a858080df01ff723_0", "pred": "White car.", "sec": 0.94}
+{"id": "b6e06344dbc74719a9a793cb71cdb6d0_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.997}
+{"id": "40896e93312649f6a858080df01ff723_3", "pred": "Go straight.", "sec": 1.198}
+{"id": "40896e93312649f6a858080df01ff723_2", "pred": "Many pedestrians are moving.", "sec": 1.358}
+{"id": "40896e93312649f6a858080df01ff723_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.013}
+{"id": "74f1506fb3f348a28783f117d9e50ff7_2", "pred": "Accelerating and going straight.", "sec": 1.186}
+{"id": "74f1506fb3f348a28783f117d9e50ff7_3", "pred": "Moving.", "sec": 0.562}
+{"id": "74f1506fb3f348a28783f117d9e50ff7_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.367}
+{"id": "c901e00f77d84b79a8d7d6fc5b2f83af_1", "pred": "Go straight.", "sec": 1.057}
+{"id": "74f1506fb3f348a28783f117d9e50ff7_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.736}
+{"id": "c901e00f77d84b79a8d7d6fc5b2f83af_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.485}
+{"id": "c901e00f77d84b79a8d7d6fc5b2f83af_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.506}
+{"id": "6e04634c38d24707b0105042eed605ec_1", "pred": "Yes.", "sec": 0.97}
+{"id": "c901e00f77d84b79a8d7d6fc5b2f83af_3", "pred": "There are two cars in front of the ego car.", "sec": 1.424}
+{"id": "6e04634c38d24707b0105042eed605ec_2", "pred": "Two bicycles are moving.", "sec": 0.981}
+{"id": "6e04634c38d24707b0105042eed605ec_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.582}
+{"id": "75e82936af3341b98f6aac627e82b3ce_1", "pred": "Go straight.", "sec": 1.372}
+{"id": "6e04634c38d24707b0105042eed605ec_3", "pred": "There are two cars in front of the ego car.", "sec": 1.412}
+{"id": "75e82936af3341b98f6aac627e82b3ce_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.512}
+{"id": "75e82936af3341b98f6aac627e82b3ce_0", "pred": "There is one white car and one truck in front of the ego car.", "sec": 2.104}
+{"id": "75e82936af3341b98f6aac627e82b3ce_3", "pred": "Moving.", "sec": 0.87}
+{"id": "1f849b9356d54294b0ad4a9045fe244c_1", "pred": "White SUV.", "sec": 1.482}
+{"id": "1f849b9356d54294b0ad4a9045fe244c_2", "pred": "Yes.", "sec": 1.067}
+{"id": "1f849b9356d54294b0ad4a9045fe244c_3", "pred": "Yes.", "sec": 0.933}
+{"id": "1f849b9356d54294b0ad4a9045fe244c_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.794}
+{"id": "4c4556946f884a32a94f5507a45e9eef_0", "pred": "Go straight.", "sec": 1.363}
+{"id": "4c4556946f884a32a94f5507a45e9eef_2", "pred": "Going ahead.", "sec": 1.359}
+{"id": "4c4556946f884a32a94f5507a45e9eef_1", "pred": "Two cars are moving.", "sec": 1.378}
+{"id": "4c4556946f884a32a94f5507a45e9eef_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.241}
+{"id": "f53f20f884774654a5424ed1e1d439ce_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.474}
+{"id": "f53f20f884774654a5424ed1e1d439ce_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.475}
+{"id": "f53f20f884774654a5424ed1e1d439ce_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving very fast.", "sec": 1.845}
+{"id": "45ee86d8b3ce4efc8bb6bbb1f5df32f0_2", "pred": "Red light.", "sec": 0.737}
+{"id": "45ee86d8b3ce4efc8bb6bbb1f5df32f0_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.15}
+{"id": "45ee86d8b3ce4efc8bb6bbb1f5df32f0_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.157}
+{"id": "f53f20f884774654a5424ed1e1d439ce_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 1.796}
+{"id": "379da2cf3d6a4956b174ca95148bddd9_1", "pred": "Yes.", "sec": 1.361}
+{"id": "379da2cf3d6a4956b174ca95148bddd9_0", "pred": "Black SUV.", "sec": 1.369}
+{"id": "45ee86d8b3ce4efc8bb6bbb1f5df32f0_3", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.644}
+{"id": "1b84132c4dc44eba94dfe7cac895efbd_0", "pred": "Black SUV.", "sec": 1.108}
+{"id": "1b84132c4dc44eba94dfe7cac895efbd_1", "pred": "Many pedestrians are moving.", "sec": 0.879}
+{"id": "379da2cf3d6a4956b174ca95148bddd9_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.999}
+{"id": "1b84132c4dc44eba94dfe7cac895efbd_2", "pred": "Yes.", "sec": 0.757}
+{"id": "1b84132c4dc44eba94dfe7cac895efbd_3", "pred": "Yes.", "sec": 0.892}
+{"id": "6d670c30088d4e078c08dd8cee7d3a50_0", "pred": "No.", "sec": 1.068}
+{"id": "6d670c30088d4e078c08dd8cee7d3a50_1", "pred": "Yes.", "sec": 1.07}
+{"id": "379da2cf3d6a4956b174ca95148bddd9_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.944}
+{"id": "6d670c30088d4e078c08dd8cee7d3a50_2", "pred": "Yes.", "sec": 1.075}
+{"id": "5fbf646e371a44fcb6ebd6b9e6fa0f1f_0", "pred": "Moving.", "sec": 1.364}
+{"id": "5fbf646e371a44fcb6ebd6b9e6fa0f1f_1", "pred": "Turn left.", "sec": 1.371}
+{"id": "6d670c30088d4e078c08dd8cee7d3a50_3", "pred": "Many pedestrians are moving.", "sec": 1.539}
+{"id": "5fbf646e371a44fcb6ebd6b9e6fa0f1f_2", "pred": "Black SUV.", "sec": 1.226}
+{"id": "5f398cc04c3341e4b0757c7b8190e88f_1", "pred": "Yes.", "sec": 1.339}
+{"id": "5f398cc04c3341e4b0757c7b8190e88f_0", "pred": "Red light.", "sec": 1.347}
+{"id": "5f398cc04c3341e4b0757c7b8190e88f_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.057}
+{"id": "5f398cc04c3341e4b0757c7b8190e88f_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.05}
+{"id": "5fbf646e371a44fcb6ebd6b9e6fa0f1f_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.497}
+{"id": "4cdb49e3b72f4ecea7bc337b6cc8b41a_1", "pred": "Moving.", "sec": 0.497}
+{"id": "4cdb49e3b72f4ecea7bc337b6cc8b41a_0", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.295}
+{"id": "4cdb49e3b72f4ecea7bc337b6cc8b41a_2", "pred": "Yes.", "sec": 1.245}
+{"id": "71600d00c86144718247487b3f4df878_0", "pred": "Green sign.", "sec": 1.45}
+{"id": "71600d00c86144718247487b3f4df878_2", "pred": "Yes.", "sec": 0.832}
+{"id": "71600d00c86144718247487b3f4df878_3", "pred": "Stationary.", "sec": 0.849}
+{"id": "71600d00c86144718247487b3f4df878_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.383}
+{"id": "b7275d52179546fb88f4c523f3737933_1", "pred": "Yes.", "sec": 0.903}
+{"id": "b7275d52179546fb88f4c523f3737933_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.324}
+{"id": "4cdb49e3b72f4ecea7bc337b6cc8b41a_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.314}
+{"id": "b7275d52179546fb88f4c523f3737933_3", "pred": "Stationary.", "sec": 1.064}
+{"id": "d2170a4a449542fc8a79c03aca5b288d_1", "pred": "Yes.", "sec": 1.035}
+{"id": "d2170a4a449542fc8a79c03aca5b288d_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.721}
+{"id": "d2170a4a449542fc8a79c03aca5b288d_2", "pred": "Low.", "sec": 0.78}
+{"id": "d2170a4a449542fc8a79c03aca5b288d_3", "pred": "Red light.", "sec": 0.923}
+{"id": "b7275d52179546fb88f4c523f3737933_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.005}
+{"id": "8540dea94154421689f242eb4f5d51ed_3", "pred": "Yes.", "sec": 0.977}
+{"id": "8540dea94154421689f242eb4f5d51ed_0", "pred": "Two of the pedestrians are moving, and one is standing.", "sec": 1.512}
+{"id": "8540dea94154421689f242eb4f5d51ed_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.514}
+{"id": "8540dea94154421689f242eb4f5d51ed_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.364}
+{"id": "dae6a9febc3447b0999dec350965e67a_3", "pred": "Yes.", "sec": 1.283}
+{"id": "dae6a9febc3447b0999dec350965e67a_2", "pred": "White and black sign.", "sec": 1.306}
+{"id": "dae6a9febc3447b0999dec350965e67a_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.593}
+{"id": "625cb28093bd49b2909865618b09bf30_0", "pred": "Go straight.", "sec": 1.024}
+{"id": "625cb28093bd49b2909865618b09bf30_1", "pred": "Accelerating and going straight.", "sec": 1.325}
+{"id": "625cb28093bd49b2909865618b09bf30_2", "pred": "Safety, Speed.", "sec": 1.155}
+{"id": "625cb28093bd49b2909865618b09bf30_3", "pred": "None.", "sec": 0.752}
+{"id": "dae6a9febc3447b0999dec350965e67a_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.437}
+{"id": "03635bc0b8154a5790ee994192ba9017_1", "pred": "Yes.", "sec": 1.131}
+{"id": "03635bc0b8154a5790ee994192ba9017_0", "pred": "Many pedestrians are moving.", "sec": 1.551}
+{"id": "03635bc0b8154a5790ee994192ba9017_2", "pred": "Keep going at the same speed.", "sec": 1.772}
+{"id": "7d858cfead5048bc9052699b51464806_0", "pred": "Yes.", "sec": 1.068}
+{"id": "03635bc0b8154a5790ee994192ba9017_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.013}
+{"id": "1e7cd9c4ba56457f945d1912f0e43e73_0", "pred": "Going ahead.", "sec": 0.69}
+{"id": "7d858cfead5048bc9052699b51464806_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.222}
+{"id": "7d858cfead5048bc9052699b51464806_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.308}
+{"id": "1e7cd9c4ba56457f945d1912f0e43e73_1", "pred": "Yes.", "sec": 1.006}
+{"id": "1e7cd9c4ba56457f945d1912f0e43e73_2", "pred": "Slow.", "sec": 1.083}
+{"id": "7d858cfead5048bc9052699b51464806_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.955}
+{"id": "a4ba2ac186aa4efbbd2d1396665ced0d_0", "pred": "Keep going at the same speed.", "sec": 1.152}
+{"id": "1e7cd9c4ba56457f945d1912f0e43e73_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.064}
+{"id": "a4ba2ac186aa4efbbd2d1396665ced0d_1", "pred": "Keep going at the same speed.", "sec": 1.075}
+{"id": "a4ba2ac186aa4efbbd2d1396665ced0d_2", "pred": "There are two pedestrians in front of the ego car.", "sec": 1.169}
+{"id": "0f8910c8005d43029efa7de74e59ab44_0", "pred": "No.", "sec": 1.366}
+{"id": "0f8910c8005d43029efa7de74e59ab44_2", "pred": "Black car.", "sec": 1.287}
+{"id": "a4ba2ac186aa4efbbd2d1396665ced0d_3", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 2.037}
+{"id": "0f8910c8005d43029efa7de74e59ab44_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.022}
+{"id": "a3fd031b3ec64e0b8173317e88927729_0", "pred": "Yes.", "sec": 0.867}
+{"id": "0f8910c8005d43029efa7de74e59ab44_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.708}
+{"id": "a3fd031b3ec64e0b8173317e88927729_1", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.528}
+{"id": "a3fd031b3ec64e0b8173317e88927729_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.535}
+{"id": "a3fd031b3ec64e0b8173317e88927729_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving slowly.", "sec": 1.334}
+{"id": "1de8245a7c92454a81b13883ae1a5eca_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.484}
+{"id": "1de8245a7c92454a81b13883ae1a5eca_1", "pred": "Red sign.", "sec": 1.094}
+{"id": "1de8245a7c92454a81b13883ae1a5eca_3", "pred": "None.", "sec": 1.137}
+{"id": "1de8245a7c92454a81b13883ae1a5eca_2", "pred": "Keep going at the same speed.", "sec": 1.779}
+{"id": "13d8ba3229ab42afa91ca78380266b25_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.526}
+{"id": "13d8ba3229ab42afa91ca78380266b25_2", "pred": "Yes, the vehicle can change to the right lane.", "sec": 1.365}
+{"id": "13d8ba3229ab42afa91ca78380266b25_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.441}
+{"id": "13d8ba3229ab42afa91ca78380266b25_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.048}
+{"id": "3e2583bef9e849a192c3c4ea21768237_0", "pred": "Low.", "sec": 1.245}
+{"id": "3e2583bef9e849a192c3c4ea21768237_2", "pred": "Yes.", "sec": 1.314}
+{"id": "3e2583bef9e849a192c3c4ea21768237_3", "pred": "Low.", "sec": 1.316}
+{"id": "3e2583bef9e849a192c3c4ea21768237_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.459}
+{"id": "0fbd36207be943fa874684ffb22bf256_0", "pred": "One motorcycle is moving.", "sec": 1.228}
+{"id": "0fbd36207be943fa874684ffb22bf256_3", "pred": "None.", "sec": 0.76}
+{"id": "0fbd36207be943fa874684ffb22bf256_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.611}
+{"id": "d538bb728f8f40698d8147a0361a6e92_0", "pred": "Red light.", "sec": 0.767}
+{"id": "0fbd36207be943fa874684ffb22bf256_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.92}
+{"id": "ff141f02933945aa97307cfe1269ab3b_0", "pred": "Going ahead.", "sec": 1.323}
+{"id": "d538bb728f8f40698d8147a0361a6e92_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.498}
+{"id": "d538bb728f8f40698d8147a0361a6e92_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.585}
+{"id": "d538bb728f8f40698d8147a0361a6e92_2", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.658}
+{"id": "ff141f02933945aa97307cfe1269ab3b_1", "pred": "Accelerating and going straight.", "sec": 1.446}
+{"id": "ff141f02933945aa97307cfe1269ab3b_3", "pred": "Yes.", "sec": 1.204}
+{"id": "16087863589c4f62842c064c39cf6a17_0", "pred": "Low.", "sec": 1.128}
+{"id": "ff141f02933945aa97307cfe1269ab3b_2", "pred": "Many cars are moving.", "sec": 1.285}
+{"id": "16087863589c4f62842c064c39cf6a17_2", "pred": "Stationary.", "sec": 1.352}
+{"id": "16087863589c4f62842c064c39cf6a17_3", "pred": "Accelerating and going straight.", "sec": 1.363}
+{"id": "2a14a712813f47c089a1296ce81efe40_1", "pred": "Yes.", "sec": 0.756}
+{"id": "16087863589c4f62842c064c39cf6a17_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.112}
+{"id": "2a14a712813f47c089a1296ce81efe40_0", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.138}
+{"id": "2a14a712813f47c089a1296ce81efe40_2", "pred": "Accelerating and going straight.", "sec": 1.054}
+{"id": "2a14a712813f47c089a1296ce81efe40_3", "pred": "Yes.", "sec": 1.251}
+{"id": "bb1b8062d827423aa77ae5ba2d66198d_1", "pred": "Yes.", "sec": 1.376}
+{"id": "bb1b8062d827423aa77ae5ba2d66198d_2", "pred": "White SUV.", "sec": 1.522}
+{"id": "bb1b8062d827423aa77ae5ba2d66198d_3", "pred": "Low.", "sec": 0.962}
+{"id": "cf0c7a6863194d5fa232ad6eb33a2735_1", "pred": "Yes.", "sec": 0.957}
+{"id": "bb1b8062d827423aa77ae5ba2d66198d_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.291}
+{"id": "cf0c7a6863194d5fa232ad6eb33a2735_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 0.926}
+{"id": "cf0c7a6863194d5fa232ad6eb33a2735_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.312}
+{"id": "cf0c7a6863194d5fa232ad6eb33a2735_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.111}
+{"id": "401c380497824b0e8efafb8a6244a1e9_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.185}
+{"id": "401c380497824b0e8efafb8a6244a1e9_1", "pred": "Moving.", "sec": 0.845}
+{"id": "401c380497824b0e8efafb8a6244a1e9_3", "pred": "Go straight.", "sec": 1.21}
+{"id": "2e1633cc94494e86ab3eb92703ca1a84_0", "pred": "Yes.", "sec": 1.064}
+{"id": "2e1633cc94494e86ab3eb92703ca1a84_1", "pred": "Going ahead.", "sec": 0.994}
+{"id": "401c380497824b0e8efafb8a6244a1e9_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.844}
+{"id": "2e1633cc94494e86ab3eb92703ca1a84_2", "pred": "Yes.", "sec": 1.359}
+{"id": "2e1633cc94494e86ab3eb92703ca1a84_3", "pred": "Low.", "sec": 1.35}
+{"id": "38e62c1800df44c78fda59afe56cfd2d_1", "pred": "Low.", "sec": 1.331}
+{"id": "38e62c1800df44c78fda59afe56cfd2d_0", "pred": "Accelerating and going straight.", "sec": 1.37}
+{"id": "38e62c1800df44c78fda59afe56cfd2d_3", "pred": "Yes.", "sec": 1.359}
+{"id": "0aa725404dce47168b991c1dbdd9f32b_0", "pred": "No.", "sec": 1.358}
+{"id": "0aa725404dce47168b991c1dbdd9f32b_1", "pred": "Yes.", "sec": 1.337}
+{"id": "38e62c1800df44c78fda59afe56cfd2d_2", "pred": "Black sedan.", "sec": 1.371}
+{"id": "abff1081848f4564b8fed609a1db5475_0", "pred": "None.", "sec": 1.296}
+{"id": "0aa725404dce47168b991c1dbdd9f32b_3", "pred": "Black SUV.", "sec": 1.309}
+{"id": "0aa725404dce47168b991c1dbdd9f32b_2", "pred": "Many pedestrians are moving.", "sec": 1.321}
+{"id": "abff1081848f4564b8fed609a1db5475_1", "pred": "the object in the lane with the white line is in the important object position.", "sec": 2.367}
+{"id": "01d271a60b8840c993ebba91ef24c956_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.157}
+{"id": "abff1081848f4564b8fed609a1db5475_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.241}
+{"id": "abff1081848f4564b8fed609a1db5475_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.33}
+{"id": "01d271a60b8840c993ebba91ef24c956_1", "pred": "Yes.", "sec": 0.982}
+{"id": "01d271a60b8840c993ebba91ef24c956_3", "pred": "Yes.", "sec": 1.372}
+{"id": "601a0420347d4fdbaef00f623ce7a8b6_1", "pred": "Many pedestrians are moving.", "sec": 1.18}
+{"id": "601a0420347d4fdbaef00f623ce7a8b6_2", "pred": "No.", "sec": 0.616}
+{"id": "601a0420347d4fdbaef00f623ce7a8b6_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.915}
+{"id": "c5cf9e41ccda4d2783102e9497799caa_1", "pred": "None.", "sec": 1.05}
+{"id": "01d271a60b8840c993ebba91ef24c956_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue. The probability is high.", "sec": 3.13}
+{"id": "c5cf9e41ccda4d2783102e9497799caa_0", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.819}
+{"id": "601a0420347d4fdbaef00f623ce7a8b6_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.824}
+{"id": "c5cf9e41ccda4d2783102e9497799caa_2", "pred": "Two trucks are moving.", "sec": 0.772}
+{"id": "ab67791922df4497b71cae0a51cb4560_1", "pred": "Yes.", "sec": 1.068}
+{"id": "c5cf9e41ccda4d2783102e9497799caa_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.827}
+{"id": "ab67791922df4497b71cae0a51cb4560_2", "pred": "Going ahead.", "sec": 1.066}
+{"id": "ab67791922df4497b71cae0a51cb4560_0", "pred": "No, it cannot.", "sec": 1.081}
+{"id": "ab67791922df4497b71cae0a51cb4560_3", "pred": "None.", "sec": 1.342}
+{"id": "bc60797a8821476dbc1afa47b29cb4cb_1", "pred": "None.", "sec": 1.349}
+{"id": "bc60797a8821476dbc1afa47b29cb4cb_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.106}
+{"id": "bc60797a8821476dbc1afa47b29cb4cb_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.098}
+{"id": "bc60797a8821476dbc1afa47b29cb4cb_3", "pred": "Safety, Speed, Fuel efficiency.", "sec": 0.78}
+{"id": "6769c88b3ba540dd9500954c43e0d942_0", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.729}
+{"id": "6769c88b3ba540dd9500954c43e0d942_1", "pred": "None.", "sec": 1.071}
+{"id": "a3260bbec987404b9a0f99fb911d473a_0", "pred": "White truck.", "sec": 0.816}
+{"id": "6769c88b3ba540dd9500954c43e0d942_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.788}
+{"id": "6769c88b3ba540dd9500954c43e0d942_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.808}
+{"id": "a3260bbec987404b9a0f99fb911d473a_1", "pred": "Stationary.", "sec": 0.736}
+{"id": "a3260bbec987404b9a0f99fb911d473a_2", "pred": "One truck is moving.", "sec": 1.331}
+{"id": "19bde1d292f64b5eb7e6901bf1f24248_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.58}
+{"id": "a3260bbec987404b9a0f99fb911d473a_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.664}
+{"id": "19bde1d292f64b5eb7e6901bf1f24248_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.741}
+{"id": "19bde1d292f64b5eb7e6901bf1f24248_2", "pred": "Many pedestrians are moving.", "sec": 1.238}
+{"id": "0f167e3789074b82b6ad3ea445d3df74_0", "pred": "Low.", "sec": 1.21}
+{"id": "19bde1d292f64b5eb7e6901bf1f24248_3", "pred": "Accelerating and going straight.", "sec": 1.571}
+{"id": "0f167e3789074b82b6ad3ea445d3df74_1", "pred": "Accelerating and going straight.", "sec": 1.626}
+{"id": "108de7d185324283b8abe64df99a7c6e_0", "pred": "Yes.", "sec": 1.077}
+{"id": "108de7d185324283b8abe64df99a7c6e_1", "pred": "White sedan.", "sec": 0.877}
+{"id": "0f167e3789074b82b6ad3ea445d3df74_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.705}
+{"id": "108de7d185324283b8abe64df99a7c6e_2", "pred": "White car.", "sec": 1.076}
+{"id": "108de7d185324283b8abe64df99a7c6e_3", "pred": "Stationary.", "sec": 1.076}
+{"id": "a241a9ac18a44e67b3db29da573840e0_0", "pred": "Stationary.", "sec": 1.061}
+{"id": "0f167e3789074b82b6ad3ea445d3df74_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.002}
+{"id": "a241a9ac18a44e67b3db29da573840e0_3", "pred": "Many cars are parked.", "sec": 1.404}
+{"id": "272ac752ea204e9891ebdb2fb8928fab_0", "pred": "Low.", "sec": 0.86}
+{"id": "a241a9ac18a44e67b3db29da573840e0_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.708}
+{"id": "272ac752ea204e9891ebdb2fb8928fab_1", "pred": "Yes.", "sec": 0.946}
+{"id": "272ac752ea204e9891ebdb2fb8928fab_2", "pred": "Red light.", "sec": 1.019}
+{"id": "272ac752ea204e9891ebdb2fb8928fab_3", "pred": "Black SUV.", "sec": 1.291}
+{"id": "a241a9ac18a44e67b3db29da573840e0_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.157}
+{"id": "a884b0450df24182ae16bf18d9332788_1", "pred": "White truck.", "sec": 1.163}
+{"id": "a884b0450df24182ae16bf18d9332788_0", "pred": "Two trucks are moving.", "sec": 1.374}
+{"id": "a884b0450df24182ae16bf18d9332788_2", "pred": "Low.", "sec": 1.164}
+{"id": "a884b0450df24182ae16bf18d9332788_3", "pred": "One car is parked.", "sec": 1.655}
+{"id": "8fe764dcb38b475692dbb78dda3f0b89_1", "pred": "Low.", "sec": 1.23}
+{"id": "8fe764dcb38b475692dbb78dda3f0b89_3", "pred": "Low.", "sec": 0.95}
+{"id": "b3a66062ad0d49fb9f2a6051d8e75c3b_1", "pred": "Yes.", "sec": 0.436}
+{"id": "8fe764dcb38b475692dbb78dda3f0b89_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.778}
+{"id": "8fe764dcb38b475692dbb78dda3f0b89_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.578}
+{"id": "b3a66062ad0d49fb9f2a6051d8e75c3b_3", "pred": "Stationary.", "sec": 0.899}
+{"id": "b3a66062ad0d49fb9f2a6051d8e75c3b_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.312}
+{"id": "b3a66062ad0d49fb9f2a6051d8e75c3b_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.878}
+{"id": "6cc8830e161b4707b3edbc9c8bc05b5a_2", "pred": "Yes.", "sec": 0.792}
+{"id": "6cc8830e161b4707b3edbc9c8bc05b5a_1", "pred": "Two trucks are moving.", "sec": 0.804}
+{"id": "6cc8830e161b4707b3edbc9c8bc05b5a_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.33}
+{"id": "9cc38d2667ca4846bb1603ab9c536646_2", "pred": "Yes.", "sec": 1.305}
+{"id": "6cc8830e161b4707b3edbc9c8bc05b5a_3", "pred": "Moving.", "sec": 1.317}
+{"id": "9cc38d2667ca4846bb1603ab9c536646_0", "pred": "Low.", "sec": 1.317}
+{"id": "9cc38d2667ca4846bb1603ab9c536646_1", "pred": "Moving.", "sec": 1.306}
+{"id": "6bfbe35d2a46497e8acd48b21be72f06_2", "pred": "None.", "sec": 1.292}
+{"id": "6bfbe35d2a46497e8acd48b21be72f06_0", "pred": "The road is clear.", "sec": 1.305}
+{"id": "9cc38d2667ca4846bb1603ab9c536646_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.404}
+{"id": "6bfbe35d2a46497e8acd48b21be72f06_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.681}
+{"id": "6bfbe35d2a46497e8acd48b21be72f06_3", "pred": "Go straight.", "sec": 1.267}
+{"id": "5570d73516a844b39804bd90fb12269a_1", "pred": "Yes.", "sec": 1.323}
+{"id": "5570d73516a844b39804bd90fb12269a_2", "pred": "None.", "sec": 1.196}
+{"id": "1e5f033045b543109bee2b530bb17667_0", "pred": "No.", "sec": 1.065}
+{"id": "5570d73516a844b39804bd90fb12269a_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.487}
+{"id": "1e5f033045b543109bee2b530bb17667_1", "pred": "No.", "sec": 0.929}
+{"id": "5570d73516a844b39804bd90fb12269a_3", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.794}
+{"id": "38ff62778a064f7baaf323a2dc994eb9_0", "pred": "No.", "sec": 1.238}
+{"id": "38ff62778a064f7baaf323a2dc994eb9_1", "pred": "Go straight.", "sec": 1.06}
+{"id": "38ff62778a064f7baaf323a2dc994eb9_2", "pred": "None.", "sec": 0.671}
+{"id": "1e5f033045b543109bee2b530bb17667_3", "pred": "Lane 1 is important for the object in front of it.", "sec": 1.996}
+{"id": "1e5f033045b543109bee2b530bb17667_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.997}
+{"id": "4ce671d35bdc45c6a65af91365e5cea9_2", "pred": "Go straight.", "sec": 1.164}
+{"id": "38ff62778a064f7baaf323a2dc994eb9_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.725}
+{"id": "4ce671d35bdc45c6a65af91365e5cea9_0", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.497}
+{"id": "4ce671d35bdc45c6a65af91365e5cea9_1", "pred": "Accelerate and go ahead, and turn left.", "sec": 1.426}
+{"id": "4ce671d35bdc45c6a65af91365e5cea9_3", "pred": "No.", "sec": 0.872}
+{"id": "1c969990eb1f4d9297517d6c11d715cd_0", "pred": "Moving.", "sec": 1.382}
+{"id": "1c969990eb1f4d9297517d6c11d715cd_2", "pred": "White van.", "sec": 1.466}
+{"id": "1c969990eb1f4d9297517d6c11d715cd_3", "pred": "Keep going at the same speed.", "sec": 1.652}
+{"id": "707adf9db2084990973d30ee2f2a04db_0", "pred": "Accelerating and going straight.", "sec": 0.978}
+{"id": "707adf9db2084990973d30ee2f2a04db_1", "pred": "Many cars are moving.", "sec": 0.832}
+{"id": "1c969990eb1f4d9297517d6c11d715cd_1", "pred": "The object at (39, 63) may move to the right.", "sec": 2.448}
+{"id": "707adf9db2084990973d30ee2f2a04db_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.427}
+{"id": "a066eb48903241f890dd842cbb7d1620_1", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.254}
+{"id": "a066eb48903241f890dd842cbb7d1620_2", "pred": "Low.", "sec": 0.741}
+{"id": "a066eb48903241f890dd842cbb7d1620_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.14}
+{"id": "707adf9db2084990973d30ee2f2a04db_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.153}
+{"id": "a066eb48903241f890dd842cbb7d1620_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.752}
+{"id": "d4b3cf822022481a86e923f9a8d80642_2", "pred": "Yes.", "sec": 1.018}
+{"id": "d4b3cf822022481a86e923f9a8d80642_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.758}
+{"id": "d4b3cf822022481a86e923f9a8d80642_1", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.751}
+{"id": "dc8f0646f77f4dbead65f5ccfacafa19_0", "pred": "Black sedan.", "sec": 0.761}
+{"id": "d4b3cf822022481a86e923f9a8d80642_3", "pred": "Keep going at the same speed.", "sec": 1.048}
+{"id": "dc8f0646f77f4dbead65f5ccfacafa19_2", "pred": "Yes.", "sec": 1.234}
+{"id": "dc8f0646f77f4dbead65f5ccfacafa19_1", "pred": "Keep going at the same speed.", "sec": 1.632}
+{"id": "07822f37eb644d5ba749662d707a3312_0", "pred": "Going ahead.", "sec": 1.321}
+{"id": "07822f37eb644d5ba749662d707a3312_1", "pred": "One motorcycle is moving.", "sec": 1.25}
+{"id": "dc8f0646f77f4dbead65f5ccfacafa19_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.463}
+{"id": "07822f37eb644d5ba749662d707a3312_2", "pred": "Low.", "sec": 0.867}
+{"id": "07822f37eb644d5ba749662d707a3312_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.825}
+{"id": "c3fe336c6d9d44d98d9feba35de9cd9e_0", "pred": "Go straight.", "sec": 1.139}
+{"id": "c3fe336c6d9d44d98d9feba35de9cd9e_2", "pred": "Low.", "sec": 1.125}
+{"id": "c3fe336c6d9d44d98d9feba35de9cd9e_1", "pred": "Accelerating and going straight.", "sec": 1.484}
+{"id": "c3fe336c6d9d44d98d9feba35de9cd9e_3", "pred": "Two cars are moving.", "sec": 1.415}
+{"id": "68115096691c4a36ac9fa3ea44dfdd7b_0", "pred": "Yes.", "sec": 1.248}
+{"id": "68115096691c4a36ac9fa3ea44dfdd7b_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.041}
+{"id": "68115096691c4a36ac9fa3ea44dfdd7b_3", "pred": "Moving.", "sec": 0.793}
+{"id": "68115096691c4a36ac9fa3ea44dfdd7b_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.008}
+{"id": "b75527be10fd4c1da8cafc73f51bae09_0", "pred": "Two pedestrians are standing, and one is walking.", "sec": 1.384}
+{"id": "b75527be10fd4c1da8cafc73f51bae09_2", "pred": "One truck is parked.", "sec": 1.38}
+{"id": "b75527be10fd4c1da8cafc73f51bae09_3", "pred": "None.", "sec": 1.141}
+{"id": "b75527be10fd4c1da8cafc73f51bae09_1", "pred": "Accelerating and going straight.", "sec": 1.46}
+{"id": "7f34cdbe2a0b46038a647110552dd2c1_0", "pred": "One truck is moving.", "sec": 1.412}
+{"id": "7f34cdbe2a0b46038a647110552dd2c1_2", "pred": "Low.", "sec": 1.23}
+{"id": "11ba7e5bc2b840c2a8e6000a2bebba21_0", "pred": "Low.", "sec": 1.005}
+{"id": "7f34cdbe2a0b46038a647110552dd2c1_3", "pred": "Accelerating and going straight.", "sec": 1.55}
+{"id": "11ba7e5bc2b840c2a8e6000a2bebba21_1", "pred": "None.", "sec": 0.946}
+{"id": "7f34cdbe2a0b46038a647110552dd2c1_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.392}
+{"id": "11ba7e5bc2b840c2a8e6000a2bebba21_2", "pred": "Two cars are moving.", "sec": 1.554}
+{"id": "11ba7e5bc2b840c2a8e6000a2bebba21_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.026}
+{"id": "fc1250b6d3844bc9a1163246395c58d5_2", "pred": "Going ahead.", "sec": 0.476}
+{"id": "fc1250b6d3844bc9a1163246395c58d5_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 1.838}
+{"id": "fc1250b6d3844bc9a1163246395c58d5_3", "pred": "Yes.", "sec": 0.81}
+{"id": "fc1250b6d3844bc9a1163246395c58d5_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.727}
+{"id": "b1f38bad109f4291990f27d05295141f_1", "pred": "Black SUV.", "sec": 0.985}
+{"id": "b1f38bad109f4291990f27d05295141f_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.63}
+{"id": "b98c9ff82be741f696bd8adc68bd5ded_0", "pred": "Go straight.", "sec": 0.994}
+{"id": "b1f38bad109f4291990f27d05295141f_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.759}
+{"id": "b1f38bad109f4291990f27d05295141f_3", "pred": "There are two cars in front of the ego car.", "sec": 1.342}
+{"id": "b98c9ff82be741f696bd8adc68bd5ded_3", "pred": "Yes.", "sec": 1.084}
+{"id": "b98c9ff82be741f696bd8adc68bd5ded_2", "pred": "Stationary.", "sec": 1.099}
+{"id": "24e7dfad82a34986b63ea3a365f0084d_0", "pred": "Going ahead.", "sec": 1.004}
+{"id": "b98c9ff82be741f696bd8adc68bd5ded_1", "pred": "There are many cars, one truck, and one bus in front of the ego car.", "sec": 2.054}
+{"id": "24e7dfad82a34986b63ea3a365f0084d_2", "pred": "Low.", "sec": 1.344}
+{"id": "24e7dfad82a34986b63ea3a365f0084d_1", "pred": "Stationary.", "sec": 1.351}
+{"id": "24e7dfad82a34986b63ea3a365f0084d_3", "pred": "Yes.", "sec": 1.336}
+{"id": "6524c85867dc4a8595a82e7d0fc620f5_0", "pred": "White truck.", "sec": 1.325}
+{"id": "6524c85867dc4a8595a82e7d0fc620f5_1", "pred": "White truck.", "sec": 1.359}
+{"id": "6524c85867dc4a8595a82e7d0fc620f5_2", "pred": "Yes.", "sec": 1.352}
+{"id": "6524c85867dc4a8595a82e7d0fc620f5_3", "pred": "Low.", "sec": 1.349}
+{"id": "69cd43d86ab0436cbde697f2eb57785c_0", "pred": "Many pedestrians are moving.", "sec": 1.355}
+{"id": "69cd43d86ab0436cbde697f2eb57785c_3", "pred": "No.", "sec": 1.338}
+{"id": "69cd43d86ab0436cbde697f2eb57785c_1", "pred": "Go straight.", "sec": 1.349}
+{"id": "69cd43d86ab0436cbde697f2eb57785c_2", "pred": "Accelerating and going straight.", "sec": 1.387}
+{"id": "66af1b4849b24479ab59b263237c95a2_0", "pred": "One bicycle is moving.", "sec": 1.507}
+{"id": "66af1b4849b24479ab59b263237c95a2_2", "pred": "No.", "sec": 1.309}
+{"id": "66af1b4849b24479ab59b263237c95a2_3", "pred": "Yes.", "sec": 1.357}
+{"id": "66af1b4849b24479ab59b263237c95a2_1", "pred": "Keep going at the same speed.", "sec": 1.687}
+{"id": "17a97d5cbae344fa887c01cd0c09ef1d_0", "pred": "No, there are no traffic elements in the front view.", "sec": 2.309}
+{"id": "17a97d5cbae344fa887c01cd0c09ef1d_3", "pred": "Go straight.", "sec": 0.811}
+{"id": "17a97d5cbae344fa887c01cd0c09ef1d_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.188}
+{"id": "17a97d5cbae344fa887c01cd0c09ef1d_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.646}
+{"id": "10ad8fae7fb145aaa9e8fc0e7918e20a_0", "pred": "White truck.", "sec": 1.255}
+{"id": "10ad8fae7fb145aaa9e8fc0e7918e20a_1", "pred": "White truck.", "sec": 1.247}
+{"id": "10ad8fae7fb145aaa9e8fc0e7918e20a_2", "pred": "Go straight.", "sec": 1.312}
+{"id": "10ad8fae7fb145aaa9e8fc0e7918e20a_3", "pred": "Going ahead.", "sec": 1.384}
+{"id": "2c66893c302944c3944c0d621655970e_0", "pred": "Yes.", "sec": 1.307}
+{"id": "2c66893c302944c3944c0d621655970e_2", "pred": "No.", "sec": 1.311}
+{"id": "2c66893c302944c3944c0d621655970e_1", "pred": "One car is moving.", "sec": 1.613}
+{"id": "2c66893c302944c3944c0d621655970e_3", "pred": "Low.", "sec": 1.202}
+{"id": "304da7079b434f44aa7447833de8166a_0", "pred": "Yes.", "sec": 1.314}
+{"id": "304da7079b434f44aa7447833de8166a_2", "pred": "None.", "sec": 1.382}
+{"id": "304da7079b434f44aa7447833de8166a_1", "pred": "Many trailers are parked.", "sec": 1.765}
+{"id": "304da7079b434f44aa7447833de8166a_3", "pred": "Stationary.", "sec": 1.392}
+{"id": "7e1d33736acc4c599083bf226e917eff_0", "pred": "Yes.", "sec": 1.144}
+{"id": "7e1d33736acc4c599083bf226e917eff_3", "pred": "Yes.", "sec": 1.324}
+{"id": "8f96aea7884446b19dead5b95adb27ce_0", "pred": "Going ahead.", "sec": 1.093}
+{"id": "7e1d33736acc4c599083bf226e917eff_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.169}
+{"id": "8f96aea7884446b19dead5b95adb27ce_2", "pred": "No.", "sec": 0.88}
+{"id": "8f96aea7884446b19dead5b95adb27ce_1", "pred": "Accelerating and going straight.", "sec": 1.133}
+{"id": "8f96aea7884446b19dead5b95adb27ce_3", "pred": "Yes.", "sec": 0.814}
+{"id": "456077c20b30460283077fc94c5d58ef_1", "pred": "Yes.", "sec": 1.08}
+{"id": "7e1d33736acc4c599083bf226e917eff_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.764}
+{"id": "456077c20b30460283077fc94c5d58ef_0", "pred": "Two trucks are moving.", "sec": 1.244}
+{"id": "456077c20b30460283077fc94c5d58ef_2", "pred": "Low.", "sec": 1.006}
+{"id": "d6ce7bb2eb784100b26f6df124340fe1_2", "pred": "Yes.", "sec": 1.275}
+{"id": "456077c20b30460283077fc94c5d58ef_3", "pred": "One construction vehicle is moving.", "sec": 1.446}
+{"id": "d6ce7bb2eb784100b26f6df124340fe1_0", "pred": "Two trucks are moving.", "sec": 1.362}
+{"id": "d6ce7bb2eb784100b26f6df124340fe1_1", "pred": "There are many trucks and one truck in front of the ego car.", "sec": 2.334}
+{"id": "a2154c5c68934831818cc14833331a7b_0", "pred": "Go straight.", "sec": 1.058}
+{"id": "a2154c5c68934831818cc14833331a7b_1", "pred": "Yes.", "sec": 1.052}
+{"id": "d6ce7bb2eb784100b26f6df124340fe1_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.559}
+{"id": "a69526ee7ca04b4cab7bef701439ee37_0", "pred": "Yes.", "sec": 1.249}
+{"id": "a2154c5c68934831818cc14833331a7b_3", "pred": "Accelerating and going straight.", "sec": 1.566}
+{"id": "a69526ee7ca04b4cab7bef701439ee37_1", "pred": "Many pedestrians are moving.", "sec": 1.361}
+{"id": "a69526ee7ca04b4cab7bef701439ee37_2", "pred": "Yes.", "sec": 0.763}
+{"id": "a2154c5c68934831818cc14833331a7b_2", "pred": "No, there are no traffic elements in the front view.", "sec": 2.02}
+{"id": "a69526ee7ca04b4cab7bef701439ee37_3", "pred": "Yes.", "sec": 1.116}
+{"id": "9479e6a886854f8aae2f157187c15230_0", "pred": "Going ahead.", "sec": 1.459}
+{"id": "9479e6a886854f8aae2f157187c15230_1", "pred": "None.", "sec": 1.377}
+{"id": "9479e6a886854f8aae2f157187c15230_2", "pred": "Yes.", "sec": 1.377}
+{"id": "bfbc00a738644077b8eabc1947280ba4_1", "pred": "Moving.", "sec": 1.174}
+{"id": "9479e6a886854f8aae2f157187c15230_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.906}
+{"id": "bfbc00a738644077b8eabc1947280ba4_2", "pred": "There are two pedestrians in front of the ego car.", "sec": 1.357}
+{"id": "df84fac05e4d491ba69afc00231f65c3_1", "pred": "Moving.", "sec": 0.921}
+{"id": "bfbc00a738644077b8eabc1947280ba4_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.138}
+{"id": "bfbc00a738644077b8eabc1947280ba4_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.546}
+{"id": "df84fac05e4d491ba69afc00231f65c3_0", "pred": "There are many pedestrians and one truck in front of the ego car.", "sec": 1.883}
+{"id": "df84fac05e4d491ba69afc00231f65c3_2", "pred": "None.", "sec": 0.941}
+{"id": "825d52c255ca46fc9ae7a7fc43d44816_1", "pred": "Low.", "sec": 1.012}
+{"id": "825d52c255ca46fc9ae7a7fc43d44816_2", "pred": "Red light.", "sec": 0.882}
+{"id": "df84fac05e4d491ba69afc00231f65c3_3", "pred": "Yes, the vehicle can change to the left lane.", "sec": 1.794}
+{"id": "32b75adabfb341c787960cb0216f6cb5_1", "pred": "Moving.", "sec": 1.065}
+{"id": "32b75adabfb341c787960cb0216f6cb5_0", "pred": "Going ahead.", "sec": 1.073}
+{"id": "825d52c255ca46fc9ae7a7fc43d44816_3", "pred": "Two pedestrians are moving.", "sec": 1.088}
+{"id": "825d52c255ca46fc9ae7a7fc43d44816_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.876}
+{"id": "32b75adabfb341c787960cb0216f6cb5_3", "pred": "Go straight.", "sec": 1.384}
+{"id": "689730a361924e31b626ca9725499213_0", "pred": "Red light.", "sec": 1.381}
+{"id": "32b75adabfb341c787960cb0216f6cb5_2", "pred": "Accelerating and going straight.", "sec": 1.401}
+{"id": "689730a361924e31b626ca9725499213_1", "pred": "Two trucks are moving.", "sec": 1.231}
+{"id": "689730a361924e31b626ca9725499213_3", "pred": "Black sedan.", "sec": 1.373}
+{"id": "44148c0ae17c406389d893e7606d60e5_0", "pred": "White sports car.", "sec": 1.372}
+{"id": "44148c0ae17c406389d893e7606d60e5_1", "pred": "Accelerating and going straight.", "sec": 1.377}
+{"id": "44148c0ae17c406389d893e7606d60e5_3", "pred": "Yes.", "sec": 1.075}
+{"id": "010018b127ba496cafde85e457515b00_0", "pred": "Yes.", "sec": 1.07}
+{"id": "44148c0ae17c406389d893e7606d60e5_2", "pred": "Low. Yes. Yes.", "sec": 1.104}
+{"id": "689730a361924e31b626ca9725499213_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.427}
+{"id": "010018b127ba496cafde85e457515b00_3", "pred": "None.", "sec": 1.108}
+{"id": "010018b127ba496cafde85e457515b00_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.702}
+{"id": "2cf0145123bd4576bde86691f93fa8e0_0", "pred": "White sedan.", "sec": 0.84}
+{"id": "010018b127ba496cafde85e457515b00_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.88}
+{"id": "2cf0145123bd4576bde86691f93fa8e0_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.743}
+{"id": "2cf0145123bd4576bde86691f93fa8e0_2", "pred": "Accelerating and going straight.", "sec": 1.172}
+{"id": "9cd8fe18b9ce4662b50277a5e7fd91dc_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.758}
+{"id": "9cd8fe18b9ce4662b50277a5e7fd91dc_2", "pred": "Low.", "sec": 0.756}
+{"id": "9cd8fe18b9ce4662b50277a5e7fd91dc_1", "pred": "Yes.", "sec": 0.765}
+{"id": "2cf0145123bd4576bde86691f93fa8e0_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.85}
+{"id": "f063228252aa4508ad723f6cc57f9782_1", "pred": "One car is parked.", "sec": 1.034}
+{"id": "9cd8fe18b9ce4662b50277a5e7fd91dc_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.412}
+{"id": "f063228252aa4508ad723f6cc57f9782_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.832}
+{"id": "60e41761f6af4acc959cda7d534b955b_1", "pred": "Yes.", "sec": 0.694}
+{"id": "f063228252aa4508ad723f6cc57f9782_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.507}
+{"id": "60e41761f6af4acc959cda7d534b955b_0", "pred": "Many cars are parked.", "sec": 1.114}
+{"id": "f063228252aa4508ad723f6cc57f9782_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.502}
+{"id": "c7844f4389f44c3c88d19f80df5c3fa0_1", "pred": "Go straight.", "sec": 1.292}
+{"id": "60e41761f6af4acc959cda7d534b955b_3", "pred": "Turn left.", "sec": 1.302}
+{"id": "c7844f4389f44c3c88d19f80df5c3fa0_3", "pred": "Yes.", "sec": 0.758}
+{"id": "c7844f4389f44c3c88d19f80df5c3fa0_0", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.06}
+{"id": "60e41761f6af4acc959cda7d534b955b_2", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.102}
+{"id": "c7844f4389f44c3c88d19f80df5c3fa0_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.824}
+{"id": "ac23f4f470a1414da9722fbe634caa7d_2", "pred": "The truck in front of the ego car is moving.", "sec": 1.429}
+{"id": "ac23f4f470a1414da9722fbe634caa7d_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.474}
+{"id": "ac23f4f470a1414da9722fbe634caa7d_3", "pred": "Yes.", "sec": 0.416}
+{"id": "a2b52f052dbb4202a7e3f4b767ca645b_1", "pred": "Red light.", "sec": 1.072}
+{"id": "a2b52f052dbb4202a7e3f4b767ca645b_0", "pred": "Going ahead.", "sec": 1.076}
+{"id": "ac23f4f470a1414da9722fbe634caa7d_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.553}
+{"id": "a2b52f052dbb4202a7e3f4b767ca645b_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.089}
+{"id": "9bf5bb3ce72f462a9269dce96f28e424_1", "pred": "No.", "sec": 1.021}
+{"id": "9bf5bb3ce72f462a9269dce96f28e424_0", "pred": "Accelerating and going straight.", "sec": 1.199}
+{"id": "a2b52f052dbb4202a7e3f4b767ca645b_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.884}
+{"id": "9bf5bb3ce72f462a9269dce96f28e424_2", "pred": "Black SUV.", "sec": 1.24}
+{"id": "03c9555973714295b6feb19a64942bb6_0", "pred": "Two cars are moving.", "sec": 1.439}
+{"id": "9bf5bb3ce72f462a9269dce96f28e424_3", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.913}
+{"id": "03c9555973714295b6feb19a64942bb6_2", "pred": "Go straight.", "sec": 0.967}
+{"id": "03c9555973714295b6feb19a64942bb6_1", "pred": "Keep going at the same speed.", "sec": 1.347}
+{"id": "a77d223e3f654537a6e6331865a80330_0", "pred": "Go straight.", "sec": 1.328}
+{"id": "03c9555973714295b6feb19a64942bb6_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.651}
+{"id": "a77d223e3f654537a6e6331865a80330_1", "pred": "Brake gently to a stop.", "sec": 1.144}
+{"id": "a77d223e3f654537a6e6331865a80330_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.561}
+{"id": "a77d223e3f654537a6e6331865a80330_3", "pred": "Black sedan.", "sec": 1.302}
+{"id": "70cae19d825d49aba3948f649157d6f3_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.831}
+{"id": "70cae19d825d49aba3948f649157d6f3_3", "pred": "Yes.", "sec": 0.557}
+{"id": "70cae19d825d49aba3948f649157d6f3_1", "pred": "The truck in front of the ego car is parked.", "sec": 1.758}
+{"id": "70cae19d825d49aba3948f649157d6f3_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.366}
+{"id": "fcc1ead7c8f44d5a959fe6a08e25532a_0", "pred": "Go straight.", "sec": 1.364}
+{"id": "fcc1ead7c8f44d5a959fe6a08e25532a_2", "pred": "Accelerating and going straight.", "sec": 1.39}
+{"id": "fcc1ead7c8f44d5a959fe6a08e25532a_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.017}
+{"id": "3bae34beb13648d6822fd39c94da2749_1", "pred": "Go straight.", "sec": 0.896}
+{"id": "3bae34beb13648d6822fd39c94da2749_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.526}
+{"id": "3bae34beb13648d6822fd39c94da2749_3", "pred": "None.", "sec": 0.608}
+{"id": "3bae34beb13648d6822fd39c94da2749_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.522}
+{"id": "2c1cc66b06774c42ba1fdfb169a67edd_0", "pred": "White truck.", "sec": 0.858}
+{"id": "2c1cc66b06774c42ba1fdfb169a67edd_1", "pred": "White truck.", "sec": 0.92}
+{"id": "2c1cc66b06774c42ba1fdfb169a67edd_2", "pred": "Yes.", "sec": 0.948}
+{"id": "43b561989a684685b0751975e3c22d50_0", "pred": "Moving.", "sec": 1.086}
+{"id": "2c1cc66b06774c42ba1fdfb169a67edd_3", "pred": "Accelerating and going straight.", "sec": 1.458}
+{"id": "43b561989a684685b0751975e3c22d50_1", "pred": "Accelerating and going straight.", "sec": 1.278}
+{"id": "43b561989a684685b0751975e3c22d50_3", "pred": "White truck.", "sec": 0.847}
+{"id": "fcc1ead7c8f44d5a959fe6a08e25532a_1", "pred": "The image depicts a traffic scenario on a multi-lane road. The traffic is relatively moderate, with several vehicles moving in different directions. The primary traffic is composed of two cars and one light truck. \n\nIn the foreground, there is a white sedan with a slightly angled steering wheel, parked on the right lane", "sec": 6.429}
+{"id": "43b561989a684685b0751975e3c22d50_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.887}
+{"id": "339df3b19d8d4127b2a96b6480f672a8_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.442}
+{"id": "339df3b19d8d4127b2a96b6480f672a8_3", "pred": "Stationary.", "sec": 0.836}
+{"id": "339df3b19d8d4127b2a96b6480f672a8_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.654}
+{"id": "e4d73cf6fe45495fa87eed49c3a0d8ce_0", "pred": "Yes.", "sec": 0.776}
+{"id": "e4d73cf6fe45495fa87eed49c3a0d8ce_3", "pred": "Low.", "sec": 0.867}
+{"id": "e4d73cf6fe45495fa87eed49c3a0d8ce_1", "pred": "There are two cars in front of the ego car.", "sec": 1.365}
+{"id": "339df3b19d8d4127b2a96b6480f672a8_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.716}
+{"id": "e4d73cf6fe45495fa87eed49c3a0d8ce_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.444}
+{"id": "40a75e2e0dc24387bfdb5bffc306eb70_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.44}
+{"id": "40a75e2e0dc24387bfdb5bffc306eb70_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.364}
+{"id": "40a75e2e0dc24387bfdb5bffc306eb70_3", "pred": "The car in front of the ego car is parked.", "sec": 1.211}
+{"id": "40a75e2e0dc24387bfdb5bffc306eb70_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.957}
+{"id": "a40c02648c494fa6b4ad1f8afe39053e_1", "pred": "Black car.", "sec": 1.255}
+{"id": "a40c02648c494fa6b4ad1f8afe39053e_0", "pred": "Keep going at the same speed.", "sec": 1.455}
+{"id": "a40c02648c494fa6b4ad1f8afe39053e_3", "pred": "Black car.", "sec": 0.957}
+{"id": "a40c02648c494fa6b4ad1f8afe39053e_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.978}
+{"id": "e36c6286d4c04d22934270ebf66fca7e_2", "pred": "Yes.", "sec": 1.14}
+{"id": "e36c6286d4c04d22934270ebf66fca7e_3", "pred": "Yes.", "sec": 0.871}
+{"id": "e36c6286d4c04d22934270ebf66fca7e_0", "pred": "There are many cars in front of the ego car.", "sec": 1.602}
+{"id": "e36c6286d4c04d22934270ebf66fca7e_1", "pred": "The object at (42, 54) may move slightly to the right.", "sec": 2.476}
+{"id": "53d6c4ed220c4d83916627f92815c067_2", "pred": "Yes.", "sec": 1.043}
+{"id": "53d6c4ed220c4d83916627f92815c067_0", "pred": "Go straight.", "sec": 1.06}
+{"id": "53d6c4ed220c4d83916627f92815c067_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.089}
+{"id": "0032005d81f04d109c67ae92af4d0a2f_1", "pred": "Go straight.", "sec": 1.052}
+{"id": "53d6c4ed220c4d83916627f92815c067_3", "pred": "Keep going at the same speed.", "sec": 1.161}
+{"id": "0032005d81f04d109c67ae92af4d0a2f_0", "pred": "No, there are no traffic elements in the front view.", "sec": 2.042}
+{"id": "315acde975fc485f9e7b1983811e8926_0", "pred": "Accelerating and going straight.", "sec": 1.377}
+{"id": "0032005d81f04d109c67ae92af4d0a2f_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.51}
+{"id": "0032005d81f04d109c67ae92af4d0a2f_3", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.499}
+{"id": "315acde975fc485f9e7b1983811e8926_1", "pred": "Two trucks are parked.", "sec": 0.509}
+{"id": "315acde975fc485f9e7b1983811e8926_2", "pred": "Low.", "sec": 1.339}
+{"id": "b46322a7d3a5487d8ea2f2b9c0686dce_0", "pred": "Moving.", "sec": 1.333}
+{"id": "315acde975fc485f9e7b1983811e8926_3", "pred": "Orange truck.", "sec": 1.346}
+{"id": "b46322a7d3a5487d8ea2f2b9c0686dce_1", "pred": "Two cars are moving.", "sec": 1.431}
+{"id": "b46322a7d3a5487d8ea2f2b9c0686dce_2", "pred": "Going ahead.", "sec": 1.392}
+{"id": "b46322a7d3a5487d8ea2f2b9c0686dce_3", "pred": "Low.", "sec": 1.377}
+{"id": "bb713b5627bf442da93ced9bbf80b108_1", "pred": "Yes.", "sec": 1.295}
+{"id": "bb713b5627bf442da93ced9bbf80b108_0", "pred": "White car.", "sec": 1.384}
+{"id": "bb713b5627bf442da93ced9bbf80b108_2", "pred": "Stationary.", "sec": 1.35}
+{"id": "7f8343a3bb6a489aaa45cde8e3699db6_1", "pred": "Silver SUV.", "sec": 1.346}
+{"id": "bb713b5627bf442da93ced9bbf80b108_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.003}
+{"id": "7f8343a3bb6a489aaa45cde8e3699db6_2", "pred": "No.", "sec": 0.748}
+{"id": "7f8343a3bb6a489aaa45cde8e3699db6_3", "pred": "Moving.", "sec": 0.812}
+{"id": "af154963c3b64a59b6c2b33e12ce983c_0", "pred": "Stationary.", "sec": 1.154}
+{"id": "7f8343a3bb6a489aaa45cde8e3699db6_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.163}
+{"id": "af154963c3b64a59b6c2b33e12ce983c_3", "pred": "Yes.", "sec": 0.738}
+{"id": "af154963c3b64a59b6c2b33e12ce983c_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.806}
+{"id": "ef5a936f8c6c4e058bdf221243d4afe9_0", "pred": "There are many cars in front of the ego car.", "sec": 1.474}
+{"id": "ef5a936f8c6c4e058bdf221243d4afe9_1", "pred": "Stationary.", "sec": 0.77}
+{"id": "af154963c3b64a59b6c2b33e12ce983c_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.497}
+{"id": "ef5a936f8c6c4e058bdf221243d4afe9_2", "pred": "No, you cannot.", "sec": 0.78}
+{"id": "b9a16617fe1446018a1b89e7e716093b_2", "pred": "Yes.", "sec": 1.31}
+{"id": "b9a16617fe1446018a1b89e7e716093b_0", "pred": "Going ahead.", "sec": 1.334}
+{"id": "b9a16617fe1446018a1b89e7e716093b_1", "pred": "Many cars are moving.", "sec": 1.346}
+{"id": "ef5a936f8c6c4e058bdf221243d4afe9_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.315}
+{"id": "b9a16617fe1446018a1b89e7e716093b_3", "pred": "Low.", "sec": 1.053}
+{"id": "463543288e1547bd80a82e076ec5961c_1", "pred": "Yes.", "sec": 1.118}
+{"id": "463543288e1547bd80a82e076ec5961c_2", "pred": "Stationary.", "sec": 1.159}
+{"id": "463543288e1547bd80a82e076ec5961c_3", "pred": "Stationary.", "sec": 1.087}
+{"id": "9d50c98bc84d4f11ab91a60954174415_0", "pred": "The trailer in front of the ego car is parked.", "sec": 1.727}
+{"id": "9d50c98bc84d4f11ab91a60954174415_1", "pred": "Moving.", "sec": 0.75}
+{"id": "9d50c98bc84d4f11ab91a60954174415_2", "pred": "Moving.", "sec": 0.742}
+{"id": "463543288e1547bd80a82e076ec5961c_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.963}
+{"id": "1ef08f10c7c4414a8b76511c826d6c5b_2", "pred": "Yes.", "sec": 1.281}
+{"id": "9d50c98bc84d4f11ab91a60954174415_3", "pred": "Accelerating and going straight.", "sec": 1.392}
+{"id": "1ef08f10c7c4414a8b76511c826d6c5b_1", "pred": "One car is moving.", "sec": 1.383}
+{"id": "d76ad6cba4294b418aca84015b896675_1", "pred": "Low.", "sec": 1.06}
+{"id": "d76ad6cba4294b418aca84015b896675_0", "pred": "Yes.", "sec": 1.067}
+{"id": "1ef08f10c7c4414a8b76511c826d6c5b_0", "pred": "There are two trucks, one van, and one bus in front of the ego car.", "sec": 2.459}
+{"id": "d76ad6cba4294b418aca84015b896675_3", "pred": "Go straight.", "sec": 1.071}
+{"id": "de51db30165749aeb93fdbf1f1f7e79d_0", "pred": "Stationary.", "sec": 1.06}
+{"id": "d76ad6cba4294b418aca84015b896675_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.584}
+{"id": "1ef08f10c7c4414a8b76511c826d6c5b_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.802}
+{"id": "de51db30165749aeb93fdbf1f1f7e79d_1", "pred": "One bicycle is moving.", "sec": 1.241}
+{"id": "de51db30165749aeb93fdbf1f1f7e79d_3", "pred": "Low.", "sec": 1.04}
+{"id": "4654503971f949ffb83b0972cd207a12_0", "pred": "Low.", "sec": 0.97}
+{"id": "de51db30165749aeb93fdbf1f1f7e79d_2", "pred": "There are two cars in front of the ego car.", "sec": 2.041}
+{"id": "4654503971f949ffb83b0972cd207a12_1", "pred": "Go straight.", "sec": 1.286}
+{"id": "4654503971f949ffb83b0972cd207a12_3", "pred": "Going ahead.", "sec": 1.403}
+{"id": "107e16415d004a3b8a56f39947475ec7_1", "pred": "None.", "sec": 0.951}
+{"id": "4654503971f949ffb83b0972cd207a12_2", "pred": "The car in front of the ego car is moving.", "sec": 2.085}
+{"id": "107e16415d004a3b8a56f39947475ec7_2", "pred": "Yes.", "sec": 0.768}
+{"id": "107e16415d004a3b8a56f39947475ec7_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.886}
+{"id": "7324de00b6fb4abd8880f45de408b853_0", "pred": "One truck is parked.", "sec": 1.398}
+{"id": "7324de00b6fb4abd8880f45de408b853_1", "pred": "The important objects in the current scene are located in the foreground.", "sec": 1.668}
+{"id": "7324de00b6fb4abd8880f45de408b853_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.533}
+{"id": "107e16415d004a3b8a56f39947475ec7_3", "pred": "There are many cars, one pedestrian, and one truck in front of the ego car.", "sec": 1.995}
+{"id": "7324de00b6fb4abd8880f45de408b853_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.483}
+{"id": "bb88ce35b45148ecb0d33c54ee1f1155_2", "pred": "None.", "sec": 1.055}
+{"id": "bb88ce35b45148ecb0d33c54ee1f1155_3", "pred": "Yes.", "sec": 0.771}
+{"id": "bb88ce35b45148ecb0d33c54ee1f1155_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.83}
+{"id": "3a8e7003ede54b008ec4589adc8c9db8_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.504}
+{"id": "3a8e7003ede54b008ec4589adc8c9db8_1", "pred": "Going ahead.", "sec": 0.755}
+{"id": "bb88ce35b45148ecb0d33c54ee1f1155_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.588}
+{"id": "3a8e7003ede54b008ec4589adc8c9db8_2", "pred": "Accelerating and going straight.", "sec": 0.843}
+{"id": "3a8e7003ede54b008ec4589adc8c9db8_3", "pred": "Go straight.", "sec": 1.37}
+{"id": "d42aea2572994e80a18415154b3ac119_2", "pred": "The car in front of the ego car is parked.", "sec": 1.59}
+{"id": "d42aea2572994e80a18415154b3ac119_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.776}
+{"id": "d42aea2572994e80a18415154b3ac119_3", "pred": "Moving.", "sec": 0.493}
+{"id": "d42aea2572994e80a18415154b3ac119_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.842}
+{"id": "11a409964a4e45a6ae900ffba6909953_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.109}
+{"id": "11a409964a4e45a6ae900ffba6909953_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.279}
+{"id": "11a409964a4e45a6ae900ffba6909953_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.733}
+{"id": "11a409964a4e45a6ae900ffba6909953_3", "pred": "White truck.", "sec": 1.164}
+{"id": "b410f2e1bc574b7a80c08b3c3e208e45_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.802}
+{"id": "b410f2e1bc574b7a80c08b3c3e208e45_3", "pred": "Accelerating and going straight.", "sec": 0.705}
+{"id": "b410f2e1bc574b7a80c08b3c3e208e45_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.58}
+{"id": "5daab10452974b96bafb0513356159e2_0", "pred": "Yes.", "sec": 0.83}
+{"id": "b410f2e1bc574b7a80c08b3c3e208e45_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.155}
+{"id": "5daab10452974b96bafb0513356159e2_2", "pred": "Accelerating and going straight.", "sec": 1.186}
+{"id": "5daab10452974b96bafb0513356159e2_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.997}
+{"id": "5daab10452974b96bafb0513356159e2_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.648}
+{"id": "9e9f1dcc38d844d1897685ca6124ca27_1", "pred": "Black and white car.", "sec": 1.058}
+{"id": "9e9f1dcc38d844d1897685ca6124ca27_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.365}
+{"id": "9e9f1dcc38d844d1897685ca6124ca27_3", "pred": "Yes.", "sec": 1.007}
+{"id": "c7f29fe9ca88434481e220edbaa21f78_0", "pred": "Moving.", "sec": 1.073}
+{"id": "c7f29fe9ca88434481e220edbaa21f78_1", "pred": "No.", "sec": 1.074}
+{"id": "9e9f1dcc38d844d1897685ca6124ca27_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.059}
+{"id": "c7f29fe9ca88434481e220edbaa21f78_2", "pred": "Yes.", "sec": 1.141}
+{"id": "c7f29fe9ca88434481e220edbaa21f78_3", "pred": "Yes.", "sec": 1.321}
+{"id": "cbc5c19dc8af4f07ae00c5232f3dd2d1_1", "pred": "Go straight.", "sec": 1.523}
+{"id": "cbc5c19dc8af4f07ae00c5232f3dd2d1_3", "pred": "Yes.", "sec": 0.953}
+{"id": "cbc5c19dc8af4f07ae00c5232f3dd2d1_2", "pred": "Many pedestrians are moving.", "sec": 1.438}
+{"id": "d2e39d907cb34653981662fd1265340b_0", "pred": "None.", "sec": 0.881}
+{"id": "cbc5c19dc8af4f07ae00c5232f3dd2d1_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.891}
+{"id": "d2e39d907cb34653981662fd1265340b_3", "pred": "Yes.", "sec": 1.106}
+{"id": "d2e39d907cb34653981662fd1265340b_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.567}
+{"id": "d2e39d907cb34653981662fd1265340b_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.726}
+{"id": "77322166d9924b45b1531dfeaf193683_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.85}
+{"id": "77322166d9924b45b1531dfeaf193683_2", "pred": "Yes.", "sec": 1.059}
+{"id": "77322166d9924b45b1531dfeaf193683_3", "pred": "Low.", "sec": 0.995}
+{"id": "766db0a4838448cf968f40d998dafb98_0", "pred": "None.", "sec": 1.102}
+{"id": "77322166d9924b45b1531dfeaf193683_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.205}
+{"id": "766db0a4838448cf968f40d998dafb98_1", "pred": "Yes.", "sec": 1.108}
+{"id": "766db0a4838448cf968f40d998dafb98_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.064}
+{"id": "59438fb4ca9e4bf69572efb6e71ff0a7_1", "pred": "Accelerating and going straight.", "sec": 1.064}
+{"id": "59438fb4ca9e4bf69572efb6e71ff0a7_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.73}
+{"id": "59438fb4ca9e4bf69572efb6e71ff0a7_2", "pred": "Go straight.", "sec": 0.857}
+{"id": "4711bcd34644420da8bc77163431888e_1", "pred": "Low.", "sec": 0.695}
+{"id": "766db0a4838448cf968f40d998dafb98_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.692}
+{"id": "4711bcd34644420da8bc77163431888e_0", "pred": "There are many traffic cones in front of the ego car.", "sec": 0.904}
+{"id": "59438fb4ca9e4bf69572efb6e71ff0a7_3", "pred": "the object at (x, y) = (20%, 50%) is in the left lane.", "sec": 2.443}
+{"id": "4711bcd34644420da8bc77163431888e_3", "pred": "Yes.", "sec": 1.07}
+{"id": "1e3d79dae62742a0ad64c91679863358_0", "pred": "White truck.", "sec": 1.335}
+{"id": "1e3d79dae62742a0ad64c91679863358_2", "pred": "Yes.", "sec": 1.025}
+{"id": "1e3d79dae62742a0ad64c91679863358_3", "pred": "Yes.", "sec": 0.902}
+{"id": "4711bcd34644420da8bc77163431888e_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.983}
+{"id": "aa581aac963a4fad848ac11fe66e8637_0", "pred": "There are many traffic cones in front of the ego car.", "sec": 0.897}
+{"id": "aa581aac963a4fad848ac11fe66e8637_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 0.726}
+{"id": "1e3d79dae62742a0ad64c91679863358_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.185}
+{"id": "4246e57f018745c9b2bc68feb3d71b58_0", "pred": "Go straight.", "sec": 1.368}
+{"id": "aa581aac963a4fad848ac11fe66e8637_2", "pred": "Accelerating and going straight.", "sec": 1.389}
+{"id": "4246e57f018745c9b2bc68feb3d71b58_1", "pred": "Two bicycles are moving.", "sec": 1.288}
+{"id": "aa581aac963a4fad848ac11fe66e8637_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.451}
+{"id": "4246e57f018745c9b2bc68feb3d71b58_2", "pred": "Yes.", "sec": 1.085}
+{"id": "4246e57f018745c9b2bc68feb3d71b58_3", "pred": "None.", "sec": 1.081}
+{"id": "378a3a3e9af346308ab9dff8ced46d9c_0", "pred": "Yes.", "sec": 1.076}
+{"id": "378a3a3e9af346308ab9dff8ced46d9c_3", "pred": "Yes.", "sec": 1.349}
+{"id": "378a3a3e9af346308ab9dff8ced46d9c_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.783}
+{"id": "b73152cab88f49d9ba195da81fde1809_1", "pred": "Yes.", "sec": 0.443}
+{"id": "378a3a3e9af346308ab9dff8ced46d9c_1", "pred": "Accelerating and going straight can lead to a collision with the object at (44, 64).", "sec": 2.309}
+{"id": "b73152cab88f49d9ba195da81fde1809_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.92}
+{"id": "b73152cab88f49d9ba195da81fde1809_3", "pred": "Two bicycles are moving.", "sec": 1.133}
+{"id": "88449a5cb1644a199c1c11f6ac034867_0", "pred": "Yes.", "sec": 0.63}
+{"id": "b73152cab88f49d9ba195da81fde1809_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.377}
+{"id": "88449a5cb1644a199c1c11f6ac034867_2", "pred": "None.", "sec": 1.311}
+{"id": "88449a5cb1644a199c1c11f6ac034867_1", "pred": "Yes.", "sec": 1.312}
+{"id": "88449a5cb1644a199c1c11f6ac034867_3", "pred": "Yes.", "sec": 1.304}
+{"id": "e0845f5322254dafadbbed75aaa07969_0", "pred": "Low.", "sec": 1.37}
+{"id": "e0845f5322254dafadbbed75aaa07969_1", "pred": "Low.", "sec": 1.368}
+{"id": "e0845f5322254dafadbbed75aaa07969_3", "pred": "Go straight.", "sec": 1.444}
+{"id": "2cebbd6b71e445999dbaf20282f55043_1", "pred": "Black car.", "sec": 0.848}
+{"id": "2cebbd6b71e445999dbaf20282f55043_2", "pred": "None.", "sec": 0.776}
+{"id": "e0845f5322254dafadbbed75aaa07969_2", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.227}
+{"id": "2cebbd6b71e445999dbaf20282f55043_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.942}
+{"id": "2cebbd6b71e445999dbaf20282f55043_3", "pred": "Low.", "sec": 1.359}
+{"id": "9dc4cabe80d74d83a9bb89338e8f8f46_0", "pred": "Go straight.", "sec": 1.357}
+{"id": "9dc4cabe80d74d83a9bb89338e8f8f46_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.112}
+{"id": "9dc4cabe80d74d83a9bb89338e8f8f46_3", "pred": "Yes.", "sec": 0.768}
+{"id": "9dc4cabe80d74d83a9bb89338e8f8f46_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.113}
+{"id": "daf484e4f1264898a858eb8de17197b1_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.733}
+{"id": "daf484e4f1264898a858eb8de17197b1_1", "pred": "None.", "sec": 1.066}
+{"id": "daf484e4f1264898a858eb8de17197b1_2", "pred": "No.", "sec": 1.062}
+{"id": "042f1b24810b4d05b0df96af1240e8aa_0", "pred": "Turn left.", "sec": 1.13}
+{"id": "042f1b24810b4d05b0df96af1240e8aa_2", "pred": "Yes.", "sec": 1.043}
+{"id": "daf484e4f1264898a858eb8de17197b1_3", "pred": "Accelerate and go ahead, turn right, and turn left.", "sec": 2.12}
+{"id": "042f1b24810b4d05b0df96af1240e8aa_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.121}
+{"id": "042f1b24810b4d05b0df96af1240e8aa_3", "pred": "Black car.", "sec": 1.082}
+{"id": "2feea14e45534b8e827eaaf82b5f5b53_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.368}
+{"id": "2feea14e45534b8e827eaaf82b5f5b53_0", "pred": "There is one pedestrian and one traffic sign in front of the ego car.", "sec": 1.887}
+{"id": "2feea14e45534b8e827eaaf82b5f5b53_2", "pred": "None.", "sec": 0.97}
+{"id": "2feea14e45534b8e827eaaf82b5f5b53_3", "pred": "White car.", "sec": 1.106}
+{"id": "4a2513b2cb49424685cc4f0a4e801315_2", "pred": "None.", "sec": 1.184}
+{"id": "4a2513b2cb49424685cc4f0a4e801315_3", "pred": "Go straight.", "sec": 1.056}
+{"id": "4a2513b2cb49424685cc4f0a4e801315_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.863}
+{"id": "4a2513b2cb49424685cc4f0a4e801315_1", "pred": "The object in the lane between the two light posts is important.", "sec": 1.663}
+{"id": "679e09461e7a4b90ab06caedd45d2614_1", "pred": "Yes.", "sec": 1.249}
+{"id": "679e09461e7a4b90ab06caedd45d2614_2", "pred": "Black sedan.", "sec": 1.546}
+{"id": "679e09461e7a4b90ab06caedd45d2614_3", "pred": "Black sedan.", "sec": 1.412}
+{"id": "679e09461e7a4b90ab06caedd45d2614_0", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 2.378}
+{"id": "8012cbcc327c4e88b5d3fc3ef08794d2_1", "pred": "None.", "sec": 0.981}
+{"id": "8012cbcc327c4e88b5d3fc3ef08794d2_2", "pred": "Low.", "sec": 0.972}
+{"id": "8012cbcc327c4e88b5d3fc3ef08794d2_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.205}
+{"id": "8012cbcc327c4e88b5d3fc3ef08794d2_3", "pred": "Go straight.", "sec": 1.158}
+{"id": "638db6ab18954a70b5d17d349a6abcb2_0", "pred": "Low.", "sec": 1.079}
+{"id": "638db6ab18954a70b5d17d349a6abcb2_1", "pred": "Going ahead.", "sec": 1.342}
+{"id": "638db6ab18954a70b5d17d349a6abcb2_2", "pred": "Moving.", "sec": 1.347}
+{"id": "638db6ab18954a70b5d17d349a6abcb2_3", "pred": "White sedan.", "sec": 1.567}
+{"id": "d90e9284a1d343808333b9d3c027ba08_1", "pred": "Go straight.", "sec": 1.359}
+{"id": "d90e9284a1d343808333b9d3c027ba08_2", "pred": "Yes.", "sec": 0.961}
+{"id": "d90e9284a1d343808333b9d3c027ba08_3", "pred": "Low.", "sec": 1.032}
+{"id": "d90e9284a1d343808333b9d3c027ba08_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.65}
+{"id": "fe155b46ed33446fbb75e26d946fe6f7_0", "pred": "Going ahead.", "sec": 1.301}
+{"id": "fe155b46ed33446fbb75e26d946fe6f7_2", "pred": "Yes.", "sec": 1.286}
+{"id": "c424952b1bf54fccbcd4107f62d4afad_0", "pred": "Low.", "sec": 1.041}
+{"id": "fe155b46ed33446fbb75e26d946fe6f7_3", "pred": "Keep going at the same speed.", "sec": 1.625}
+{"id": "fe155b46ed33446fbb75e26d946fe6f7_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.505}
+{"id": "c424952b1bf54fccbcd4107f62d4afad_1", "pred": "Low.", "sec": 0.854}
+{"id": "c424952b1bf54fccbcd4107f62d4afad_3", "pred": "Going ahead.", "sec": 1.496}
+{"id": "81bb51133a85471cbf2949c6b279b65a_1", "pred": "Yes.", "sec": 1.132}
+{"id": "81bb51133a85471cbf2949c6b279b65a_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.866}
+{"id": "c424952b1bf54fccbcd4107f62d4afad_2", "pred": "There are many cars, one truck, and one light in front of the ego car.", "sec": 2.395}
+{"id": "81bb51133a85471cbf2949c6b279b65a_3", "pred": "None.", "sec": 0.74}
+{"id": "81bb51133a85471cbf2949c6b279b65a_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.776}
+{"id": "a1b3e60381d84aeb800a4e1783d86db4_2", "pred": "Moving.", "sec": 1.032}
+{"id": "a1b3e60381d84aeb800a4e1783d86db4_1", "pred": "Black sedan.", "sec": 1.045}
+{"id": "a1b3e60381d84aeb800a4e1783d86db4_0", "pred": "Accelerating and going straight.", "sec": 1.053}
+{"id": "a1b3e60381d84aeb800a4e1783d86db4_3", "pred": "Moving.", "sec": 1.38}
+{"id": "bb687a46954548e38e325827353a6392_0", "pred": "Yes.", "sec": 1.375}
+{"id": "bb687a46954548e38e325827353a6392_1", "pred": "Many cars are moving.", "sec": 1.384}
+{"id": "bb687a46954548e38e325827353a6392_2", "pred": "White sedan.", "sec": 1.376}
+{"id": "820fd5651e324e3ba36bc9e4f05883d9_0", "pred": "Stationary.", "sec": 1.337}
+{"id": "820fd5651e324e3ba36bc9e4f05883d9_1", "pred": "Yes.", "sec": 1.327}
+{"id": "bb687a46954548e38e325827353a6392_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.732}
+{"id": "820fd5651e324e3ba36bc9e4f05883d9_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.383}
+{"id": "4b8fecb08034451ba48ba8fd9d6664cb_0", "pred": "Stationary.", "sec": 1.055}
+{"id": "4b8fecb08034451ba48ba8fd9d6664cb_1", "pred": "Low.", "sec": 0.894}
+{"id": "820fd5651e324e3ba36bc9e4f05883d9_3", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.975}
+{"id": "4b8fecb08034451ba48ba8fd9d6664cb_2", "pred": "None.", "sec": 1.068}
+{"id": "4b8fecb08034451ba48ba8fd9d6664cb_3", "pred": "Yes.", "sec": 1.068}
+{"id": "2a881c6bf5ca4dddb9bb14ceaf30a644_3", "pred": "None.", "sec": 1.111}
+{"id": "2a881c6bf5ca4dddb9bb14ceaf30a644_2", "pred": "Black sedan.", "sec": 1.126}
+{"id": "2a881c6bf5ca4dddb9bb14ceaf30a644_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.196}
+{"id": "2a881c6bf5ca4dddb9bb14ceaf30a644_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.511}
+{"id": "4ca1e9c83e594db8b9f2eb5765d9c611_1", "pred": "Moving.", "sec": 1.239}
+{"id": "4ca1e9c83e594db8b9f2eb5765d9c611_0", "pred": "Many cars are parked.", "sec": 1.41}
+{"id": "4ca1e9c83e594db8b9f2eb5765d9c611_3", "pred": "Go straight.", "sec": 1.318}
+{"id": "5aaa5aa3345945819e247b6d393eebc4_0", "pred": "Many cars are parked.", "sec": 1.231}
+{"id": "4ca1e9c83e594db8b9f2eb5765d9c611_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.248}
+{"id": "5aaa5aa3345945819e247b6d393eebc4_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.319}
+{"id": "5aaa5aa3345945819e247b6d393eebc4_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.798}
+{"id": "5aaa5aa3345945819e247b6d393eebc4_3", "pred": "Yes.", "sec": 0.953}
+{"id": "16431549d645458cbdb04d998a93ec5e_0", "pred": "Keep going at the same speed.", "sec": 1.747}
+{"id": "16431549d645458cbdb04d998a93ec5e_1", "pred": "Accelerating and going straight.", "sec": 1.605}
+{"id": "16431549d645458cbdb04d998a93ec5e_2", "pred": "White sedan.", "sec": 1.132}
+{"id": "a6176dbfbeb44e11a42282a4c4fbeb45_0", "pred": "Yes.", "sec": 1.01}
+{"id": "a6176dbfbeb44e11a42282a4c4fbeb45_1", "pred": "No.", "sec": 1.075}
+{"id": "16431549d645458cbdb04d998a93ec5e_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.971}
+{"id": "a6176dbfbeb44e11a42282a4c4fbeb45_2", "pred": "Red light.", "sec": 1.266}
+{"id": "b50f3fe7fdcc416396a941dd1026dd8e_1", "pred": "Moving.", "sec": 1.309}
+{"id": "b50f3fe7fdcc416396a941dd1026dd8e_0", "pred": "Going ahead.", "sec": 1.394}
+{"id": "a6176dbfbeb44e11a42282a4c4fbeb45_3", "pred": "The bicycle in front of the ego car is parked.", "sec": 2.118}
+{"id": "b50f3fe7fdcc416396a941dd1026dd8e_2", "pred": "The truck in front of the ego car is moving.", "sec": 1.997}
+{"id": "8e75af7f41db46d0bbc873eaefab992f_0", "pred": "Going ahead.", "sec": 0.951}
+{"id": "8e75af7f41db46d0bbc873eaefab992f_1", "pred": "Green light.", "sec": 0.962}
+{"id": "b50f3fe7fdcc416396a941dd1026dd8e_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.06}
+{"id": "8e75af7f41db46d0bbc873eaefab992f_2", "pred": "No.", "sec": 1.024}
+{"id": "6766dfb825f449ef9016dbbfd9898ae6_0", "pred": "No.", "sec": 1.071}
+{"id": "6766dfb825f449ef9016dbbfd9898ae6_1", "pred": "Go straight.", "sec": 1.128}
+{"id": "f10b6232cf9243a2815ee44c11e45fc5_0", "pred": "Two trucks are moving.", "sec": 0.557}
+{"id": "6766dfb825f449ef9016dbbfd9898ae6_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.062}
+{"id": "8e75af7f41db46d0bbc873eaefab992f_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.722}
+{"id": "6766dfb825f449ef9016dbbfd9898ae6_2", "pred": "There are many pedestrians, one truck, and one traffic light in front of the ego car.", "sec": 1.701}
+{"id": "f10b6232cf9243a2815ee44c11e45fc5_2", "pred": "Accelerating and going straight.", "sec": 1.383}
+{"id": "f10b6232cf9243a2815ee44c11e45fc5_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.403}
+{"id": "f10b6232cf9243a2815ee44c11e45fc5_3", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.405}
+{"id": "cbfd955556f24d8e850a3cbfb5c5acc7_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.948}
+{"id": "cbfd955556f24d8e850a3cbfb5c5acc7_3", "pred": "Yes.", "sec": 1.263}
+{"id": "f0dd4da4b466435db841e8f7e62a1c63_0", "pred": "Yes.", "sec": 1.041}
+{"id": "cbfd955556f24d8e850a3cbfb5c5acc7_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.781}
+{"id": "cbfd955556f24d8e850a3cbfb5c5acc7_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.419}
+{"id": "f0dd4da4b466435db841e8f7e62a1c63_2", "pred": "Yes.", "sec": 0.978}
+{"id": "f0dd4da4b466435db841e8f7e62a1c63_3", "pred": "Yes.", "sec": 0.973}
+{"id": "32bcbb685dff4091adebbb357abfda37_0", "pred": "Yes.", "sec": 1.086}
+{"id": "32bcbb685dff4091adebbb357abfda37_2", "pred": "White sedan.", "sec": 1.228}
+{"id": "32bcbb685dff4091adebbb357abfda37_1", "pred": "Keep going at the same speed.", "sec": 1.462}
+{"id": "f0dd4da4b466435db841e8f7e62a1c63_1", "pred": "The action is to keep going at the same speed. The reason is to avoid a collision, which is high probability.", "sec": 3.143}
+{"id": "bbd5199ba215415fae929f2762f87a7c_0", "pred": "No.", "sec": 0.967}
+{"id": "bbd5199ba215415fae929f2762f87a7c_1", "pred": "Red light.", "sec": 1.038}
+{"id": "32bcbb685dff4091adebbb357abfda37_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.937}
+{"id": "01d25353d8d244f7ba119789d6517085_0", "pred": "Go straight.", "sec": 1.155}
+{"id": "bbd5199ba215415fae929f2762f87a7c_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.651}
+{"id": "01d25353d8d244f7ba119789d6517085_2", "pred": "White bus.", "sec": 0.589}
+{"id": "bbd5199ba215415fae929f2762f87a7c_2", "pred": "There are many traffic lights, many traffic cones, many pedestrians, many cars, and many trucks in front of the ego car.", "sec": 2.872}
+{"id": "01d25353d8d244f7ba119789d6517085_3", "pred": "Stationary.", "sec": 0.787}
+{"id": "b74ae53522494acf8d9340ecfff4538c_0", "pred": "Yes.", "sec": 0.848}
+{"id": "01d25353d8d244f7ba119789d6517085_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.015}
+{"id": "b74ae53522494acf8d9340ecfff4538c_2", "pred": "Black sedan.", "sec": 1.183}
+{"id": "b74ae53522494acf8d9340ecfff4538c_3", "pred": "Yes.", "sec": 0.948}
+{"id": "0844a843eae041ff889b2e56a69cdea0_0", "pred": "Many cars are moving.", "sec": 1.169}
+{"id": "0844a843eae041ff889b2e56a69cdea0_2", "pred": "Go straight.", "sec": 1.008}
+{"id": "0844a843eae041ff889b2e56a69cdea0_1", "pred": "One truck is moving.", "sec": 1.085}
+{"id": "b74ae53522494acf8d9340ecfff4538c_1", "pred": "There are many cars, one pedestrian, and one traffic cone in front of the ego car.", "sec": 2.353}
+{"id": "0844a843eae041ff889b2e56a69cdea0_3", "pred": "Yes.", "sec": 1.358}
+{"id": "345a0ac2abe943bf94bd1527fcb3f5a2_1", "pred": "Moving.", "sec": 1.35}
+{"id": "345a0ac2abe943bf94bd1527fcb3f5a2_2", "pred": "Yes.", "sec": 1.356}
+{"id": "345a0ac2abe943bf94bd1527fcb3f5a2_0", "pred": "Two pedestrians are moving.", "sec": 1.371}
+{"id": "2edf9b9f7ce742828ff3fc979c11f4bc_2", "pred": "Yes.", "sec": 1.345}
+{"id": "2edf9b9f7ce742828ff3fc979c11f4bc_0", "pred": "Many pedestrians are moving.", "sec": 1.365}
+{"id": "345a0ac2abe943bf94bd1527fcb3f5a2_3", "pred": "Accelerating and going straight.", "sec": 1.371}
+{"id": "2edf9b9f7ce742828ff3fc979c11f4bc_3", "pred": "Moving.", "sec": 1.056}
+{"id": "1bb59128f07b4512a4aa6ef0a5ad3f7d_1", "pred": "Red sign.", "sec": 1.052}
+{"id": "1bb59128f07b4512a4aa6ef0a5ad3f7d_0", "pred": "Go straight.", "sec": 1.055}
+{"id": "2edf9b9f7ce742828ff3fc979c11f4bc_1", "pred": "There are many cars, one truck, and one pedestrian in front of the ego car.", "sec": 2.416}
+{"id": "1bb59128f07b4512a4aa6ef0a5ad3f7d_2", "pred": "No.", "sec": 1.339}
+{"id": "1bb59128f07b4512a4aa6ef0a5ad3f7d_3", "pred": "Many cars are parked.", "sec": 1.358}
+{"id": "b413b1a441f64d1ca2240529f6bcd704_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.924}
+{"id": "b413b1a441f64d1ca2240529f6bcd704_0", "pred": "No, there are no traffic elements in the front view.", "sec": 2.007}
+{"id": "b413b1a441f64d1ca2240529f6bcd704_3", "pred": "Many cars are parked.", "sec": 1.37}
+{"id": "b413b1a441f64d1ca2240529f6bcd704_2", "pred": "The truck in front of the ego car is parked.", "sec": 1.635}
+{"id": "0c05a29afd8546008a51513189e67f62_1", "pred": "White sedan.", "sec": 1.034}
+{"id": "0c05a29afd8546008a51513189e67f62_0", "pred": "Many cars are parked.", "sec": 1.11}
+{"id": "0c05a29afd8546008a51513189e67f62_2", "pred": "Yes.", "sec": 0.936}
+{"id": "5b7e98aace144ad2843b24f262a70891_0", "pred": "No.", "sec": 1.382}
+{"id": "0c05a29afd8546008a51513189e67f62_3", "pred": "One construction vehicle is moving.", "sec": 1.688}
+{"id": "5b7e98aace144ad2843b24f262a70891_2", "pred": "No.", "sec": 1.067}
+{"id": "5b7e98aace144ad2843b24f262a70891_1", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 2.631}
+{"id": "cd9c5093d14240a1acb6bc1eb28b392a_0", "pred": "Low.", "sec": 1.023}
+{"id": "5b7e98aace144ad2843b24f262a70891_3", "pred": "Two construction vehicles are moving.", "sec": 1.264}
+{"id": "cd9c5093d14240a1acb6bc1eb28b392a_1", "pred": "Stationary.", "sec": 0.962}
+{"id": "cd9c5093d14240a1acb6bc1eb28b392a_2", "pred": "Going ahead.", "sec": 1.35}
+{"id": "cd9c5093d14240a1acb6bc1eb28b392a_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.772}
+{"id": "5c18f78eef574240ad5a826404f71386_2", "pred": "Low.", "sec": 0.437}
+{"id": "5c18f78eef574240ad5a826404f71386_0", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.779}
+{"id": "5c18f78eef574240ad5a826404f71386_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.781}
+{"id": "05a059afb73b476289f82154ff3d1ffc_2", "pred": "Go straight.", "sec": 1.33}
+{"id": "05a059afb73b476289f82154ff3d1ffc_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.766}
+{"id": "05a059afb73b476289f82154ff3d1ffc_0", "pred": "There is one pedestrian and one car in front of the ego car.", "sec": 1.773}
+{"id": "05a059afb73b476289f82154ff3d1ffc_3", "pred": "Yes.", "sec": 0.446}
+{"id": "5c18f78eef574240ad5a826404f71386_3", "pred": "Object at (x, y) = (100, 50) is in the right lane.", "sec": 2.554}
+{"id": "06560f605bca4ef7a152dc6cc83166c6_1", "pred": "Moving.", "sec": 1.149}
+{"id": "06560f605bca4ef7a152dc6cc83166c6_2", "pred": "White sedan.", "sec": 1.426}
+{"id": "d016fad6b45d4112a910fe40e6c3a03d_1", "pred": "None.", "sec": 0.756}
+{"id": "06560f605bca4ef7a152dc6cc83166c6_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.195}
+{"id": "d016fad6b45d4112a910fe40e6c3a03d_0", "pred": "The car in front of the ego car is parked.", "sec": 1.355}
+{"id": "d016fad6b45d4112a910fe40e6c3a03d_3", "pred": "Go straight.", "sec": 1.013}
+{"id": "64f0046ab74242a6a427ec98fbb15687_0", "pred": "Accelerating and going straight.", "sec": 1.201}
+{"id": "06560f605bca4ef7a152dc6cc83166c6_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.936}
+{"id": "d016fad6b45d4112a910fe40e6c3a03d_2", "pred": "There is one pedestrian and one traffic cone in front of the ego car.", "sec": 1.531}
+{"id": "64f0046ab74242a6a427ec98fbb15687_1", "pred": "Accelerating and going straight.", "sec": 0.534}
+{"id": "64f0046ab74242a6a427ec98fbb15687_2", "pred": "Low.", "sec": 1.35}
+{"id": "64f0046ab74242a6a427ec98fbb15687_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.757}
+{"id": "62ac9e73d0eb4c7a9b537384270efb2f_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.727}
+{"id": "62ac9e73d0eb4c7a9b537384270efb2f_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.749}
+{"id": "62ac9e73d0eb4c7a9b537384270efb2f_2", "pred": "Go straight.", "sec": 0.419}
+{"id": "62ac9e73d0eb4c7a9b537384270efb2f_3", "pred": "Yes.", "sec": 1.346}
+{"id": "a6c032ee54c64ffba94e8f5ab1661267_2", "pred": "Yes.", "sec": 1.342}
+{"id": "a6c032ee54c64ffba94e8f5ab1661267_1", "pred": "Yes.", "sec": 1.342}
+{"id": "a6c032ee54c64ffba94e8f5ab1661267_0", "pred": "Many pedestrians are moving.", "sec": 1.353}
+{"id": "a6c032ee54c64ffba94e8f5ab1661267_3", "pred": "None.", "sec": 1.337}
+{"id": "36b6aa58462449b1b9285954cede8f22_2", "pred": "Go straight.", "sec": 1.337}
+{"id": "36b6aa58462449b1b9285954cede8f22_1", "pred": "Black SUV.", "sec": 1.344}
+{"id": "36b6aa58462449b1b9285954cede8f22_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.025}
+{"id": "36b6aa58462449b1b9285954cede8f22_3", "pred": "One truck is moving.", "sec": 1.365}
+{"id": "9d1986eb69044549a45e3acc7fe846ca_2", "pred": "Yes.", "sec": 0.837}
+{"id": "9d1986eb69044549a45e3acc7fe846ca_1", "pred": "Keep going at the same speed.", "sec": 1.518}
+{"id": "1a0e636e088a4442afe2f4f9d033b029_0", "pred": "Many pedestrians are moving.", "sec": 0.995}
+{"id": "9d1986eb69044549a45e3acc7fe846ca_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.355}
+{"id": "9d1986eb69044549a45e3acc7fe846ca_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.861}
+{"id": "1a0e636e088a4442afe2f4f9d033b029_1", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.338}
+{"id": "1a0e636e088a4442afe2f4f9d033b029_2", "pred": "Keep going at the same speed.", "sec": 1.457}
+{"id": "1e16aa8e6c9f4d65bdd4cb36b8504328_0", "pred": "Low.", "sec": 1.121}
+{"id": "1a0e636e088a4442afe2f4f9d033b029_3", "pred": "There are many pedestrians and one truck in front of the ego car.", "sec": 2.033}
+{"id": "1e16aa8e6c9f4d65bdd4cb36b8504328_3", "pred": "Go straight.", "sec": 0.766}
+{"id": "1e16aa8e6c9f4d65bdd4cb36b8504328_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.148}
+{"id": "616604601309474db9dbd30e28705c51_1", "pred": "Red light.", "sec": 1.042}
+{"id": "1e16aa8e6c9f4d65bdd4cb36b8504328_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.929}
+{"id": "616604601309474db9dbd30e28705c51_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.703}
+{"id": "616604601309474db9dbd30e28705c51_3", "pred": "Yes.", "sec": 0.89}
+{"id": "9f3ef9d1ec7345e4a52628b8ea64abae_0", "pred": "Red car.", "sec": 0.961}
+{"id": "616604601309474db9dbd30e28705c51_2", "pred": "No, there are no traffic elements in the front view.", "sec": 2.05}
+{"id": "9f3ef9d1ec7345e4a52628b8ea64abae_1", "pred": "Go straight.", "sec": 1.211}
+{"id": "9f3ef9d1ec7345e4a52628b8ea64abae_3", "pred": "No.", "sec": 1.262}
+{"id": "05fa079df9534a328040c0dd2ba2103d_1", "pred": "Yes.", "sec": 1.01}
+{"id": "9f3ef9d1ec7345e4a52628b8ea64abae_2", "pred": "The bus in front of the ego car is moving.", "sec": 2.074}
+{"id": "05fa079df9534a328040c0dd2ba2103d_2", "pred": "No.", "sec": 0.811}
+{"id": "05fa079df9534a328040c0dd2ba2103d_0", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 2.42}
+{"id": "2c8a728fe9914944964a694720d7785c_1", "pred": "Yes.", "sec": 1.144}
+{"id": "2c8a728fe9914944964a694720d7785c_2", "pred": "Accelerating and going straight.", "sec": 1.009}
+{"id": "2c8a728fe9914944964a694720d7785c_3", "pred": "Yellow car.", "sec": 0.64}
+{"id": "2c8a728fe9914944964a694720d7785c_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.863}
+{"id": "5644b9665ccd4090a7b786f7b7174f36_0", "pred": "None.", "sec": 1.064}
+{"id": "05fa079df9534a328040c0dd2ba2103d_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.011}
+{"id": "5644b9665ccd4090a7b786f7b7174f36_1", "pred": "Going ahead.", "sec": 1.065}
+{"id": "5644b9665ccd4090a7b786f7b7174f36_2", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.751}
+{"id": "d87d7642231342578772ed2c7bf4b779_1", "pred": "Go straight.", "sec": 1.26}
+{"id": "5644b9665ccd4090a7b786f7b7174f36_3", "pred": "Two pedestrians are standing, and two are moving.", "sec": 1.716}
+{"id": "d87d7642231342578772ed2c7bf4b779_0", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 1.956}
+{"id": "d87d7642231342578772ed2c7bf4b779_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.799}
+{"id": "d87d7642231342578772ed2c7bf4b779_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.306}
+{"id": "adc985ff6a0f40f3b8de712cc8d3b25b_1", "pred": "Go straight.", "sec": 0.774}
+{"id": "adc985ff6a0f40f3b8de712cc8d3b25b_0", "pred": "The pedestrian in front of the ego car is moving.", "sec": 1.645}
+{"id": "adc985ff6a0f40f3b8de712cc8d3b25b_2", "pred": "Going ahead.", "sec": 1.092}
+{"id": "adc985ff6a0f40f3b8de712cc8d3b25b_3", "pred": "Yes.", "sec": 1.162}
+{"id": "164e524f52dd444d9ad0ac42d4d21025_0", "pred": "Turn left.", "sec": 1.418}
+{"id": "164e524f52dd444d9ad0ac42d4d21025_3", "pred": "Yes.", "sec": 1.263}
+{"id": "164e524f52dd444d9ad0ac42d4d21025_1", "pred": "No, there are no traffic elements in the front view.", "sec": 2.098}
+{"id": "164e524f52dd444d9ad0ac42d4d21025_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.907}
+{"id": "d3f914f3a4a9477a9070d34db98440bc_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.778}
+{"id": "d3f914f3a4a9477a9070d34db98440bc_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.378}
+{"id": "d3f914f3a4a9477a9070d34db98440bc_3", "pred": "None.", "sec": 0.957}
+{"id": "104cf0e570644c9782227fb0ed90490a_0", "pred": "Low.", "sec": 1.022}
+{"id": "104cf0e570644c9782227fb0ed90490a_1", "pred": "Yes.", "sec": 1.079}
+{"id": "d3f914f3a4a9477a9070d34db98440bc_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.074}
+{"id": "104cf0e570644c9782227fb0ed90490a_2", "pred": "No.", "sec": 1.08}
+{"id": "313fe41e0d9345c6b62c8ba388c4f138_1", "pred": "Yes.", "sec": 1.179}
+{"id": "313fe41e0d9345c6b62c8ba388c4f138_0", "pred": "Keep going at the same speed.", "sec": 1.29}
+{"id": "104cf0e570644c9782227fb0ed90490a_3", "pred": "There are two pedestrians in front of the ego car.", "sec": 1.79}
+{"id": "313fe41e0d9345c6b62c8ba388c4f138_2", "pred": "No, there are no traffic elements in the front view.", "sec": 2.103}
+{"id": "313fe41e0d9345c6b62c8ba388c4f138_3", "pred": "None.", "sec": 1.071}
+{"id": "b15005c22b7f44c39336edaf751ae5f0_2", "pred": "None.", "sec": 0.906}
+{"id": "b15005c22b7f44c39336edaf751ae5f0_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.811}
+{"id": "b15005c22b7f44c39336edaf751ae5f0_1", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 1.815}
+{"id": "b15005c22b7f44c39336edaf751ae5f0_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.847}
+{"id": "95ada028da894e2db9f4020757d2c31e_2", "pred": "Low.", "sec": 1.074}
+{"id": "95ada028da894e2db9f4020757d2c31e_1", "pred": "Go straight.", "sec": 1.079}
+{"id": "95ada028da894e2db9f4020757d2c31e_0", "pred": "Two cars are moving.", "sec": 1.097}
+{"id": "7bc9750e37864a3caeb7ea2e333f8e8b_0", "pred": "None.", "sec": 1.359}
+{"id": "95ada028da894e2db9f4020757d2c31e_3", "pred": "Black SUV.", "sec": 1.375}
+{"id": "7bc9750e37864a3caeb7ea2e333f8e8b_1", "pred": "Many pedestrians are moving.", "sec": 1.381}
+{"id": "7bc9750e37864a3caeb7ea2e333f8e8b_2", "pred": "Black SUV.", "sec": 1.378}
+{"id": "7bc9750e37864a3caeb7ea2e333f8e8b_3", "pred": "Low.", "sec": 1.344}
+{"id": "2d8b5aaeb5c44189b88607158ad828d2_3", "pred": "Yes.", "sec": 0.437}
+{"id": "2d8b5aaeb5c44189b88607158ad828d2_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.759}
+{"id": "2d8b5aaeb5c44189b88607158ad828d2_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.78}
+{"id": "2d8b5aaeb5c44189b88607158ad828d2_2", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 1.77}
+{"id": "91a55c090344454d86067eae9cf9ca4e_1", "pred": "Yes.", "sec": 1.323}
+{"id": "91a55c090344454d86067eae9cf9ca4e_0", "pred": "Yes.", "sec": 1.323}
+{"id": "91a55c090344454d86067eae9cf9ca4e_3", "pred": "Stationary.", "sec": 1.319}
+{"id": "7e44f2cfab744f6b89a0a977aaa3f68b_1", "pred": "Many cars are moving.", "sec": 1.071}
+{"id": "7e44f2cfab744f6b89a0a977aaa3f68b_0", "pred": "The pedestrian in front of the ego car is standing.", "sec": 1.1}
+{"id": "7e44f2cfab744f6b89a0a977aaa3f68b_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.094}
+{"id": "91a55c090344454d86067eae9cf9ca4e_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.769}
+{"id": "7e44f2cfab744f6b89a0a977aaa3f68b_3", "pred": "None.", "sec": 1.188}
+{"id": "782ec2ef376b4443951bd662fd664296_1", "pred": "Yes.", "sec": 1.311}
+{"id": "782ec2ef376b4443951bd662fd664296_0", "pred": "Black SUV.", "sec": 1.54}
+{"id": "782ec2ef376b4443951bd662fd664296_2", "pred": "Low.", "sec": 1.326}
+{"id": "19f69c6a06ad467989ada0bb2ecc87f3_1", "pred": "Yes.", "sec": 1.249}
+{"id": "782ec2ef376b4443951bd662fd664296_3", "pred": "There are many cars and one truck in front of the ego car.", "sec": 1.807}
+{"id": "19f69c6a06ad467989ada0bb2ecc87f3_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.442}
+{"id": "19f69c6a06ad467989ada0bb2ecc87f3_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.033}
+{"id": "19f69c6a06ad467989ada0bb2ecc87f3_3", "pred": "Two people.", "sec": 0.828}
+{"id": "37c41843a70f4e878d871ad05cc0927b_0", "pred": "Yes.", "sec": 1.201}
+{"id": "37c41843a70f4e878d871ad05cc0927b_1", "pred": "Low.", "sec": 1.335}
+{"id": "37c41843a70f4e878d871ad05cc0927b_2", "pred": "Orange traffic cone.", "sec": 1.664}
+{"id": "37c41843a70f4e878d871ad05cc0927b_3", "pred": "Orange traffic cone.", "sec": 1.622}
+{"id": "591564cfd63d44ec9b43376139832808_0", "pred": "Low.", "sec": 1.218}
+{"id": "591564cfd63d44ec9b43376139832808_1", "pred": "Moving.", "sec": 1.152}
+{"id": "3c058af2737a405186cf131e0747f30c_0", "pred": "Going ahead.", "sec": 1.352}
+{"id": "591564cfd63d44ec9b43376139832808_2", "pred": "Brake gently to a stop.", "sec": 1.735}
+{"id": "591564cfd63d44ec9b43376139832808_3", "pred": "One truck is moving.", "sec": 1.504}
+{"id": "3c058af2737a405186cf131e0747f30c_1", "pred": "Low.", "sec": 1.138}
+{"id": "45afcd537c0f496c86b15f0f3cb9fc5d_0", "pred": "Red light.", "sec": 1.302}
+{"id": "45afcd537c0f496c86b15f0f3cb9fc5d_1", "pred": "Many cars are moving.", "sec": 1.317}
+{"id": "3c058af2737a405186cf131e0747f30c_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.081}
+{"id": "45afcd537c0f496c86b15f0f3cb9fc5d_2", "pred": "Stationary.", "sec": 0.784}
+{"id": "45afcd537c0f496c86b15f0f3cb9fc5d_3", "pred": "Low.", "sec": 0.769}
+{"id": "3c058af2737a405186cf131e0747f30c_2", "pred": "Object at (x, y) = (20, 100) is in the left lane.", "sec": 2.893}
+{"id": "a4df56003002406785593e584318287d_0", "pred": "Low.", "sec": 1.11}
+{"id": "a4df56003002406785593e584318287d_2", "pred": "Yes.", "sec": 1.103}
+{"id": "a4df56003002406785593e584318287d_3", "pred": "Yes.", "sec": 1.129}
+{"id": "655b1b4d1790437daef2d621b3fdba4b_0", "pred": "Moving.", "sec": 1.061}
+{"id": "655b1b4d1790437daef2d621b3fdba4b_1", "pred": "Go straight.", "sec": 1.134}
+{"id": "655b1b4d1790437daef2d621b3fdba4b_2", "pred": "Yes.", "sec": 1.011}
+{"id": "655b1b4d1790437daef2d621b3fdba4b_3", "pred": "Black sedan.", "sec": 1.232}
+{"id": "04258e0aabb24146b5a50d889c20d753_1", "pred": "Go straight.", "sec": 0.845}
+{"id": "a4df56003002406785593e584318287d_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.786}
+{"id": "04258e0aabb24146b5a50d889c20d753_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.708}
+{"id": "5cca169bbb8d4907b8d59c317acd2a5f_0", "pred": "None.", "sec": 1.197}
+{"id": "04258e0aabb24146b5a50d889c20d753_2", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 1.615}
+{"id": "04258e0aabb24146b5a50d889c20d753_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.895}
+{"id": "5cca169bbb8d4907b8d59c317acd2a5f_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.825}
+{"id": "5cca169bbb8d4907b8d59c317acd2a5f_2", "pred": "Accelerating and going straight.", "sec": 1.088}
+{"id": "eb3a44c220cc4e9eb06bd69727da22de_0", "pred": "Going ahead.", "sec": 1.036}
+{"id": "eb3a44c220cc4e9eb06bd69727da22de_1", "pred": "Low.", "sec": 1.02}
+{"id": "5cca169bbb8d4907b8d59c317acd2a5f_3", "pred": "Keep going at the same speed, decelerate gradually without braking.", "sec": 2.088}
+{"id": "eb3a44c220cc4e9eb06bd69727da22de_2", "pred": "Yes.", "sec": 1.028}
+{"id": "fcafd3944ae64aaf908b18425694c4f3_2", "pred": "Go straight.", "sec": 1.175}
+{"id": "eb3a44c220cc4e9eb06bd69727da22de_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.659}
+{"id": "fcafd3944ae64aaf908b18425694c4f3_1", "pred": "The car in front of the ego car is parked.", "sec": 1.35}
+{"id": "fcafd3944ae64aaf908b18425694c4f3_0", "pred": "There is one car and one truck in front of the ego car.", "sec": 1.658}
+{"id": "8291a6aaf2d5429ba446f8fec76f1f69_0", "pred": "Yes.", "sec": 1.304}
+{"id": "8291a6aaf2d5429ba446f8fec76f1f69_2", "pred": "Blue sign.", "sec": 1.239}
+{"id": "fcafd3944ae64aaf908b18425694c4f3_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.944}
+{"id": "8291a6aaf2d5429ba446f8fec76f1f69_1", "pred": "No, there are no traffic elements in the front view.", "sec": 1.997}
+{"id": "ce00bf4f545a4741b9213ced01eac1c1_0", "pred": "Two cars are parked.", "sec": 1.343}
+{"id": "ce00bf4f545a4741b9213ced01eac1c1_1", "pred": "One bicycle is moving.", "sec": 1.208}
+{"id": "ce00bf4f545a4741b9213ced01eac1c1_2", "pred": "Go straight.", "sec": 0.98}
+{"id": "8291a6aaf2d5429ba446f8fec76f1f69_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.045}
+{"id": "10aea20b93bf4af68a46c2026b9956c1_0", "pred": "None.", "sec": 1.142}
+{"id": "10aea20b93bf4af68a46c2026b9956c1_1", "pred": "Going ahead.", "sec": 1.222}
+{"id": "ce00bf4f545a4741b9213ced01eac1c1_3", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.219}
+{"id": "10aea20b93bf4af68a46c2026b9956c1_3", "pred": "Low.", "sec": 0.84}
+{"id": "10aea20b93bf4af68a46c2026b9956c1_2", "pred": "There is one pedestrian and one car in front of the ego car.", "sec": 2.345}
+{"id": "b75f3177b749411492f60c68d9507e0d_1", "pred": "Accelerating and going straight.", "sec": 1.131}
+{"id": "b75f3177b749411492f60c68d9507e0d_2", "pred": "Two bicycles are moving.", "sec": 1.051}
+{"id": "b75f3177b749411492f60c68d9507e0d_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.809}
+{"id": "b75f3177b749411492f60c68d9507e0d_3", "pred": "No.", "sec": 0.755}
+{"id": "f81205e1d792497cba901c08e7812dc6_1", "pred": "Low.", "sec": 1.391}
+{"id": "f81205e1d792497cba901c08e7812dc6_2", "pred": "Accelerating and going straight.", "sec": 1.63}
+{"id": "f81205e1d792497cba901c08e7812dc6_0", "pred": "Keep going at the same speed.", "sec": 1.706}
+{"id": "f81205e1d792497cba901c08e7812dc6_3", "pred": "Two bicycles are moving.", "sec": 1.421}
+{"id": "e7a2ebae15934a35bdd473bacea3fed6_1", "pred": "No.", "sec": 1.244}
+{"id": "e7a2ebae15934a35bdd473bacea3fed6_3", "pred": "Yes.", "sec": 1.103}
+{"id": "e7a2ebae15934a35bdd473bacea3fed6_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.59}
+{"id": "e7a2ebae15934a35bdd473bacea3fed6_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.243}
+{"id": "09f347893c9f44cf9cb9eaa2994611d0_1", "pred": "Go straight.", "sec": 1.15}
+{"id": "09f347893c9f44cf9cb9eaa2994611d0_0", "pred": "There are two cars in front of the ego car.", "sec": 1.763}
+{"id": "09f347893c9f44cf9cb9eaa2994611d0_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.831}
+{"id": "a462fa679cbb43f7ab875da6dc3aaec5_0", "pred": "Going ahead.", "sec": 0.85}
+{"id": "09f347893c9f44cf9cb9eaa2994611d0_3", "pred": "Accelerating and going straight.", "sec": 1.017}
+{"id": "a462fa679cbb43f7ab875da6dc3aaec5_1", "pred": "Go straight.", "sec": 1.317}
+{"id": "a462fa679cbb43f7ab875da6dc3aaec5_2", "pred": "None.", "sec": 1.309}
+{"id": "31ee5418a48447979a4c0988acc0f7a9_0", "pred": "White bus.", "sec": 1.384}
+{"id": "31ee5418a48447979a4c0988acc0f7a9_2", "pred": "Go straight.", "sec": 1.072}
+{"id": "31ee5418a48447979a4c0988acc0f7a9_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.421}
+{"id": "31ee5418a48447979a4c0988acc0f7a9_3", "pred": "The car in front of the ego car is parked.", "sec": 1.173}
+{"id": "a462fa679cbb43f7ab875da6dc3aaec5_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.355}
+{"id": "ec063448d4c045b0b71cfed7acd277cc_1", "pred": "Moving.", "sec": 0.962}
+{"id": "ec063448d4c045b0b71cfed7acd277cc_2", "pred": "Two cars are moving.", "sec": 1.329}
+{"id": "ec063448d4c045b0b71cfed7acd277cc_0", "pred": "No, there are no traffic elements in the front view.", "sec": 1.813}
+{"id": "ec063448d4c045b0b71cfed7acd277cc_3", "pred": "Moving.", "sec": 0.906}
+{"id": "ed89a46c30574c0eb714d5552abef439_0", "pred": "No.", "sec": 1.036}
+{"id": "ed89a46c30574c0eb714d5552abef439_2", "pred": "Low.", "sec": 1.4}
+{"id": "ed89a46c30574c0eb714d5552abef439_3", "pred": "Two cars are moving.", "sec": 1.499}
+{"id": "ed89a46c30574c0eb714d5552abef439_1", "pred": "Yes, there are traffic elements in the front view.", "sec": 2.172}
+{"id": "b6fd3540696d43bd990ac93b6d32b849_1", "pred": "Going ahead.", "sec": 0.831}
+{"id": "b6fd3540696d43bd990ac93b6d32b849_3", "pred": "White sign.", "sec": 1.031}
+{"id": "d233fc65c0ab402683ec447b567c3e66_0", "pred": "One motorcycle is moving.", "sec": 0.855}
+{"id": "b6fd3540696d43bd990ac93b6d32b849_0", "pred": "the object at (x, y) = (80, 100) is in the right lane.", "sec": 3.018}
+{"id": "b6fd3540696d43bd990ac93b6d32b849_2", "pred": "There are two pedestrians and one cyclist in front of the ego car.", "sec": 1.889}
+{"id": "d233fc65c0ab402683ec447b567c3e66_1", "pred": "Black sedan.", "sec": 1.13}
+{"id": "d233fc65c0ab402683ec447b567c3e66_2", "pred": "Low.", "sec": 1.151}
+{"id": "d233fc65c0ab402683ec447b567c3e66_3", "pred": "Low.", "sec": 1.299}
+{"id": "5dbb11e189704be68880df14d8dea156_0", "pred": "Yes.", "sec": 1.287}
+{"id": "5dbb11e189704be68880df14d8dea156_1", "pred": "Yes.", "sec": 1.406}
+{"id": "5dbb11e189704be68880df14d8dea156_2", "pred": "Black and white sign.", "sec": 1.78}
+{"id": "dd718d1086214d18af7238408d4b4bd1_1", "pred": "White truck.", "sec": 1.042}
+{"id": "dd718d1086214d18af7238408d4b4bd1_2", "pred": "Low.", "sec": 0.709}
+{"id": "dd718d1086214d18af7238408d4b4bd1_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.358}
+{"id": "dd718d1086214d18af7238408d4b4bd1_3", "pred": "Moving.", "sec": 0.781}
+{"id": "a23629c7cdc84c48a51cc527996bbb73_1", "pred": "Moving.", "sec": 0.963}
+{"id": "5dbb11e189704be68880df14d8dea156_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.481}
+{"id": "a23629c7cdc84c48a51cc527996bbb73_2", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.588}
+{"id": "7dbf659e080644e89627056d5166aade_0", "pred": "Low.", "sec": 0.771}
+{"id": "a23629c7cdc84c48a51cc527996bbb73_3", "pred": "Pedestrian crossing the road.", "sec": 0.802}
+{"id": "a23629c7cdc84c48a51cc527996bbb73_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.971}
+{"id": "7dbf659e080644e89627056d5166aade_2", "pred": "Black sedan.", "sec": 1.352}
+{"id": "7dbf659e080644e89627056d5166aade_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.854}
+{"id": "5958130487d9493794b7f60424d4219d_1", "pred": "Stationary.", "sec": 0.509}
+{"id": "5958130487d9493794b7f60424d4219d_0", "pred": "The trailer in front of the ego car is parked.", "sec": 1.111}
+{"id": "7dbf659e080644e89627056d5166aade_1", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.949}
+{"id": "5958130487d9493794b7f60424d4219d_2", "pred": "Accelerating and going straight.", "sec": 1.088}
+{"id": "1853b834ebba46c9b3dd19b0a40828a9_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 1.819}
+{"id": "1853b834ebba46c9b3dd19b0a40828a9_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 0.951}
+{"id": "5958130487d9493794b7f60424d4219d_3", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.405}
+{"id": "1853b834ebba46c9b3dd19b0a40828a9_3", "pred": "Yes.", "sec": 0.645}
+{"id": "58ec3754b5684cb38e6f3de1f4c92d95_1", "pred": "White car.", "sec": 0.967}
+{"id": "1853b834ebba46c9b3dd19b0a40828a9_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.32}
+{"id": "58ec3754b5684cb38e6f3de1f4c92d95_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.59}
+{"id": "58ec3754b5684cb38e6f3de1f4c92d95_3", "pred": "Yes.", "sec": 0.778}
+{"id": "58ec3754b5684cb38e6f3de1f4c92d95_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.885}
+{"id": "85b61d7264284a2790db6338364eda42_1", "pred": "Black sedan.", "sec": 0.845}
+{"id": "85b61d7264284a2790db6338364eda42_2", "pred": "Go straight.", "sec": 0.772}
+{"id": "85b61d7264284a2790db6338364eda42_0", "pred": "There are many cars in front of the ego car.", "sec": 1.513}
+{"id": "2b099346de194a818717d7aa43b6cc01_0", "pred": "No.", "sec": 1.341}
+{"id": "85b61d7264284a2790db6338364eda42_3", "pred": "Going ahead.", "sec": 1.351}
+{"id": "2b099346de194a818717d7aa43b6cc01_2", "pred": "Many cars are parked.", "sec": 1.373}
+{"id": "26436a07886b47999d2c55f781d6a469_0", "pred": "Yes.", "sec": 1.067}
+{"id": "2b099346de194a818717d7aa43b6cc01_3", "pred": "Go straight.", "sec": 1.08}
+{"id": "26436a07886b47999d2c55f781d6a469_1", "pred": "Going ahead.", "sec": 1.057}
+{"id": "2b099346de194a818717d7aa43b6cc01_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.443}
+{"id": "26436a07886b47999d2c55f781d6a469_2", "pred": "Black truck.", "sec": 1.349}
+{"id": "26436a07886b47999d2c55f781d6a469_3", "pred": "The trailer in front of the ego car is parked.", "sec": 1.521}
+{"id": "9638c90b6e854347a08195a77cac5220_0", "pred": "Yes, there are traffic elements in the front view.", "sec": 1.659}
+{"id": "9638c90b6e854347a08195a77cac5220_1", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.873}
+{"id": "9638c90b6e854347a08195a77cac5220_2", "pred": "Two trailers are moving.", "sec": 1.322}
+{"id": "9638c90b6e854347a08195a77cac5220_3", "pred": "Black truck.", "sec": 1.22}
+{"id": "c251eb330e304affa0577415d7a5fd6a_0", "pred": "Backhoe.", "sec": 1.228}
+{"id": "c251eb330e304affa0577415d7a5fd6a_1", "pred": "Go straight.", "sec": 1.281}
+{"id": "c251eb330e304affa0577415d7a5fd6a_3", "pred": "None.", "sec": 1.324}
+{"id": "fa3488af604547a698951ecf654e3016_0", "pred": "Black truck.", "sec": 1.402}
+{"id": "fa3488af604547a698951ecf654e3016_1", "pred": "None.", "sec": 1.201}
+{"id": "fa3488af604547a698951ecf654e3016_2", "pred": "Black truck.", "sec": 1.167}
+{"id": "c251eb330e304affa0577415d7a5fd6a_2", "pred": "Heavy traffic, pedestrians, and construction are present in this scene.", "sec": 2.569}
+{"id": "fa3488af604547a698951ecf654e3016_3", "pred": "Going ahead.", "sec": 1.157}
+{"id": "8b8d2d67f04249ad9ff758d0b26e771b_0", "pred": "Stationary.", "sec": 1.212}
+{"id": "8b8d2d67f04249ad9ff758d0b26e771b_1", "pred": "Yes.", "sec": 1.231}
+{"id": "f7c2a604861b45368ec37defa919a0fa_0", "pred": "Two construction vehicles are moving.", "sec": 1.476}
+{"id": "f7c2a604861b45368ec37defa919a0fa_1", "pred": "None.", "sec": 0.617}
+{"id": "8b8d2d67f04249ad9ff758d0b26e771b_2", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.16}
+{"id": "8b8d2d67f04249ad9ff758d0b26e771b_3", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.065}
+{"id": "f7c2a604861b45368ec37defa919a0fa_3", "pred": "Black truck.", "sec": 1.225}
+{"id": "f7c2a604861b45368ec37defa919a0fa_2", "pred": "Black truck.", "sec": 1.232}
+{"id": "8a609421cb234de9b6d5eec9cab8a06c_0", "pred": "Black SUV.", "sec": 1.571}
+{"id": "8a609421cb234de9b6d5eec9cab8a06c_1", "pred": "Stationary.", "sec": 1.436}
+{"id": "a0cfd83ec1bc47bdabd4afe3320b303f_0", "pred": "Yes.", "sec": 1.018}
+{"id": "8a609421cb234de9b6d5eec9cab8a06c_3", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.699}
+{"id": "8a609421cb234de9b6d5eec9cab8a06c_2", "pred": "There are many cars and one truck in front of the ego car.", "sec": 2.008}
+{"id": "a0cfd83ec1bc47bdabd4afe3320b303f_3", "pred": "None.", "sec": 1.027}
+{"id": "a0cfd83ec1bc47bdabd4afe3320b303f_2", "pred": "Two pedestrians are moving.", "sec": 1.13}
+{"id": "a0cfd83ec1bc47bdabd4afe3320b303f_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.", "sec": 2.148}
+{"id": "023039d6d93445c79e5a80bc288d9cc7_1", "pred": "None.", "sec": 1.133}
+{"id": "023039d6d93445c79e5a80bc288d9cc7_2", "pred": "Go straight.", "sec": 1.076}
+{"id": "023039d6d93445c79e5a80bc288d9cc7_3", "pred": "Stationary.", "sec": 1.076}
+{"id": "023039d6d93445c79e5a80bc288d9cc7_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.044}
+{"id": "a54e4b6125b743db88bbe67e0b8b82c2_1", "pred": "Black SUV.", "sec": 1.39}
+{"id": "a54e4b6125b743db88bbe67e0b8b82c2_3", "pred": "Go straight.", "sec": 1.228}
+{"id": "a54e4b6125b743db88bbe67e0b8b82c2_2", "pred": "Accelerating and going straight.", "sec": 1.401}
+{"id": "a54e4b6125b743db88bbe67e0b8b82c2_0", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.431}
+{"id": "43df4e6c9cf24422a4cd5ce1d35777ad_1", "pred": "One trailer is empty.", "sec": 1.352}
+{"id": "43df4e6c9cf24422a4cd5ce1d35777ad_2", "pred": "Many cars are parked.", "sec": 1.348}
+{"id": "43df4e6c9cf24422a4cd5ce1d35777ad_0", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.667}
+{"id": "43df4e6c9cf24422a4cd5ce1d35777ad_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.929}
+{"id": "3e39a109a22941d4a1f1cbd39832cf5f_0", "pred": "None.", "sec": 1.012}
+{"id": "ec7a8148031849c7b73ae314fb7f0dc6_0", "pred": "None.", "sec": 0.8}
+{"id": "3e39a109a22941d4a1f1cbd39832cf5f_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.825}
+{"id": "3e39a109a22941d4a1f1cbd39832cf5f_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.335}
+{"id": "ec7a8148031849c7b73ae314fb7f0dc6_2", "pred": "Yes.", "sec": 1.092}
+{"id": "ec7a8148031849c7b73ae314fb7f0dc6_3", "pred": "Stationary.", "sec": 1.007}
+{"id": "3e39a109a22941d4a1f1cbd39832cf5f_2", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.727}
+{"id": "ec7a8148031849c7b73ae314fb7f0dc6_1", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.053}
+{"id": "0d7c9d2d8557426dbc87ce0b21f7b5d1_0", "pred": "Yes.", "sec": 1.027}
+{"id": "0d7c9d2d8557426dbc87ce0b21f7b5d1_1", "pred": "Low.", "sec": 1.1}
+{"id": "0d7c9d2d8557426dbc87ce0b21f7b5d1_2", "pred": "Yes.", "sec": 1.214}
+{"id": "0d7c9d2d8557426dbc87ce0b21f7b5d1_3", "pred": "Yes.", "sec": 1.379}
+{"id": "595826b7d7a145758ac88de2fa794785_0", "pred": "Yes.", "sec": 1.374}
+{"id": "595826b7d7a145758ac88de2fa794785_2", "pred": "Yes.", "sec": 1.372}
+{"id": "595826b7d7a145758ac88de2fa794785_3", "pred": "None.", "sec": 1.078}
+{"id": "595826b7d7a145758ac88de2fa794785_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 2.372}
+{"id": "6e06cb03afab4d1eb30b3e0d8eb4d19e_1", "pred": "One car is parked.", "sec": 1.503}
+{"id": "6e06cb03afab4d1eb30b3e0d8eb4d19e_0", "pred": "There are two cars in front of the ego car.", "sec": 1.98}
+{"id": "6e06cb03afab4d1eb30b3e0d8eb4d19e_3", "pred": "Yes.", "sec": 0.9}
+{"id": "6e06cb03afab4d1eb30b3e0d8eb4d19e_2", "pred": "Pedestrian.", "sec": 0.977}
+{"id": "dc44c753aef745379cb133a7985fd250_0", "pred": "Yes.", "sec": 1.227}
+{"id": "dc44c753aef745379cb133a7985fd250_1", "pred": "Moving.", "sec": 1.359}
+{"id": "dc44c753aef745379cb133a7985fd250_3", "pred": "Going ahead.", "sec": 1.435}
+{"id": "dc44c753aef745379cb133a7985fd250_2", "pred": "Accelerating and going straight.", "sec": 1.86}
+{"id": "883f8d77dc184d8480849b7ec156d496_1", "pred": "Go straight.", "sec": 1.275}
+{"id": "883f8d77dc184d8480849b7ec156d496_0", "pred": "There is one pedestrian and one truck in front of the ego car.", "sec": 2.078}
+{"id": "883f8d77dc184d8480849b7ec156d496_2", "pred": "Accelerate and go ahead, turn right, and back up.", "sec": 1.717}
+{"id": "883f8d77dc184d8480849b7ec156d496_3", "pred": "No, there are no traffic elements in the front view.", "sec": 1.386}
+{"id": "2c5ddecd3e2048598d9e8259e9765874_2", "pred": "Stationary.", "sec": 1.098}
+{"id": "2c5ddecd3e2048598d9e8259e9765874_1", "pred": "Accelerating and going straight.", "sec": 1.126}
+{"id": "2c5ddecd3e2048598d9e8259e9765874_3", "pred": "Accelerating and going straight.", "sec": 1.032}
+{"id": "2c5ddecd3e2048598d9e8259e9765874_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 2.705}
+{"id": "5c3ee925f9f54fcbb3b0a25510b381e3_2", "pred": "Yes.", "sec": 1.069}
+{"id": "5c3ee925f9f54fcbb3b0a25510b381e3_1", "pred": "Accelerate and go ahead, and turn right.", "sec": 1.621}
+{"id": "bf0f869608744492b861152fe1a00da4_0", "pred": "None.", "sec": 0.911}
+{"id": "5c3ee925f9f54fcbb3b0a25510b381e3_3", "pred": "White sedan.", "sec": 0.995}
+{"id": "bf0f869608744492b861152fe1a00da4_1", "pred": "Low.", "sec": 0.969}
+{"id": "bf0f869608744492b861152fe1a00da4_3", "pred": "Yes.", "sec": 1.103}
+{"id": "bf0f869608744492b861152fe1a00da4_2", "pred": "Accelerating and going straight.", "sec": 1.411}
+{"id": "5c3ee925f9f54fcbb3b0a25510b381e3_0", "pred": "The action is to keep going at the same speed. The reason is that there is no safety issue, and the probability is high.", "sec": 3.418}
+{"id": "3f557d37d7554395b8b3dfae0be18b91_0", "pred": "No.", "sec": 0.898}
+{"id": "3f557d37d7554395b8b3dfae0be18b91_2", "pred": "Yes.", "sec": 1.296}
+{"id": "3f557d37d7554395b8b3dfae0be18b91_1", "pred": "Keep going at the same speed.", "sec": 1.544}
+{"id": "3f557d37d7554395b8b3dfae0be18b91_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 2.065}
+{"id": "fc1decba1d684597aa6f9702bd3c4806_0", "pred": "Keep going at the same speed, slightly offset to the right.", "sec": 1.991}
+{"id": "fc1decba1d684597aa6f9702bd3c4806_1", "pred": "No, the self vehicle cannot go straight.", "sec": 1.092}
+{"id": "fc1decba1d684597aa6f9702bd3c4806_2", "pred": "No, there are no traffic elements in the front view.", "sec": 1.635}
+{"id": "9e784620bd684ee28d7d72f337060b24_2", "pred": "White truck.", "sec": 0.63}
+{"id": "9e784620bd684ee28d7d72f337060b24_1", "pred": "Keep going at the same speed.", "sec": 1.188}
+{"id": "9e784620bd684ee28d7d72f337060b24_0", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.533}
+{"id": "fc1decba1d684597aa6f9702bd3c4806_3", "pred": "The ego vehicle is going straight. The ego vehicle is driving fast.", "sec": 1.534}
+{"id": "9e784620bd684ee28d7d72f337060b24_3", "pred": "There are two cars in front of the ego car.", "sec": 0.42}

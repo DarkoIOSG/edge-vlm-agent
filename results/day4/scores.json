@@ -1,0 +1,76 @@
+{
+  "rows": 1600,
+  "scores": {
+    "no-image": {
+      "yes/no accuracy": 0.6548,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.1009,
+      "short exact": 0.5254,
+      "long F1": 0.5785,
+      "all score": 0.5425
+    },
+    "base Q8": {
+      "yes/no accuracy": 0.5558,
+      "behavior direction": 0.0,
+      "behavior speed": 0.0,
+      "short exact": 0.0,
+      "long F1": 0.2116,
+      "all score": 0.1933,
+      "all score minus no-image": -0.3492
+    },
+    "FT F16": {
+      "yes/no accuracy": 0.7462,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2477,
+      "short exact": 0.5657,
+      "long F1": 0.5732,
+      "all score": 0.5855,
+      "all score minus no-image": 0.043
+    },
+    "FT Q8, F16 vision": {
+      "yes/no accuracy": 0.7487,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2844,
+      "short exact": 0.5612,
+      "long F1": 0.5709,
+      "all score": 0.5867,
+      "all score minus no-image": 0.0442
+    },
+    "FT Q8": {
+      "yes/no accuracy": 0.7487,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2936,
+      "short exact": 0.5642,
+      "long F1": 0.5707,
+      "all score": 0.5886,
+      "all score minus no-image": 0.046
+    },
+    "FT Q4_K_M": {
+      "yes/no accuracy": 0.7335,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2477,
+      "short exact": 0.5522,
+      "long F1": 0.5626,
+      "all score": 0.5739,
+      "all score minus no-image": 0.0314
+    },
+    "FT Q8, 5 tiles": {
+      "yes/no accuracy": 0.731,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2569,
+      "short exact": 0.5627,
+      "long F1": 0.5704,
+      "all score": 0.581,
+      "all score minus no-image": 0.0385
+    },
+    "FT Q8, 2 tiles": {
+      "yes/no accuracy": 0.7081,
+      "behavior direction": 0.7248,
+      "behavior speed": 0.2844,
+      "short exact": 0.5612,
+      "long F1": 0.5588,
+      "all score": 0.5729,
+      "all score minus no-image": 0.0304
+    }
+  }
+}
