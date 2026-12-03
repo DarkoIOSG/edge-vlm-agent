@@ -32,7 +32,7 @@ def main():
     dtype = torch.bfloat16 if device == "cuda" else torch.float32
     processor = AutoProcessor.from_pretrained(args.model)
     processor.image_processor.size = {"longest_edge": args.longest_edge}
-    model = AutoVLM.from_pretrained(args.model, torch_dtype=dtype)
+    model = AutoVLM.from_pretrained(args.model, dtype=dtype)
     if args.adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, args.adapter)

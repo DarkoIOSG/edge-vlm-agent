@@ -7,7 +7,7 @@ Usage:
     # sanity check: can it memorize 8 rows? loss should fall close to 0
     python src/train_lora.py --max-train 8 --eval-file data/processed/train.jsonl --eval-rows 8 \
         --epochs 15 --batch-size 4 --accum 1 --lr 1e-3 --dropout 0 --evals-per-epoch 1 --out outputs/overfit
-    # real run
+    # real run (~56 min on an M4 Pro with 24 GB; batch 2 x accum 4 = 8 rows per update)
     python src/train_lora.py --max-train 2000 --epochs 2 --out outputs/lora
 """
 import argparse
@@ -102,8 +102,8 @@ def main():
     ap.add_argument("--max-train", type=int, default=2000, help="0 = all rows")
     ap.add_argument("--eval-rows", type=int, default=200, help="0 = all rows")
     ap.add_argument("--epochs", type=int, default=2)
-    ap.add_argument("--batch-size", type=int, default=4)
-    ap.add_argument("--accum", type=int, default=2, help="batches per weight update")
+    ap.add_argument("--batch-size", type=int, default=2, help="4 needed ~22 GB on a Mac and swapped")
+    ap.add_argument("--accum", type=int, default=4, help="batches per weight update")
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--alpha", type=int, default=32)

@@ -29,11 +29,46 @@ DriveLM-nuScenes v1.1 (gated on HF: `OpenDriveLab/DriveLM`, accept terms first).
 
 All CPU numbers come from one machine with the same thread count (Day 1: Intel Xeon @ 2.00GHz, 2 threads, Colab, one photo; rerun every column in one session before comparing). They are relative, not i.MX 95 figures. Fine-tuning targets accuracy; quantization targets latency, RAM and size.
 
+## Fine-tuning (Day 2)
+LoRA on the language model's attention (q/k/v/o in all 32 layers). The vision encoder, connector and original weights stay frozen.
+
+| Setting | Value |
+|---|---|
+| Trainable parameters | 3.28M of 507M (0.64%); adapter 13 MB |
+| LoRA | rank 16, alpha 32, dropout 0.05 |
+| Data | 2,000 train rows × 2 epochs; loss on answer tokens only |
+| Batch | 2 × 4 accumulation = 8 rows per update, 500 updates |
+| Optimizer | AdamW 2e-4, 5% warmup, cosine decay, gradient clip 1.0 |
+| Image | longest edge 1536 → 7 tiles, same as the llama.cpp baseline |
+| Hardware | Apple M4 Pro, 24 GB, MPS, fp32: 56 min |
+
+Validation loss: 200 rows from scenes not used in training, mean per answer token.
+
+| | Before | Epoch 1, mid | Epoch 1, end | Epoch 2, mid | Epoch 2, end |
+|---|---|---|---|---|---|
+| Val loss | 2.60 | 0.80 | 0.62 | 0.57 | **0.56** |
+| Train loss | | 1.30 | 0.55 | 0.44 | 0.40 |
+
+Before the real run, the same script memorized 8 rows (loss 1.99 → 0.003), which checks the answer-only label mask and the training loop.
+
+First look at 8 validation photos (not a score; Day 3 evaluates the test split):
+
+| Question | Ground truth | Base | Fine-tuned |
+|---|---|---|---|
+| Is the object at (49, 58) one the ego vehicle should consider? | Yes. | No. | Yes. |
+| Status of the object at (69, 56)? | Moving. | "The image does not provide any information…" | Moving. |
+| Safe actions for the ego vehicle? | Brake gently to a stop. | "The image does not depict any specific actions…" | Keep going at the same speed, decelerate gradually without braking. |
+| Predict the behavior of the ego vehicle. | Going straight. Not moving. | The vehicle is driving. | Going straight. Driving fast. |
+
+Exact matches went from 0/8 to 3/8. The base model mostly refuses; the fine-tuned model answers in DriveLM's format. Its errors are about motion (is the ego car or an object moving?), which one still frame cannot show: the labels come from nuScenes tracking and ego-motion data across frames.
+
+Notes: batch 4 needed ~22 GB on the 24 GB Mac and swapped (about 3× slower); batch 2 × accum 4 keeps 8 rows per update. The adapter is not in git (`outputs/` is ignored).
+
 ## Layout
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
 src/train_lora.py       LoRA fine-tuning (language-model attention only) with validation loss
-src/smoke_test.py       Load VLM, answer one question, time it
+src/smoke_test.py       Answer N questions with the base model or base + LoRA adapter, time it
 src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
 scripts/llamacpp_baseline.sh  Build llama.cpp (CPU), run GGUF baseline, record latency + peak RSS
@@ -44,7 +79,7 @@ docs/nxp_notes.md       NXP edge AI talking points
 
 ## Plan
 - [x] Day 1 — scope, env, data, baseline
-- [ ] Day 2 — LoRA / QLoRA fine-tune
+- [x] Day 2 — LoRA fine-tune (val loss 2.60 → 0.56)
 - [ ] Day 3 — evaluation (accuracy, latency, memory)
 - [ ] Day 4 — quantize + edge benchmark
 - [ ] Day 5 — MCP server + agent
