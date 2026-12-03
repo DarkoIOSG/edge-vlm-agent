@@ -19,9 +19,9 @@ DriveLM-nuScenes v1.1 (gated on HF: `OpenDriveLab/DriveLM`, accept terms first).
 - **Split by scene**, not by frame → no leakage between adjacent frames.
 
 ## Success metrics (fill in as you go)
-| Metric | Base (F16) | Base + Q8 GGUF | Fine-tuned (F16) | FT + Q8 GGUF |
+| Metric | Base (unquantized) | Base + Q8 GGUF | Fine-tuned (unquantized) | FT + Q8 GGUF |
 |---|---|---|---|---|
-| Accuracy (LLM-judge / exact) | | | | |
+| Mean score, 1,600 test rows (Day 3 rules) | 0.20 | | 0.59 | |
 | Latency per answer (CPU) | | 53.2 s (n=1) | | |
 | Tokens/s, answer only (CPU) | | 6.4 (n=1) | | |
 | Peak RAM (CPU) | | 0.93 GiB | | |
@@ -64,10 +64,53 @@ Exact matches went from 0/8 to 3/8. The base model mostly refuses; the fine-tune
 
 Notes: batch 4 needed ~22 GB on the 24 GB Mac and swapped (about 3× slower); batch 2 × accum 4 keeps 8 rows per update. The adapter is not in git (`outputs/` is ignored).
 
+## Evaluation (Day 3)
+The test set has 1,600 rows from 69 scenes. None of these scenes were used for training or for choosing the checkpoint. `src/predict.py` saves every answer and `src/score.py` grades them by question group:
+
+| Group | Rows | Rule |
+|---|---|---|
+| yes/no | 394 | the first yes/no word of the answer matches |
+| behavior | 109 | direction sentence and speed sentence, each an exact match |
+| short (≤ 4 words) | 670 | exact match after lowercasing and removing punctuation and a/an/the |
+| long | 427 | word-overlap F1 |
+
+- **No-image baseline:** for each question template, the most common training answer. It uses no model and no photo. It is strong on DriveLM because many questions have one dominant answer: for example, all 66 "probability of colliding if it goes straight" questions are answered "Low."
+- **Gray-picture check:** the fine-tuned model with every photo replaced by plain gray of the same size.
+
+| Group | Metric | No-image baseline | Base | Fine-tuned | Fine-tuned, gray picture |
+|---|---|---|---|---|---|
+| yes/no | accuracy | 0.65 | 0.56 | **0.75** | 0.37 |
+| behavior | direction | 0.72 | 0.00 | 0.72 | 0.00 |
+| behavior | speed | 0.10 | 0.00 | **0.25** | 0.00 |
+| short | exact | 0.53 | 0.00 | **0.56** | 0.49 |
+| long | F1 | 0.58 | 0.22 | 0.57 | 0.53 |
+| all | mean score | 0.54 | 0.20 | **0.59** | 0.44 |
+
+95% intervals are about ±0.02 for "all" and ±0.03 to ±0.08 per group (`score.py` prints them).
+
+What the numbers show:
+- **Fine-tuning raises the score from 0.20 to 0.59.** The base model refuses 31% of the questions ("The image does not provide enough information…"). It also answers in its own style, such as "0.07." where the reference is "Low.", which exact matching does not credit. An LLM judge would score the base model somewhat higher.
+- **The fine-tuned model beats the no-image baseline, but only a little:** +0.043 ± 0.018 per row (paired). The gain comes from questions that need the photo:
+
+  | Question | No-image baseline | Fine-tuned |
+  |---|---|---|
+  | yes/no | 0.65 | 0.75 |
+  | "Any traffic element in front?" | 0.49 | 0.65 |
+  | Object descriptions | 0.06 | 0.19 |
+  | Ego speed | 0.10 | 0.25 |
+
+  Where one answer dominates (target action, collision probability, safe actions), it gives the same answer as the baseline.
+- **It does look at the photo.** With a gray picture, 51% of its answers change and the score drops by 0.150 ± 0.021. The gray answers fit an empty picture: "No." to parked cars, "No" to traffic elements, "White." for object descriptions.
+- **Speed from one frame is the weakest part (0.25).** A still photo shows clues, such as a red light or a queue of cars, but not motion.
+
+Not tried yet: training on all 13,032 rows, LoRA on the MLP or connector, and several frames as input.
+
 ## Layout
 ```
 src/prepare_data.py     DriveLM → train/val/test JSONL (scene-level split)
 src/train_lora.py       LoRA fine-tuning (language-model attention only) with validation loss
+src/predict.py          Answer a split with base or base + LoRA (batched, resumable, optional gray picture)
+src/score.py            Score per question group, with a no-image baseline and paired differences
 src/smoke_test.py       Answer N questions with the base model or base + LoRA adapter, time it
 src/mini_vlm.py         SmolVLM-500M architecture from scratch (learning only, random weights)
 scripts/setup_env.sh    Install Python deps (Colab / RunPod)
@@ -80,7 +123,7 @@ docs/nxp_notes.md       NXP edge AI talking points
 ## Plan
 - [x] Day 1 — scope, env, data, baseline
 - [x] Day 2 — LoRA fine-tune (val loss 2.60 → 0.56)
-- [ ] Day 3 — evaluation (accuracy, latency, memory)
+- [x] Day 3 — evaluation: 0.20 → 0.59 (no-image baseline 0.54; gray picture 0.44)
 - [ ] Day 4 — quantize + edge benchmark
 - [ ] Day 5 — MCP server + agent
 - [ ] Day 6 — polish, demo GIF, apply

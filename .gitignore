@@ -1,5 +1,6 @@
 data/
-results/
+results/*
+!results/day3/
 llama.cpp/
 __pycache__/
 *.gguf
